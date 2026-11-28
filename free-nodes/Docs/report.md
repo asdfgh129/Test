@@ -2,6 +2,203 @@
 
 > 按日期倒序累积，最新一次运行在最上面
 
+## 2026-11-29 04:53
+
+### 概览
+
+- 扫描仓库：**80** 个
+- 抓取订阅文件：**31** 个
+- 原始提取节点：**166536** 条
+- 两级去重后（完整链接 + 服务器:端口）：**33257** 条（剔除重复 133279 条）
+- 各内核可处理节点数（按协议/传输/加密分流）：v2ray 24499、xray 25397、clash 32835、singbox 32095
+- 耗时：197 秒
+
+### TCP 延迟分布
+
+- 可达服务器：**0/33235**（延迟中位数 Nonems，最低 Nonems）
+- Cloudflare 前置节点：**2612** 条（TCP 握手快但代理多不通，已整体排在真实节点之后）
+
+| 延迟区间 | 节点数 |
+|---|---|
+| <100ms | 0 |
+| 100-300ms | 0 |
+| 300-800ms | 0 |
+| >800ms | 0 |
+| 不可达（排在订阅末尾） | 33235 |
+
+> 订阅文件已按 TCP 握手延迟升序排列：低延迟节点在最前面，客户端测速/选路时优先命中。
+
+### README 订阅链接采集
+
+共 **46** 个仓库在 README 里给出订阅链接，从中提取 **166536** 条节点。
+
+| 仓库 | 声明链接数 | 提取节点数 |
+|---|---|---|
+| rtwo2/FastNodes | 6 | 40000 |
+| asgharkapk/Sub-Config-Extractor | 6 | 40000 |
+| SoliSpirit/v2ray-configs | 5 | 24630 |
+| sakha1370/OpenRay | 6 | 14088 |
+| shabane/kamaji | 6 | 10908 |
+| aviamastersgh/vpn-free-russia | 4 | 10172 |
+| Barabama/FreeNodes | 6 | 3842 |
+| kasesm/Free-Config | 6 | 3840 |
+| 0xRadikal/Free-v2ray-Configs | 6 | 3788 |
+| rekt0ro/ProxyRift | 6 | 2910 |
+| zueston/proxy-hub | 3 | 1773 |
+| YawStar/Proxy-Hunter | 6 | 1743 |
+| yy1588133/proxy-pool | 4 | 1298 |
+| MohammadBahemmat/V2ray-Collector | 6 | 1240 |
+| lucas8864/freesub | 6 | 1197 |
+
+### 协议分布
+
+| 协议 | 数量 |
+|---|---|
+| vless | 15914 |
+| vmess | 6151 |
+| ss | 5729 |
+| trojan | 4419 |
+| hysteria2 | 913 |
+| tuic | 71 |
+| ssr | 38 |
+| hysteria | 22 |
+
+### 输出文件
+
+- `v2ray_sub.txt`（24499 条，base64 订阅）
+- `xray_sub.txt`（25397 条，base64 订阅）
+- `clash_sub.yaml`（32835 个代理）
+- `singbox_sub.json`（32095 个 outbound）
+- `nodes_uris.txt`（33257 条，内部主清单，验证阶段的输入）
+- `nodes_meta.json`（节点 TCP 延迟 + 来源仓库）
+
+### 仓库质量排行（历史四内核实测）
+
+| 仓库 | 质量分 | 实测可用率 | 平均延迟 | 累计贡献 |
+|---|---|---|---|---|
+| hello-world-1989/cn-news | 61.5 | 53%（28/53） | 914ms | 339 |
+| st0rer/proxy-sub | 44.2 | 41%（31/76） | 2385ms | 595 |
+| zhuhaiuk/free-nodes | 40.7 | 35%（32/92） | 2272ms | 668 |
+| JHC000abc/ProxyParseForSing-box | 33.7 | 23%（21/90） | 2098ms | 1443 |
+| ZendanTeam/SS44-sub | 33.5 | 10%（4/41） | 555ms | 3650 |
+| HamoonSoleimani/Pr0xySh4rk | 31.4 | 18%（13/72） | 1882ms | 6765 |
+| lucas8864/freesub | 29.6 | 13%（29/223） | 1591ms | 3696 |
+| jichangx/free-nodes | 29.0 | 18%（123/687） | 2253ms | 4448 |
+| 0xRadikal/Free-v2ray-Configs | 26.8 | 19%（63/335） | 2720ms | 423805 |
+| Mehinator/Derafsh | 26.7 | 7%（10/139） | 1393ms | 15000 |
+| FLAT447/v2ray-lists | 26.7 | 9%（23/267） | 1545ms | 13636 |
+| WhiteDNS/WhiteVPN | 26.6 | 38%（19/50） | -ms | 606 |
+
+- 本次采集优先级（质量从高到低）：hello-world-1989/cn-news(分53.3/可用率53%/push0天前)、rtwo2/FastNodes(分51.2/可用率0%/push0天前)、sakha1370/OpenRay(分50.9/可用率2%/push0天前)、aviamastersgh/vpn-free-russia(分47.1/可用率0%/push0天前)、kasesm/Free-Config(分46.9/可用率0%/push0天前)、rekt0ro/ProxyRift(分46.6/可用率9%/push0天前)、0xRadikal/Free-v2ray-Configs(分44.4/可用率19%/push0天前)、FLAT447/v2ray-lists(分42.6/可用率9%/push0天前)
+
+### 当天接触到的仓库
+
+| 仓库 | Stars | 最近推送 |
+|---|---|---|
+| hello-world-1989/cn-news | ⭐678 | 2026-11-28 |
+| rtwo2/FastNodes | ⭐112 | 2026-11-28 |
+| sakha1370/OpenRay | ⭐256 | 2026-11-28 |
+| aviamastersgh/vpn-free-russia | ⭐86 | 2026-11-28 |
+| kasesm/Free-Config | ⭐43 | 2026-11-28 |
+| rekt0ro/ProxyRift | ⭐7 | 2026-11-28 |
+| 0xRadikal/Free-v2ray-Configs | ⭐946 | 2026-11-28 |
+| FLAT447/v2ray-lists | ⭐116 | 2026-11-28 |
+| HamoonSoleimani/Pr0xySh4rk | ⭐7 | 2026-11-28 |
+| zhuhaiuk/free-nodes | ⭐470 | 2026-11-28 |
+| whoahaow/rjsxrd | ⭐896 | 2026-11-28 |
+| asgharkapk/Sub-Config-Extractor | ⭐63 | 2026-11-28 |
+| SoliSpirit/v2ray-configs | ⭐654 | 2026-11-28 |
+| st0rer/proxy-sub | ⭐0 | 2026-11-27 |
+| free-proxy-nodes/free-nodes | ⭐41 | 2026-11-28 |
+| Barabama/FreeNodes | ⭐3464 | 2026-11-28 |
+| ZendanTeam/SS44-sub | ⭐4 | 2026-11-27 |
+| igareck/vpn-configs-for-russia | ⭐9853 | 2026-11-28 |
+| Mehinator/Derafsh | ⭐6 | 2026-11-26 |
+| lucas8864/freesub | ⭐4 | 2026-11-27 |
+| JHC000abc/ProxyParseForSing-box | ⭐5 | 2026-11-26 |
+| jichangx/free-nodes | ⭐266 | 2026-11-26 |
+| F0rc3Run/F0rc3Run | ⭐340 | 2026-11-28 |
+| YawStar/Proxy-Hunter | ⭐11 | 2026-11-28 |
+| Areral/ScarletDevil | ⭐16 | 2026-11-28 |
+| yy1588133/proxy-pool | ⭐63 | 2026-11-28 |
+| ProblemTheCode/SylphNet-public | ⭐15 | 2026-11-28 |
+| shabane/kamaji | ⭐174 | 2026-11-28 |
+| WhiteDNS/WhiteVPN | ⭐406 | 2026-11-27 |
+| MohammadBahemmat/V2ray-Collector | ⭐97 | 2026-11-28 |
+| zueston/proxy-hub | ⭐2 | 2026-11-27 |
+| snakem982/proxypool | ⭐2297 | 2026-11-28 |
+| hysteria350/free-jichang | ⭐75 | 2026-11-28 |
+| 029danio/jichangfree | ⭐164 | 2026-11-28 |
+| 2dust/v2rayN | ⭐121645 | 2026-11-28 |
+| 7Sageer/sublink-worker | ⭐5630 | 2026-11-28 |
+| Aethersailor/Custom_OpenClash_Rules | ⭐6894 | 2026-11-28 |
+| Arianlavi/RebeldevConfig | ⭐30 | 2026-11-28 |
+| BillBlueInnit/boxpilot | ⭐7 | 2026-11-28 |
+| CCSH/IPTV | ⭐575 | 2026-11-28 |
+| CatEacc/vps-singbox-runbook | ⭐33 | 2026-11-28 |
+| CatEacc/vps-xray-runbook | ⭐42 | 2026-11-28 |
+| DiningFactory/panda-vpn-pro | ⭐18403 | 2026-11-28 |
+| G1oow/SubBoost-Worker-Lite | ⭐20 | 2026-11-28 |
+| JohnWatsoon/WatTunnel | ⭐151 | 2026-11-28 |
+| JustRin/aurora-vpn | ⭐14 | 2026-11-28 |
+| LalatinaHub/LatinaSub | ⭐12 | 2026-11-28 |
+| LancelotRar/best-cf-ips | ⭐1756 | 2026-11-28 |
+| LancelotRar/free-subs | ⭐139 | 2026-11-28 |
+| Leadaxe/LxBox | ⭐802 | 2026-11-28 |
+| MhdiTaheri/V2rayCollector | ⭐325 | 2026-11-28 |
+| MohammadBahemmat/npvt-collector | ⭐10 | 2026-11-28 |
+| Mr-Meshky/vify | ⭐61 | 2026-11-28 |
+| Nelxi/ghostly-vpn | ⭐10 | 2026-11-28 |
+| NezZeen/CoreShift-Release | ⭐17 | 2026-11-28 |
+| OpenNetCN/clash | ⭐668 | 2026-11-28 |
+| PavelLizunov/VPNRouter | ⭐9 | 2026-11-28 |
+| Romaxa55/MegaV_Public | ⭐110 | 2026-11-28 |
+| ScrewCodeArm/Hola-Vpn-2026 | ⭐0 | 2026-11-28 |
+| Shayanthn/V2ray-Tester-Pro | ⭐70 | 2026-11-28 |
+| Surfboardv2ray/TGParse | ⭐297 | 2026-11-28 |
+| T3stAcc/V2Ray | ⭐19 | 2026-11-28 |
+| TelegaVPN/free-vpn-keys | ⭐15 | 2026-11-28 |
+| V2RayRoot/V2RayConfig | ⭐178 | 2026-11-28 |
+| WilliamQXZ/free-nodes-sr | ⭐2 | 2026-11-28 |
+| XVSVTsama/XVSVT-Clash-Config | ⭐26 | 2026-11-28 |
+| ZaoHub/HopWorld | ⭐10 | 2026-11-28 |
+| ZloyRadetski/skipi-box | ⭐28 | 2026-11-28 |
+| abshare/abshare.github.io | ⭐1133 | 2026-11-28 |
+| agentram/ovpn | ⭐19 | 2026-11-28 |
+| aimalygin/xray-rust | ⭐57 | 2026-11-28 |
+| akpig/foxdetector | ⭐0 | 2026-11-28 |
+| alireza0/s-ui | ⭐10406 | 2026-11-28 |
+| animeshkundu/github-router | ⭐6 | 2026-11-28 |
+| bq2015/FreeProxies | ⭐949 | 2026-11-28 |
+| bushilian/bushilian | ⭐1 | 2026-11-28 |
+| chaishpish/free_server_v2ray | ⭐8 | 2026-11-28 |
+| chenwr727/ShortDeck | ⭐259 | 2026-11-28 |
+| clash-meta/clash-meta.github.io | ⭐32 | 2026-11-28 |
+| clashmetagithub/clashmetagithub.github.io | ⭐18 | 2026-11-28 |
+
+### 节点来源分布（去重后，前 20）
+
+- `rtwo2/FastNodes/README→raw.githubusercontent.com`：16741 个节点
+- `asgharkapk/Sub-Config-Extractor/output_configs/mixed/rasool083-sub.yaml`：5701 个节点
+- `aviamastersgh/vpn-free-russia/all_configs.txt`：2274 个节点
+- `asgharkapk/Sub-Config-Extractor/output_configs/clash/rasool083-sub.yaml`：2055 个节点
+- `sakha1370/OpenRay/output/all_valid_proxies.txt`：1678 个节点
+- `asgharkapk/Sub-Config-Extractor/output_configs/clash/moneyfly1_merged_proxies_new.yaml`：1007 个节点
+- `rekt0ro/ProxyRift/subscriptions/all.txt`：682 个节点
+- `0xRadikal/Free-v2ray-Configs/verified/clash.yaml`：478 个节点
+- `SoliSpirit/v2ray-configs/Protocols/ss.txt`：372 个节点
+- `kasesm/Free-Config/vless_raw.txt`：371 个节点
+- `SoliSpirit/v2ray-configs/Protocols/vless.txt`：248 个节点
+- `Barabama/FreeNodes/nodes/clashmeta.txt`：214 个节点
+- `jichangx/free-nodes/README→raw.githubusercontent.com`：185 个节点
+- `yy1588133/proxy-pool/v2ray.txt`：150 个节点
+- `aviamastersgh/vpn-free-russia/verified_configs.txt`：127 个节点
+- `Barabama/FreeNodes/nodes/nodev2ray.txt`：96 个节点
+- `MohammadBahemmat/V2ray-Collector/all_servers.txt`：88 个节点
+- `Mehinator/Derafsh/derafsh_sub.txt`：78 个节点
+- `lucas8864/freesub/output/singbox.json`：77 个节点
+- `0xRadikal/Free-v2ray-Configs/top100.txt`：59 个节点
+
 ## 2026-11-28 21:11
 
 ### 概览
@@ -5990,199 +6187,3 @@
 - `snakem982/proxypool/source/v2ray-2.txt`：43 个节点
 - `xrayfree/free-ssr-ss-v2ray-vpn-clash/README→www.xrayvip.com`：39 个节点
 - `whoahaow/rjsxrd/githubmirror/bypass/bypass-4.txt`：36 个节点
-
-## 2026-10-30 22:24
-
-### 概览
-
-- 扫描仓库：**80** 个
-- 抓取订阅文件：**23** 个
-- 原始提取节点：**70149** 条
-- 两级去重后（完整链接 + 服务器:端口）：**3439** 条（剔除重复 61214 条）
-- 各内核可处理节点数（按协议/传输/加密分流）：v2ray 3124、xray 3025、clash 3390、singbox 3238
-- 耗时：1270 秒
-
-### TCP 延迟分布
-
-- 可达服务器：**3439/3439**（延迟中位数 214ms，最低 24ms）
-- Cloudflare 前置节点：**1195** 条（TCP 握手快但代理多不通，已整体排在真实节点之后）
-
-| 延迟区间 | 节点数 |
-|---|---|
-| <100ms | 392 |
-| 100-300ms | 2376 |
-| 300-800ms | 524 |
-| >800ms | 147 |
-| 不可达（排在订阅末尾） | 0 |
-
-> 订阅文件已按 TCP 握手延迟升序排列：低延迟节点在最前面，客户端测速/选路时优先命中。
-
-### README 订阅链接采集
-
-共 **49** 个仓库在 README 里给出订阅链接，从中提取 **70149** 条节点。
-
-| 仓库 | 声明链接数 | 提取节点数 |
-|---|---|---|
-| barry-far/V2ray-Config | 10 | 18483 |
-| NiREvil/vless | 10 | 11199 |
-| 0xRadikal/Free-v2ray-Configs | 10 | 9496 |
-| cbusifabcap/daily_free_vpn | 10 | 7767 |
-| nyeinkokoaung404/V2ray-Configs | 10 | 7203 |
-| VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy | 10 | 5321 |
-| whoahaow/rjsxrd | 10 | 3303 |
-| DukeMehdi/FreeList-V2ray-Configs | 8 | 2898 |
-| igareck/vpn-configs-for-russia | 10 | 1088 |
-| iboxz/free-v2ray-collector | 5 | 746 |
-| kooker/FreeSubsCheck | 5 | 675 |
-| F0rc3Run/F0rc3Run | 7 | 620 |
-| chengaopan/AutoMergePublicNodes | 2 | 440 |
-| peasoft/NoMoreWalls | 1 | 438 |
-| xrayfree/free-ssr-ss-v2ray-vpn-clash | 2 | 252 |
-
-### 协议分布
-
-| 协议 | 数量 |
-|---|---|
-| vless | 4777 |
-| vmess | 2955 |
-| ss | 550 |
-| trojan | 429 |
-| hysteria2 | 211 |
-| ssr | 9 |
-| hysteria | 4 |
-
-### 输出文件
-
-- `v2ray_sub.txt`（3124 条，base64 订阅）
-- `xray_sub.txt`（3025 条，base64 订阅）
-- `clash_sub.yaml`（3390 个代理）
-- `singbox_sub.json`（3238 个 outbound）
-- `nodes_uris.txt`（3439 条，内部主清单，验证阶段的输入）
-- `nodes_meta.json`（节点 TCP 延迟 + 来源仓库）
-
-### 仓库质量排行（历史四内核实测）
-
-| 仓库 | 质量分 | 实测可用率 | 平均延迟 | 累计贡献 |
-|---|---|---|---|---|
-| F0rc3Run/F0rc3Run | 92.5 | 100%（3/3） | 1242ms | 1205 |
-| hello-world-1989/cn-news | 87.9 | 90%（9/10） | 856ms | 12 |
-| snakem982/proxypool | 61.7 | 53%（8/15） | 943ms | 1408 |
-| Pawdroid/Free-servers | 60.1 | 60%（9/15） | 1990ms | 90 |
-| kooker/FreeSubsCheck | 29.1 | 6%（1/18） | 804ms | 2672 |
-| NiREvil/vless | 29.0 | 11%（5/47） | 1402ms | 45732 |
-| peasoft/NoMoreWalls | 26.7 | 8%（31/388） | 1488ms | 2589 |
-| cbusifabcap/daily_free_vpn | 24.2 | 7%（14/205） | 1754ms | 17935 |
-| whoahaow/rjsxrd | 24.2 | 7%（130/1817） | 1802ms | 6925 |
-| sakha1370/OpenRay | 20.1 | 1%（20/1490） | 1797ms | 22457 |
-| Delta-Kronecker/V2ray-Config | 19.6 | 0%（7/1531） | 1793ms | 16882 |
-| SoliSpirit/v2ray-configs | 17.4 | 0%（27/5591） | 2155ms | 22017 |
-
-- 本次采集优先级（质量从高到低）：F0rc3Run/F0rc3Run(可用率100%/质量92.5)、hello-world-1989/cn-news(可用率90%/质量87.9)、Pawdroid/Free-servers(可用率60%/质量60.1)、snakem982/proxypool(可用率53%/质量61.7)、NiREvil/vless(可用率11%/质量29.0)、peasoft/NoMoreWalls(可用率8%/质量26.7)、whoahaow/rjsxrd(可用率7%/质量24.2)、cbusifabcap/daily_free_vpn(可用率7%/质量24.2)
-
-### 当天接触到的仓库
-
-| 仓库 | Stars | 最近推送 |
-|---|---|---|
-| mack-a/v2ray-agent | ⭐22243 | 2026-10-30 |
-| Pawdroid/Free-servers | ⭐19705 | 2026-10-30 |
-| DiningFactory/panda-vpn-pro | ⭐17135 | 2026-10-30 |
-| free-nodes/clashfree | ⭐17119 | 2026-10-30 |
-| free-nodes/v2rayfree | ⭐14658 | 2026-10-30 |
-| ermaozi/get_subscribe | ⭐9410 | 2026-10-30 |
-| igareck/vpn-configs-for-russia | ⭐9377 | 2026-10-30 |
-| chengaopan/AutoMergePublicNodes | ⭐8298 | 2026-10-30 |
-| free18/v2ray | ⭐5798 | 2026-10-30 |
-| VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy | ⭐5684 | 2026-10-30 |
-| Jsnzkpg/Jsnzkpg | ⭐4317 | 2026-10-30 |
-| XTLS/Xray-install | ⭐3651 | 2026-10-30 |
-| peasoft/NoMoreWalls | ⭐3582 | 2026-10-30 |
-| Barabama/FreeNodes | ⭐3348 | 2026-10-30 |
-| Alvin9999-newpac/fanqiang | ⭐3160 | 2026-10-30 |
-| barry-far/V2ray-Config | ⭐2613 | 2026-10-30 |
-| snakem982/proxypool | ⭐2229 | 2026-10-30 |
-| KaWaIDeSuNe/dijiajichang | ⭐2227 | 2026-10-30 |
-| xrayfree/free-ssr-ss-v2ray-vpn-clash | ⭐1858 | 2026-10-30 |
-| crossxx-labs/free-proxy | ⭐1849 | 2026-10-30 |
-| qusong0627/QuantMind | ⭐1838 | 2026-10-30 |
-| ZeroDeng01/sublinkPro | ⭐1733 | 2026-10-30 |
-| LancelotRar/best-cf-ips | ⭐1625 | 2026-10-30 |
-| Leon406/SubCrawler | ⭐1575 | 2026-10-30 |
-| jdnei/JiChangTuiJian | ⭐1394 | 2026-10-30 |
-| NiREvil/vless | ⭐1362 | 2026-10-30 |
-| Abao130/jichangtizi-tuijian | ⭐1329 | 2026-10-30 |
-| shaoyouvip/free | ⭐1307 | 2026-10-30 |
-| cfal/shoes | ⭐1283 | 2026-10-30 |
-| Hidashimora/free-vpn-anti-rkn | ⭐1102 | 2026-10-30 |
-| nevertoday/xiaoxiaodong-vps | ⭐1022 | 2026-10-30 |
-| bq2015/FreeProxies | ⭐917 | 2026-10-30 |
-| deezertidal/freevpn | ⭐889 | 2026-10-30 |
-| whoahaow/rjsxrd | ⭐873 | 2026-10-30 |
-| 0xRadikal/Free-v2ray-Configs | ⭐779 | 2026-10-30 |
-| dongchengjie/airport | ⭐741 | 2026-10-30 |
-| ts-sf/fly | ⭐713 | 2026-10-30 |
-| MatinGhanbari/v2ray-configs | ⭐692 | 2026-10-30 |
-| Leadaxe/LxBox | ⭐679 | 2026-10-30 |
-| gslege/CloudflareIP | ⭐677 | 2026-10-30 |
-| hello-yunshu/Xray_bash_onekey | ⭐664 | 2026-10-30 |
-| OpenNetCN/clash | ⭐641 | 2026-10-30 |
-| hello-world-1989/cn-news | ⭐640 | 2026-10-30 |
-| SoliSpirit/v2ray-configs | ⭐635 | 2026-10-30 |
-| kort0881/vpn-vless-configs-russia | ⭐621 | 2026-10-30 |
-| jichangtuijian-cheap/cheap-airports | ⭐618 | 2026-10-30 |
-| sunmiao4458/free-proxy-airport | ⭐550 | 2026-10-30 |
-| tolinkshare2/tolinkshare2.github.io | ⭐535 | 2026-10-30 |
-| CCSH/IPTV | ⭐532 | 2026-10-30 |
-| kooker/FreeSubsCheck | ⭐447 | 2026-10-30 |
-| itsyebekhe/PSG | ⭐445 | 2026-10-30 |
-| sinavm/SVM | ⭐440 | 2026-10-30 |
-| zhuhaiuk/free-nodes | ⭐387 | 2026-10-30 |
-| cbusifabcap/daily_free_vpn | ⭐378 | 2026-10-30 |
-| ShatakVPN/ConfigForge-V2Ray | ⭐376 | 2026-10-30 |
-| Delta-Kronecker/V2ray-Config | ⭐369 | 2026-10-30 |
-| ovmvo/FreeSub | ⭐350 | 2026-10-30 |
-| MhdiTaheri/V2rayCollector | ⭐322 | 2026-10-30 |
-| clashv2ray-hub/clashv2ray-hub.github.io | ⭐322 | 2026-10-30 |
-| F0rc3Run/F0rc3Run | ⭐321 | 2026-10-30 |
-| WLget/V2Ray_configs_64 | ⭐314 | 2026-10-30 |
-| clashv2ray-hub/clashfree | ⭐311 | 2026-10-30 |
-| clashv2ray-hub/v2rayfree | ⭐302 | 2026-10-30 |
-| crashgfw/free-airport-nodes | ⭐299 | 2026-10-30 |
-| Surfboardv2ray/TGParse | ⭐294 | 2026-10-30 |
-| wenxig/dongtai-sub | ⭐267 | 2026-10-30 |
-| shenaba/2s-ui | ⭐258 | 2026-10-30 |
-| sakha1370/OpenRay | ⭐251 | 2026-10-30 |
-| DukeMehdi/FreeList-V2ray-Configs | ⭐210 | 2026-10-30 |
-| nyeinkokoaung404/V2ray-Configs | ⭐201 | 2026-10-30 |
-| tglaoshiji/nodeshare | ⭐198 | 2026-10-30 |
-| iboxz/free-v2ray-collector | ⭐191 | 2026-10-30 |
-| xyfqzy/free-nodes | ⭐191 | 2026-10-30 |
-| mheidari98/.proxy | ⭐191 | 2026-10-30 |
-| xOS/Config | ⭐183 | 2026-10-30 |
-| HakurouKen/free-node | ⭐181 | 2026-10-30 |
-| V2RayRoot/V2RayConfig | ⭐175 | 2026-10-30 |
-| clashnodev2ray/clashnodev2ray.github.io | ⭐164 | 2026-10-30 |
-| junjun266/FreeProxyGo | ⭐163 | 2026-10-30 |
-| flclashnode/flclashnode.github.io | ⭐161 | 2026-10-30 |
-
-### 节点来源分布（去重后，前 20）
-
-- `NiREvil/vless/README→raw.githubusercontent.com`：2105 个节点
-- `VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/README→raw.githubusercontent.com`：435 个节点
-- `whoahaow/rjsxrd/githubmirror/bypass/bypass-9.txt`：191 个节点
-- `nyeinkokoaung404/V2ray-Configs/All_Configs_Sub.txt`：72 个节点
-- `whoahaow/rjsxrd/githubmirror/bypass/bypass-8.txt`：59 个节点
-- `snakem982/proxypool/source/v2ray-2.txt`：52 个节点
-- `VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/README→www.xrayvip.com`：52 个节点
-- `iboxz/free-v2ray-collector/main/vless.txt`：43 个节点
-- `peasoft/NoMoreWalls/list.txt`：41 个节点
-- `whoahaow/rjsxrd/githubmirror/bypass/bypass-2.txt`：41 个节点
-- `barry-far/V2ray-Config/Sub3.txt`：38 个节点
-- `cbusifabcap/daily_free_vpn/sub/URI.yml`：32 个节点
-- `F0rc3Run/F0rc3Run/Best-Results/proxies.txt`：30 个节点
-- `whoahaow/rjsxrd/githubmirror/bypass/bypass-3.txt`：29 个节点
-- `whoahaow/rjsxrd/githubmirror/bypass/bypass-4.txt`：28 个节点
-- `whoahaow/rjsxrd/githubmirror/bypass/bypass-5.txt`：24 个节点
-- `barry-far/V2ray-Config/All_Configs_base64_Sub.txt`：22 个节点
-- `barry-far/V2ray-Config/Sub1.txt`：20 个节点
-- `whoahaow/rjsxrd/githubmirror/bypass/bypass-7.txt`：20 个节点
-- `VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/combine/clash.config.yaml`：18 个节点

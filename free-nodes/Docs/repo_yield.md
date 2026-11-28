@@ -2,6 +2,56 @@
 
 > 按日期倒序累积；同一天重跑会替换当天小节。归属按 1/N 分摊，避免转载型聚合站占据产量榜。
 
+## 2026-11-29 04:53
+
+- 原始提取：166536 条 → 去重后 33257 条（归属按「同一节点 N 个仓库各记 1/N」分摊）
+- 独有率 = 该仓库给出的节点里「只有它给」的比例；高独有率的小仓库比全量转载的大仓库更有价值
+- 仓库池：active 388 / 出池 57，今日 push 255 个，已实测 105 个
+
+| 仓库 | 原始 | 去重归属 | 覆盖节点 | 独有节点 | 独有率 | 当前分数 |
+|---|---|---|---|---|---|---|
+| rtwo2/FastNodes | 40000 | 16392.77 | 17996 | 15546 | 86% | 51.2 |
+| asgharkapk/Sub-Config-Extractor | 40000 | 9273.47 | 13900 | 6523 | 47% | 41.1 |
+| SoliSpirit/v2ray-configs | 24630 | 2773.17 | 6559 | 649 | 10% | 41.0 |
+| sakha1370/OpenRay | 14088 | 1157.54 | 2715 | 612 | 23% | 51.3 |
+| aviamastersgh/vpn-free-russia | 10172 | 1148.09 | 3757 | 151 | 4% | 47.5 |
+| rekt0ro/ProxyRift | 2910 | 593.7 | 1461 | 357 | 24% | 47.3 |
+| kasesm/Free-Config | 3840 | 459.59 | 1181 | 226 | 19% | 47.4 |
+| Barabama/FreeNodes | 3842 | 393.98 | 1383 | 148 | 11% | 39.8 |
+| MohammadBahemmat/V2ray-Collector | 1240 | 149.38 | 531 | 52 | 10% | 30.8 |
+| whoahaow/rjsxrd | 1139 | 111.63 | 374 | 44 | 12% | 41.8 |
+| yy1588133/proxy-pool | 1298 | 108.88 | 630 | 8 | 1% | 31.3 |
+| zueston/proxy-hub | 1773 | 96.16 | 557 | 18 | 3% | 30.7 |
+| 0xRadikal/Free-v2ray-Configs | 3788 | 76.75 | 623 | 0 | 0% | 44.8 |
+| Mehinator/Derafsh | 500 | 70.23 | 490 | 1 | 0% | 35.9 |
+| shabane/kamaji | 10908 | 61.0 | 568 | 2 | 0% | 30.8 |
+| igareck/vpn-configs-for-russia | 285 | 50.16 | 110 | 35 | 32% | 36.7 |
+| jichangx/free-nodes | 673 | 49.49 | 289 | 0 | 0% | 34.5 |
+| lucas8864/freesub | 1197 | 45.3 | 400 | 1 | 0% | 36.4 |
+| F0rc3Run/F0rc3Run | 1132 | 37.36 | 343 | 0 | 0% | 32.3 |
+| FLAT447/v2ray-lists | 108 | 32.63 | 73 | 16 | 22% | 42.9 |
+| YawStar/Proxy-Hunter | 1743 | 23.48 | 208 | 0 | 0% | 32.1 |
+| Areral/ScarletDevil | 0 | 22.74 | 85 | 0 | 0% | 22.2 |
+| free-proxy-nodes/free-nodes | 264 | 20.75 | 44 | 0 | 0% | 38.7 |
+| hysteria350/free-jichang | 132 | 20.75 | 44 | 0 | 0% | 28.8 |
+| JHC000abc/ProxyParseForSing-box | 55 | 16.43 | 84 | 0 | 0% | 34.7 |
+| HamoonSoleimani/Pr0xySh4rk | 184 | 13.61 | 119 | 0 | 0% | 42.8 |
+| hello-world-1989/cn-news | 6 | 12.5 | 26 | 4 | 15% | 53.9 |
+| ZendanTeam/SS44-sub | 398 | 12.47 | 133 | 0 | 0% | 37.8 |
+| snakem982/proxypool | 159 | 9.25 | 58 | 0 | 0% | 29.0 |
+| st0rer/proxy-sub | 50 | 5.23 | 27 | 0 | 0% | 40.1 |
+| zhuhaiuk/free-nodes | 10 | 4.84 | 34 | 0 | 0% | 42.7 |
+| ermaozi01/free_clash_vpn | 0 | 3.59 | 27 | 0 | 0% | 25.1 |
+| WhiteDNS/WhiteVPN | 12 | 2.9 | 18 | 0 | 0% | 30.6 |
+| grisha-seleznev/free-vless-keys-russia | 0 | 2.09 | 7 | 0 | 0% | 18.9 |
+| HotDrify/drifyconfigs | 0 | 1.28 | 4 | 0 | 0% | 11.3 |
+| 10Dream/sub-mod | 0 | 1.2 | 3 | 0 | 0% | 12.3 |
+| VoroninaYanina/free-nodes | 0 | 0.75 | 3 | 0 | 0% | 20.6 |
+| crashgfw/free-airport-nodes | 0 | 0.75 | 3 | 0 | 0% | 8.1 |
+| R3ZARAHIMI/tg-v2ray-configs-every2h | 0 | 0.5 | 2 | 0 | 0% | 20.7 |
+| ishalumi/proxy-node-collector | 0 | 0.25 | 1 | 0 | 0% | 17.0 |
+| … | 共 43 个仓库 | | | | | |
+
 ## 2026-11-28 21:11
 
 - 原始提取：209458 条 → 去重后 35697 条（归属按「同一节点 N 个仓库各记 1/N」分摊）
