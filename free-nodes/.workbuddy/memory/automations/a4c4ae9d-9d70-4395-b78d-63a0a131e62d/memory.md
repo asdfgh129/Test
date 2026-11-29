@@ -593,3 +593,24 @@
   本机休眠造成空档后，`history[-7:]` 里最慢那晚要等新条目攒够 7 条才滚出，中间会一直维持 on，别再逐日重算日期；
   ② 同一采集日出现两条 history/两次 summary 时，以 `updated_at`/`generated_at` 较新的为准
 
+## 2026-11-29 晚 23:46（第三十二次记录：GATE: done，未跑验证）
+
+- 开工前：taskkill 四内核均「没有找到进程」；`tasklist //FI "IMAGENAME eq python.exe"` 无结果 → 无并发窗口、无残留
+- 闸门退出码 0：采集日 **2026-11-29（生成于 22:46:52）**，四核均「已测满单轮上限」，各按自己 cap：
+  v2ray **2509/2500**、xray 1013/1000、clash 1014/1000、singbox 1021/1000，`elapsed_min=36.2`
+- 本日可用（summary.ok）：v2ray 32 / xray **85** / clash 36 / singbox 72 = 合计 **225**；四核 `partial=false`、`exhausted=false`
+  - 主清单 15633 条全 TCP 可达（中位 236ms）、采集总量 52427；仓库效率 34 有产出 / 15 解析不到 / 0 下载失败（产出率 69%）
+- 按 11-26 的教训做了闸门之外的三项核对，**全部齐全**：`health_check.json` 的 `date=2026-11-29`、
+  `generated_at=22:47:42`；`HEAD` = `51512a8 chore(free-nodes): 更新 2026-11-29 免费节点订阅`（今日第三次提交）
+  ⇒ 第一窗口验证/自检/发布三件事都做了，本窗口无需补做任何一步
+- 自检 0 critical / **2 warn**（比前几晚少 1 条：本次「高贡献仓库 0 条」未触发，`下载失败 0`）：
+  v2ray 可用率 1.3%（32/2509，已测满 cap 2500 ⇒ 源池质量，与 11-13/20/24/28 同型）、镜像失效 11/13（环境，可用 2 个）。
+  **未改任何代码、未调任何参数**（无 critical，按规则不动手）
+- 尾巴检查（写本文件前）：无 `.git/free-nodes-pending-push.json`；`rev-list --left-right --count origin/master...HEAD` = 0/0；
+  `git status --short -- free-nodes .github` 两项，均为 automation memory（`2026-11-29.md` ?? + 主窗口 a3d7bb22 memory M）
+- 开关：本次未跑 `--first-window`，故未读 `window_switch.json`（闸门 done 不启验证，读它无意义）
+- 本窗口零验证、零自检、零修复；写完本文件后 publish 一次收掉 memory 尾巴
+- **给后续窗口的要点**：① 今晚四核 cap 是 2500/1000/1000/1000（xray/clash/singbox 齐贴 `--min-test 800`~1000 档），
+  与 11-28 晚的 2500/1000/1000/1000 相同，属弹性反推稳态，别当成「测少了」；
+  ② 自检 warn 条数会随上游状态浮动（本次 2、前几晚 3），比对时看**类别**不看条数
+
