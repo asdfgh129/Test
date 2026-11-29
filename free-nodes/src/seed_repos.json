@@ -5,20 +5,13 @@
    "stars": 680,
    "contributed": 345,
    "last_collected": "2026-11-29",
-   "tested": 53,
-   "ok": 28,
-   "avail_rate": 0.528,
-   "avg_latency": 914,
-   "quality": 61.5,
-   "last_tested": "2026-11-28",
+   "tested": 56,
+   "ok": 37,
+   "avail_rate": 0.661,
+   "avg_latency": 1185,
+   "quality": 69.2,
+   "last_tested": "2026-11-29",
    "quality_history": [
-    {
-     "date": "2026-11-22",
-     "tested": 11,
-     "ok": 2,
-     "rate": 0.182,
-     "latency": 2260
-    },
     {
      "date": "2026-11-23",
      "tested": 14,
@@ -46,6 +39,13 @@
      "ok": 12,
      "rate": 0.857,
      "latency": 914
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 14,
+     "ok": 11,
+     "rate": 0.786,
+     "latency": 1185
     }
    ],
    "first_seen": "2026-11-13",
@@ -140,18 +140,18 @@
      "fail": 0
     }
    ],
-   "score": 57.9,
+   "score": 61.1,
    "score_parts": {
-    "rate": 0.4521,
+    "rate": 0.5526,
     "yield": 0.3011,
     "fresh": 1.0,
-    "lat": 0.8172,
+    "lat": 0.763,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 53,
-     "ok": 28,
-     "raw": 0.5283
+     "tested": 56,
+     "ok": 37,
+     "raw": 0.6607
     },
     "yield_info": {
      "daily": 10.1,
@@ -161,7 +161,7 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 914
+     "avg_latency": 1185
     }
    },
    "push_days": 0
@@ -265,13 +265,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-23",
-     "tested": 1697,
-     "ok": 2,
-     "rate": 0.001,
-     "latency": 1108
-    },
-    {
      "date": "2026-11-24",
      "tested": 1327,
      "ok": 1,
@@ -298,26 +291,33 @@
      "ok": 3,
      "rate": 0.004,
      "latency": 1632
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 934,
+     "ok": 5,
+     "rate": 0.005,
+     "latency": 1658
     }
    ],
-   "tested": 6148,
-   "ok": 14,
-   "avail_rate": 0.002,
-   "avg_latency": 1632,
-   "last_tested": "2026-11-28",
+   "tested": 5385,
+   "ok": 17,
+   "avail_rate": 0.003,
+   "avg_latency": 1658,
+   "last_tested": "2026-11-29",
    "quality": 20.3,
    "score": 55.2,
    "score_parts": {
-    "rate": 0.0031,
+    "rate": 0.0041,
     "yield": 1.0,
     "fresh": 1.0,
-    "lat": 0.6736,
+    "lat": 0.6684,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 6148,
-     "ok": 14,
-     "raw": 0.0023
+     "tested": 5385,
+     "ok": 17,
+     "raw": 0.0032
     },
     "yield_info": {
      "daily": 13507.8,
@@ -327,7 +327,7 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 1632
+     "avg_latency": 1658
     }
    },
    "push_days": 0
@@ -337,20 +337,13 @@
    "stars": 257,
    "contributed": 715235,
    "last_collected": "2026-11-29",
-   "tested": 3862,
-   "ok": 86,
-   "avail_rate": 0.022,
-   "avg_latency": 915,
-   "quality": 26.1,
-   "last_tested": "2026-11-28",
+   "tested": 3786,
+   "ok": 104,
+   "avail_rate": 0.027,
+   "avg_latency": 1412,
+   "quality": 23.4,
+   "last_tested": "2026-11-29",
    "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 645,
-     "ok": 8,
-     "rate": 0.012,
-     "latency": 683
-    },
     {
      "date": "2026-11-24",
      "tested": 786,
@@ -378,6 +371,13 @@
      "ok": 11,
      "rate": 0.023,
      "latency": 915
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 569,
+     "ok": 26,
+     "rate": 0.046,
+     "latency": 1412
     }
    ],
    "first_seen": "2026-11-13",
@@ -472,18 +472,18 @@
      "fail": 0
     }
    ],
-   "score": 55.2,
+   "score": 53.9,
    "score_parts": {
-    "rate": 0.0234,
+    "rate": 0.0286,
     "yield": 0.8808,
     "fresh": 1.0,
-    "lat": 0.817,
+    "lat": 0.7176,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 3862,
-     "ok": 86,
-     "raw": 0.0223
+     "tested": 3786,
+     "ok": 104,
+     "raw": 0.0275
     },
     "yield_info": {
      "daily": 1154.9,
@@ -493,7 +493,7 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 915
+     "avg_latency": 1412
     }
    },
    "push_days": 0
@@ -561,13 +561,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-23",
-     "tested": 1330,
-     "ok": 9,
-     "rate": 0.007,
-     "latency": 2421
-    },
-    {
      "date": "2026-11-24",
      "tested": 1274,
      "ok": 0,
@@ -594,20 +587,27 @@
      "ok": 1,
      "rate": 0.002,
      "latency": 1930
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 861,
+     "ok": 1,
+     "rate": 0.001,
+     "latency": 1439
     }
    ],
-   "score": 51.7,
+   "score": 53.1,
    "score_parts": {
-    "rate": 0.0046,
+    "rate": 0.0027,
     "yield": 0.8924,
     "fresh": 1.0,
-    "lat": 0.614,
+    "lat": 0.7122,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 3444,
-     "ok": 11,
-     "raw": 0.0032
+     "tested": 2975,
+     "ok": 3,
+     "raw": 0.001
     },
     "yield_info": {
      "daily": 1266.8,
@@ -617,152 +617,16 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 1930
+     "avg_latency": 1439
     }
    },
    "push_days": 0,
-   "tested": 3444,
-   "ok": 11,
-   "avail_rate": 0.003,
-   "avg_latency": 1930,
-   "last_tested": "2026-11-28",
-   "quality": 18.6
-  },
-  {
-   "full_name": "kasesm/Free-Config",
-   "stars": 43,
-   "contributed": 82478,
-   "first_seen": "",
-   "last_seen": "2026-11-29",
-   "last_push": "2026-11-29",
-   "last_collected": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-21",
-     "raw": 8002,
-     "uniq": 661.65,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-22",
-     "raw": 3912,
-     "uniq": 743.48,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-23",
-     "raw": 11452,
-     "uniq": 858.27,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-24",
-     "raw": 4096,
-     "uniq": 527.88,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-25",
-     "raw": 3968,
-     "uniq": 362.94,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-26",
-     "raw": 4048,
-     "uniq": 409.1,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-27",
-     "raw": 4038,
-     "uniq": 462.49,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-28",
-     "raw": 3882,
-     "uniq": 399.01,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 3882,
-     "uniq": 436.54,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 676,
-     "ok": 5,
-     "rate": 0.007,
-     "latency": 1735
-    },
-    {
-     "date": "2026-11-24",
-     "tested": 604,
-     "ok": 1,
-     "rate": 0.002,
-     "latency": 2755
-    },
-    {
-     "date": "2026-11-25",
-     "tested": 253,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
-     "date": "2026-11-26",
-     "tested": 972,
-     "ok": 1,
-     "rate": 0.001,
-     "latency": 2687
-    },
-    {
-     "date": "2026-11-28",
-     "tested": 263,
-     "ok": 2,
-     "rate": 0.008,
-     "latency": 1077
-    }
-   ],
-   "score": 51.3,
-   "score_parts": {
-    "rate": 0.005,
-    "yield": 0.7749,
-    "fresh": 1.0,
-    "lat": 0.7846,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 2768,
-     "ok": 9,
-     "raw": 0.0033
-    },
-    "yield_info": {
-     "daily": 493.7,
-     "uniq_7d": 3456.2
-    },
-    "fresh_info": {
-     "push_days": 0
-    },
-    "lat_info": {
-     "avg_latency": 1077
-    }
-   },
-   "push_days": 0,
-   "tested": 2768,
-   "ok": 9,
-   "avail_rate": 0.003,
-   "avg_latency": 1077,
-   "last_tested": "2026-11-28",
-   "quality": 23.7
+   "tested": 2975,
+   "ok": 3,
+   "avail_rate": 0.001,
+   "avg_latency": 1439,
+   "last_tested": "2026-11-29",
+   "quality": 21.4
   },
   {
    "full_name": "rekt0ro/ProxyRift",
@@ -863,13 +727,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-23",
-     "tested": 207,
-     "ok": 38,
-     "rate": 0.184,
-     "latency": 2133
-    },
-    {
      "date": "2026-11-24",
      "tested": 339,
      "ok": 18,
@@ -896,26 +753,33 @@
      "ok": 55,
      "rate": 0.141,
      "latency": 2076
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 400,
+     "ok": 66,
+     "rate": 0.165,
+     "latency": 1945
     }
    ],
-   "tested": 1871,
-   "ok": 176,
-   "avail_rate": 0.094,
-   "avg_latency": 2076,
-   "last_tested": "2026-11-28",
-   "quality": 24.1,
-   "score": 50.9,
+   "tested": 2064,
+   "ok": 204,
+   "avail_rate": 0.099,
+   "avg_latency": 1945,
+   "last_tested": "2026-11-29",
+   "quality": 25.3,
+   "score": 51.5,
    "score_parts": {
-    "rate": 0.0957,
+    "rate": 0.1003,
     "yield": 0.733,
     "fresh": 1.0,
-    "lat": 0.5848,
+    "lat": 0.611,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 1871,
-     "ok": 176,
-     "raw": 0.0941
+     "tested": 2064,
+     "ok": 204,
+     "raw": 0.0988
     },
     "yield_info": {
      "daily": 353.0,
@@ -925,7 +789,173 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 2076
+     "avg_latency": 1945
+    }
+   },
+   "push_days": 0
+  },
+  {
+   "full_name": "zhuhaiuk/free-nodes",
+   "stars": 474,
+   "contributed": 683,
+   "last_collected": "2026-11-29",
+   "tested": 109,
+   "ok": 46,
+   "avail_rate": 0.422,
+   "avg_latency": 1872,
+   "quality": 48.3,
+   "last_tested": "2026-11-29",
+   "quality_history": [
+    {
+     "date": "2026-11-24",
+     "tested": 19,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-25",
+     "tested": 1,
+     "ok": 1,
+     "rate": 1.0,
+     "latency": 1776
+    },
+    {
+     "date": "2026-11-26",
+     "tested": 37,
+     "ok": 20,
+     "rate": 0.541,
+     "latency": 1650
+    },
+    {
+     "date": "2026-11-28",
+     "tested": 32,
+     "ok": 10,
+     "rate": 0.312,
+     "latency": 2272
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 20,
+     "ok": 15,
+     "rate": 0.75,
+     "latency": 1872
+    }
+   ],
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-11-29",
+   "last_push": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-16",
+     "raw": 14,
+     "uniq": 2.81,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-17",
+     "raw": 31,
+     "uniq": 2.95,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-18",
+     "raw": 8,
+     "uniq": 2.06,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-19",
+     "raw": 16,
+     "uniq": 3.08,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-20",
+     "raw": 11,
+     "uniq": 4.31,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-21",
+     "raw": 12,
+     "uniq": 2.75,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-22",
+     "raw": 8,
+     "uniq": 5.42,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-23",
+     "raw": 3,
+     "uniq": 2.82,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-24",
+     "raw": 16,
+     "uniq": 3.3,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-25",
+     "raw": 12,
+     "uniq": 3.77,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-26",
+     "raw": 24,
+     "uniq": 4.17,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-27",
+     "raw": 12,
+     "uniq": 4.1,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-28",
+     "raw": 15,
+     "uniq": 8.28,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 15,
+     "uniq": 5.57,
+     "fail": 0
+    }
+   ],
+   "score": 50.6,
+   "score_parts": {
+    "rate": 0.3953,
+    "yield": 0.2146,
+    "fresh": 1.0,
+    "lat": 0.6256,
+    "penalty": 1.0,
+    "penalty_reasons": [],
+    "rate_info": {
+     "tested": 109,
+     "ok": 46,
+     "raw": 0.422
+    },
+    "yield_info": {
+     "daily": 4.6,
+     "uniq_7d": 32.0
+    },
+    "fresh_info": {
+     "push_days": 0
+    },
+    "lat_info": {
+     "avg_latency": 1872
     }
    },
    "push_days": 0
@@ -935,20 +965,13 @@
    "stars": 952,
    "contributed": 427777,
    "last_collected": "2026-11-29",
-   "tested": 335,
-   "ok": 63,
-   "avail_rate": 0.188,
-   "avg_latency": 2720,
-   "quality": 26.8,
-   "last_tested": "2026-11-28",
+   "tested": 469,
+   "ok": 64,
+   "avail_rate": 0.136,
+   "avg_latency": 1967,
+   "quality": 27.7,
+   "last_tested": "2026-11-29",
    "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 55,
-     "ok": 20,
-     "rate": 0.364,
-     "latency": 1599
-    },
     {
      "date": "2026-11-24",
      "tested": 22,
@@ -976,6 +999,13 @@
      "ok": 10,
      "rate": 0.119,
      "latency": 2720
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 189,
+     "ok": 21,
+     "rate": 0.111,
+     "latency": 1967
     }
    ],
    "first_seen": "2026-11-13",
@@ -1070,18 +1100,18 @@
      "fail": 0
     }
    ],
-   "score": 48.8,
+   "score": 49.0,
    "score_parts": {
-    "rate": 0.1915,
+    "rate": 0.1411,
     "yield": 0.5709,
     "fresh": 1.0,
-    "lat": 0.456,
+    "lat": 0.6066,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 335,
-     "ok": 63,
-     "raw": 0.1881
+     "tested": 469,
+     "ok": 64,
+     "raw": 0.1365
     },
     "yield_info": {
      "daily": 95.7,
@@ -1091,7 +1121,7 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 2720
+     "avg_latency": 1967
     }
    },
    "push_days": 0
@@ -1195,13 +1225,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-23",
-     "tested": 2,
-     "ok": 1,
-     "rate": 0.5,
-     "latency": 3474
-    },
-    {
      "date": "2026-11-24",
      "tested": 30,
      "ok": 0,
@@ -1228,20 +1251,27 @@
      "ok": 5,
      "rate": 0.139,
      "latency": 1393
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 88,
+     "ok": 10,
+     "rate": 0.114,
+     "latency": 1919
     }
    ],
-   "score": 47.8,
+   "score": 46.4,
    "score_parts": {
-    "rate": 0.0943,
+    "rate": 0.098,
     "yield": 0.5292,
     "fresh": 1.0,
-    "lat": 0.7214,
+    "lat": 0.6162,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 139,
-     "ok": 10,
-     "raw": 0.0719
+     "tested": 225,
+     "ok": 19,
+     "raw": 0.0844
     },
     "yield_info": {
      "daily": 68.2,
@@ -1251,16 +1281,16 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 1393
+     "avg_latency": 1919
     }
    },
    "push_days": 0,
-   "tested": 139,
-   "ok": 10,
-   "avail_rate": 0.072,
-   "avg_latency": 1393,
-   "last_tested": "2026-11-28",
-   "quality": 26.7
+   "tested": 225,
+   "ok": 19,
+   "avail_rate": 0.084,
+   "avg_latency": 1919,
+   "last_tested": "2026-11-29",
+   "quality": 24.4
   },
   {
    "full_name": "HamoonSoleimani/Pr0xySh4rk",
@@ -1361,13 +1391,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-23",
-     "tested": 17,
-     "ok": 5,
-     "rate": 0.294,
-     "latency": 1833
-    },
-    {
      "date": "2026-11-24",
      "tested": 5,
      "ok": 0,
@@ -1394,20 +1417,27 @@
      "ok": 2,
      "rate": 0.182,
      "latency": 1882
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 18,
+     "ok": 3,
+     "rate": 0.167,
+     "latency": 1902
     }
    ],
-   "score": 46.9,
+   "score": 45.9,
    "score_parts": {
-    "rate": 0.1957,
+    "rate": 0.172,
     "yield": 0.3892,
     "fresh": 1.0,
-    "lat": 0.6236,
+    "lat": 0.6196,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 72,
-     "ok": 13,
-     "raw": 0.1806
+     "tested": 73,
+     "ok": 11,
+     "raw": 0.1507
     },
     "yield_info": {
      "daily": 21.6,
@@ -1417,16 +1447,16 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 1882
+     "avg_latency": 1902
     }
    },
    "push_days": 0,
-   "tested": 72,
-   "ok": 13,
-   "avail_rate": 0.181,
-   "avg_latency": 1882,
-   "last_tested": "2026-11-28",
-   "quality": 31.4
+   "tested": 73,
+   "ok": 11,
+   "avail_rate": 0.151,
+   "avg_latency": 1902,
+   "last_tested": "2026-11-29",
+   "quality": 29.2
   },
   {
    "full_name": "FLAT447/v2ray-lists",
@@ -1527,13 +1557,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-23",
-     "tested": 91,
-     "ok": 7,
-     "rate": 0.077,
-     "latency": 1928
-    },
-    {
      "date": "2026-11-24",
      "tested": 62,
      "ok": 5,
@@ -1560,20 +1583,27 @@
      "ok": 4,
      "rate": 0.1,
      "latency": 1545
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 61,
+     "ok": 7,
+     "rate": 0.115,
+     "latency": 2281
     }
    ],
-   "score": 46.8,
+   "score": 45.1,
    "score_parts": {
-    "rate": 0.0976,
+    "rate": 0.1089,
     "yield": 0.5021,
     "fresh": 1.0,
-    "lat": 0.691,
+    "lat": 0.5438,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 267,
+     "tested": 237,
      "ok": 23,
-     "raw": 0.0861
+     "raw": 0.097
     },
     "yield_info": {
      "daily": 54.7,
@@ -1583,182 +1613,16 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 1545
+     "avg_latency": 2281
     }
    },
    "push_days": 0,
-   "tested": 267,
+   "tested": 237,
    "ok": 23,
-   "avail_rate": 0.086,
-   "avg_latency": 1545,
-   "last_tested": "2026-11-28",
-   "quality": 26.7
-  },
-  {
-   "full_name": "zhuhaiuk/free-nodes",
-   "stars": 474,
-   "contributed": 683,
-   "last_collected": "2026-11-29",
-   "tested": 92,
-   "ok": 32,
-   "avail_rate": 0.348,
-   "avg_latency": 2272,
-   "quality": 40.7,
-   "last_tested": "2026-11-28",
-   "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 3,
-     "ok": 1,
-     "rate": 0.333,
-     "latency": 3198
-    },
-    {
-     "date": "2026-11-24",
-     "tested": 19,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
-     "date": "2026-11-25",
-     "tested": 1,
-     "ok": 1,
-     "rate": 1.0,
-     "latency": 1776
-    },
-    {
-     "date": "2026-11-26",
-     "tested": 37,
-     "ok": 20,
-     "rate": 0.541,
-     "latency": 1650
-    },
-    {
-     "date": "2026-11-28",
-     "tested": 32,
-     "ok": 10,
-     "rate": 0.312,
-     "latency": 2272
-    }
-   ],
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-29",
-   "last_push": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-16",
-     "raw": 14,
-     "uniq": 2.81,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-17",
-     "raw": 31,
-     "uniq": 2.95,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-18",
-     "raw": 8,
-     "uniq": 2.06,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-19",
-     "raw": 16,
-     "uniq": 3.08,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-20",
-     "raw": 11,
-     "uniq": 4.31,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-21",
-     "raw": 12,
-     "uniq": 2.75,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-22",
-     "raw": 8,
-     "uniq": 5.42,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-23",
-     "raw": 3,
-     "uniq": 2.82,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-24",
-     "raw": 16,
-     "uniq": 3.3,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-25",
-     "raw": 12,
-     "uniq": 3.77,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-26",
-     "raw": 24,
-     "uniq": 4.17,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-27",
-     "raw": 12,
-     "uniq": 4.1,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-28",
-     "raw": 15,
-     "uniq": 8.28,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 15,
-     "uniq": 5.57,
-     "fail": 0
-    }
-   ],
-   "score": 46.8,
-   "score_parts": {
-    "rate": 0.3304,
-    "yield": 0.2146,
-    "fresh": 1.0,
-    "lat": 0.5456,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 92,
-     "ok": 32,
-     "raw": 0.3478
-    },
-    "yield_info": {
-     "daily": 4.6,
-     "uniq_7d": 32.0
-    },
-    "fresh_info": {
-     "push_days": 0
-    },
-    "lat_info": {
-     "avg_latency": 2272
-    }
-   },
-   "push_days": 0
+   "avail_rate": 0.097,
+   "avg_latency": 2281,
+   "last_tested": "2026-11-29",
+   "quality": 23.1
   },
   {
    "full_name": "whoahaow/rjsxrd",
@@ -1829,13 +1693,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-23",
-     "tested": 50,
-     "ok": 9,
-     "rate": 0.18,
-     "latency": 2619
-    },
-    {
      "date": "2026-11-24",
      "tested": 183,
      "ok": 0,
@@ -1862,20 +1719,27 @@
      "ok": 2,
      "rate": 0.056,
      "latency": 2068
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 24,
+     "ok": 2,
+     "rate": 0.083,
+     "latency": 2712
     }
    ],
-   "score": 45.9,
+   "score": 43.7,
    "score_parts": {
-    "rate": 0.0252,
+    "rate": 0.018,
     "yield": 0.6426,
     "fresh": 1.0,
-    "lat": 0.5864,
+    "lat": 0.4576,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 893,
-     "ok": 18,
-     "raw": 0.0202
+     "tested": 867,
+     "ok": 11,
+     "raw": 0.0127
     },
     "yield_info": {
      "daily": 170.6,
@@ -1885,212 +1749,16 @@
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 2068
+     "avg_latency": 2712
     }
    },
    "push_days": 0,
-   "tested": 893,
-   "ok": 18,
-   "avail_rate": 0.02,
-   "avg_latency": 2068,
-   "last_tested": "2026-11-28",
-   "quality": 19.0
-  },
-  {
-   "full_name": "SoliSpirit/v2ray-configs",
-   "stars": 654,
-   "contributed": 292763,
-   "first_seen": "",
-   "last_seen": "2026-11-29",
-   "last_push": "2026-11-29",
-   "last_collected": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-22",
-     "raw": 0,
-     "uniq": 0.99,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-23",
-     "raw": 24943,
-     "uniq": 3664.51,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-24",
-     "raw": 23637,
-     "uniq": 3631.93,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-25",
-     "raw": 24004,
-     "uniq": 2348.42,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-26",
-     "raw": 24283,
-     "uniq": 2388.8,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-27",
-     "raw": 24670,
-     "uniq": 2823.44,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-28",
-     "raw": 24498,
-     "uniq": 2363.91,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 24737,
-     "uniq": 2615.01,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 1699,
-     "ok": 10,
-     "rate": 0.006,
-     "latency": 1798
-    },
-    {
-     "date": "2026-11-24",
-     "tested": 1326,
-     "ok": 1,
-     "rate": 0.001,
-     "latency": 2159
-    },
-    {
-     "date": "2026-11-25",
-     "tested": 952,
-     "ok": 1,
-     "rate": 0.001,
-     "latency": 3148
-    },
-    {
-     "date": "2026-11-26",
-     "tested": 716,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
-     "date": "2026-11-28",
-     "tested": 142,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    }
-   ],
-   "score": 45.0,
-   "score_parts": {
-    "rate": 0.0035,
-    "yield": 0.9929,
-    "fresh": 1.0,
-    "lat": 0.0,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 4835,
-     "ok": 12,
-     "raw": 0.0025
-    },
-    "yield_info": {
-     "daily": 2833.7,
-     "uniq_7d": 19836.0
-    },
-    "fresh_info": {
-     "push_days": 0
-    },
-    "lat_info": {
-     "avg_latency": null
-    }
-   },
-   "push_days": 0,
-   "tested": 4835,
-   "ok": 12,
-   "avail_rate": 0.002,
-   "avg_latency": null,
-   "last_tested": "2026-11-28",
-   "quality": 0.1
-  },
-  {
-   "full_name": "Barabama/FreeNodes",
-   "stars": 3468,
-   "contributed": 13172,
-   "first_seen": "",
-   "last_seen": "2026-11-29",
-   "last_push": "2026-11-29",
-   "last_collected": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-28",
-     "raw": 3842,
-     "uniq": 330.38,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 5488,
-     "uniq": 511.84,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-28",
-     "tested": 624,
-     "ok": 13,
-     "rate": 0.021,
-     "latency": 2293
-    }
-   ],
-   "score": 44.2,
-   "score_parts": {
-    "rate": 0.028,
-    "yield": 0.5993,
-    "fresh": 1.0,
-    "lat": 0.5414,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 624,
-     "ok": 13,
-     "raw": 0.0208
-    },
-    "yield_info": {
-     "daily": 120.3,
-     "uniq_7d": 842.2
-    },
-    "fresh_info": {
-     "push_days": 0
-    },
-    "lat_info": {
-     "avg_latency": 2293
-    }
-   },
-   "push_days": 0,
-   "tested": 624,
-   "ok": 13,
-   "avail_rate": 0.021,
-   "avg_latency": 2293,
-   "last_tested": "2026-11-28",
-   "quality": 17.7
+   "tested": 867,
+   "ok": 11,
+   "avail_rate": 0.013,
+   "avg_latency": 2712,
+   "last_tested": "2026-11-29",
+   "quality": 14.6
   },
   {
    "full_name": "free-proxy-nodes/free-nodes",
@@ -2231,268 +1899,140 @@
    "quality": 22.9
   },
   {
-   "full_name": "asgharkapk/Sub-Config-Extractor",
-   "stars": 63,
-   "contributed": 360000,
+   "full_name": "kasesm/Free-Config",
+   "stars": 43,
+   "contributed": 82478,
    "first_seen": "",
-   "last_seen": "2026-11-28",
-   "last_push": "2026-11-28",
-   "last_collected": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-25",
-     "raw": 40000,
-     "uniq": 9074.46,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-26",
-     "raw": 40000,
-     "uniq": 9448.67,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-27",
-     "raw": 40000,
-     "uniq": 10002.3,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-28",
-     "raw": 40000,
-     "uniq": 9026.37,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 40000,
-     "uniq": 8670.33,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-25",
-     "tested": 2291,
-     "ok": 10,
-     "rate": 0.004,
-     "latency": 1827
-    },
-    {
-     "date": "2026-11-26",
-     "tested": 1793,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
-     "date": "2026-11-28",
-     "tested": 754,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    }
-   ],
-   "score": 41.1,
-   "score_parts": {
-    "rate": 0.0031,
-    "yield": 1.0,
-    "fresh": 0.8,
-    "lat": 0.0,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 4838,
-     "ok": 10,
-     "raw": 0.0021
-    },
-    "yield_info": {
-     "daily": 6603.2,
-     "uniq_7d": 46222.1
-    },
-    "fresh_info": {
-     "push_days": 1
-    },
-    "lat_info": {
-     "avg_latency": null
-    }
-   },
-   "push_days": 1,
-   "tested": 4838,
-   "ok": 10,
-   "avail_rate": 0.002,
-   "avg_latency": null,
-   "last_tested": "2026-11-28",
-   "quality": 0.1
-  },
-  {
-   "full_name": "igareck/vpn-configs-for-russia",
-   "stars": 9869,
-   "contributed": 29491,
-   "last_collected": "2026-11-29",
-   "tested": 156,
-   "ok": 4,
-   "avail_rate": 0.026,
-   "avg_latency": 2509,
-   "quality": 16.8,
-   "last_tested": "2026-11-28",
-   "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 29,
-     "ok": 2,
-     "rate": 0.069,
-     "latency": 3420
-    },
-    {
-     "date": "2026-11-24",
-     "tested": 13,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
-     "date": "2026-11-25",
-     "tested": 20,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
-     "date": "2026-11-26",
-     "tested": 14,
-     "ok": 1,
-     "rate": 0.071,
-     "latency": 2329
-    },
-    {
-     "date": "2026-11-28",
-     "tested": 80,
-     "ok": 1,
-     "rate": 0.013,
-     "latency": 2509
-    }
-   ],
-   "first_seen": "2026-11-13",
    "last_seen": "2026-11-29",
    "last_push": "2026-11-29",
+   "last_collected": "2026-11-29",
    "state": "active",
    "evicted_at": "",
    "evict_reason": "",
    "yield_days": [
     {
-     "date": "2026-11-16",
-     "raw": 0,
-     "uniq": 6.52,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-17",
-     "raw": 0,
-     "uniq": 6.13,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-18",
-     "raw": 221,
-     "uniq": 22.19,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-19",
-     "raw": 290,
-     "uniq": 32.27,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-20",
-     "raw": 305,
-     "uniq": 40.55,
-     "fail": 0
-    },
-    {
      "date": "2026-11-21",
-     "raw": 288,
-     "uniq": 38.12,
+     "raw": 8002,
+     "uniq": 661.65,
      "fail": 0
     },
     {
      "date": "2026-11-22",
-     "raw": 235,
-     "uniq": 43.16,
+     "raw": 3912,
+     "uniq": 743.48,
      "fail": 0
     },
     {
      "date": "2026-11-23",
-     "raw": 249,
-     "uniq": 26.11,
+     "raw": 11452,
+     "uniq": 858.27,
      "fail": 0
     },
     {
      "date": "2026-11-24",
-     "raw": 465,
-     "uniq": 35.57,
+     "raw": 4096,
+     "uniq": 527.88,
      "fail": 0
     },
     {
      "date": "2026-11-25",
-     "raw": 151,
-     "uniq": 25.12,
+     "raw": 3968,
+     "uniq": 362.94,
      "fail": 0
     },
     {
      "date": "2026-11-26",
-     "raw": 280,
-     "uniq": 31.44,
+     "raw": 4048,
+     "uniq": 409.1,
      "fail": 0
     },
     {
      "date": "2026-11-27",
-     "raw": 275,
-     "uniq": 34.85,
+     "raw": 4038,
+     "uniq": 462.49,
      "fail": 0
     },
     {
      "date": "2026-11-28",
-     "raw": 326,
-     "uniq": 41.88,
+     "raw": 3882,
+     "uniq": 399.01,
      "fail": 0
     },
     {
      "date": "2026-11-29",
-     "raw": 289,
-     "uniq": 39.65,
+     "raw": 3882,
+     "uniq": 436.54,
      "fail": 0
     }
    ],
-   "score": 40.6,
+   "quality_history": [
+    {
+     "date": "2026-11-24",
+     "tested": 604,
+     "ok": 1,
+     "rate": 0.002,
+     "latency": 2755
+    },
+    {
+     "date": "2026-11-25",
+     "tested": 253,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-26",
+     "tested": 972,
+     "ok": 1,
+     "rate": 0.001,
+     "latency": 2687
+    },
+    {
+     "date": "2026-11-28",
+     "tested": 263,
+     "ok": 2,
+     "rate": 0.008,
+     "latency": 1077
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 119,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    }
+   ],
+   "score": 39.5,
    "score_parts": {
-    "rate": 0.0511,
-    "yield": 0.4423,
+    "rate": 0.004,
+    "yield": 0.7749,
     "fresh": 1.0,
-    "lat": 0.4982,
+    "lat": 0.0,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 156,
+     "tested": 2211,
      "ok": 4,
-     "raw": 0.0256
+     "raw": 0.0018
     },
     "yield_info": {
-     "daily": 33.5,
-     "uniq_7d": 234.6
+     "daily": 493.7,
+     "uniq_7d": 3456.2
     },
     "fresh_info": {
      "push_days": 0
     },
     "lat_info": {
-     "avg_latency": 2509
+     "avg_latency": null
     }
    },
-   "push_days": 0
+   "push_days": 0,
+   "tested": 2211,
+   "ok": 4,
+   "avail_rate": 0.002,
+   "avg_latency": null,
+   "last_tested": "2026-11-29",
+   "quality": 0.1
   },
   {
    "full_name": "st0rer/proxy-sub",
@@ -2571,20 +2111,27 @@
      "ok": 12,
      "rate": 0.522,
      "latency": 2385
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 32,
+     "ok": 7,
+     "rate": 0.219,
+     "latency": 2345
     }
    ],
-   "score": 40.2,
+   "score": 38.7,
    "score_parts": {
-    "rate": 0.375,
+    "rate": 0.3359,
     "yield": 0.2127,
     "fresh": 0.6,
-    "lat": 0.523,
+    "lat": 0.531,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 76,
-     "ok": 31,
-     "raw": 0.4079
+     "tested": 108,
+     "ok": 38,
+     "raw": 0.3519
     },
     "yield_info": {
      "daily": 4.5,
@@ -2594,106 +2141,16 @@
      "push_days": 2
     },
     "lat_info": {
-     "avg_latency": 2385
+     "avg_latency": 2345
     }
    },
    "push_days": 2,
-   "tested": 76,
-   "ok": 31,
-   "avail_rate": 0.408,
-   "avg_latency": 2385,
-   "last_tested": "2026-11-28",
-   "quality": 44.2
-  },
-  {
-   "full_name": "AzadNetCH/Clash",
-   "stars": 464,
-   "contributed": 5974,
-   "last_collected": "2026-11-29",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
-   "last_push": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-24",
-     "raw": 939,
-     "uniq": 56.79,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-25",
-     "raw": 939,
-     "uniq": 48.24,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-26",
-     "raw": 0,
-     "uniq": 0.09,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-27",
-     "raw": 0,
-     "uniq": 0.12,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-28",
-     "raw": 0,
-     "uniq": 0.12,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 1295,
-     "uniq": 66.75,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-24",
-     "tested": 494,
-     "ok": 1,
-     "rate": 0.002,
-     "latency": 2559
-    }
-   ],
-   "score": 37.9,
-   "score_parts": {
-    "rate": 0.0117,
-    "yield": 0.4049,
-    "fresh": 1.0,
-    "lat": 0.4882,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 494,
-     "ok": 1,
-     "raw": 0.002
-    },
-    "yield_info": {
-     "daily": 24.6,
-     "uniq_7d": 172.1
-    },
-    "fresh_info": {
-     "push_days": 0
-    },
-    "lat_info": {
-     "avg_latency": 2559
-    }
-   },
-   "push_days": 0,
-   "tested": 494,
-   "ok": 1,
-   "avail_rate": 0.002,
-   "avg_latency": 2559,
-   "last_tested": "2026-11-24",
-   "quality": 14.8
+   "tested": 108,
+   "ok": 38,
+   "avail_rate": 0.352,
+   "avg_latency": 2345,
+   "last_tested": "2026-11-29",
+   "quality": 40.6
   },
   {
    "full_name": "ZendanTeam/SS44-sub",
@@ -2777,20 +2234,27 @@
      "ok": 1,
      "rate": 0.25,
      "latency": 555
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 20,
+     "ok": 3,
+     "rate": 0.15,
+     "latency": 802
     }
    ],
-   "score": 37.8,
+   "score": 37.1,
    "score_parts": {
-    "rate": 0.1475,
+    "rate": 0.1481,
     "yield": 0.2637,
     "fresh": 0.6,
-    "lat": 0.889,
+    "lat": 0.8396,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 41,
-     "ok": 4,
-     "raw": 0.0976
+     "tested": 61,
+     "ok": 7,
+     "raw": 0.1148
     },
     "yield_info": {
      "daily": 7.3,
@@ -2800,82 +2264,16 @@
      "push_days": 2
     },
     "lat_info": {
-     "avg_latency": 555
+     "avg_latency": 802
     }
    },
    "push_days": 2,
-   "tested": 41,
-   "ok": 4,
-   "avail_rate": 0.098,
-   "avg_latency": 555,
-   "last_tested": "2026-11-28",
-   "quality": 33.5
-  },
-  {
-   "full_name": "lucas8864/freesub",
-   "stars": 4,
-   "contributed": 4926,
-   "first_seen": "",
-   "last_seen": "2026-11-23",
-   "last_push": "2026-11-27",
-   "last_collected": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-28",
-     "raw": 1410,
-     "uniq": 58.2,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 1230,
-     "uniq": 45.75,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-28",
-     "tested": 223,
-     "ok": 29,
-     "rate": 0.13,
-     "latency": 1591
-    }
-   ],
-   "score": 36.5,
-   "score_parts": {
-    "rate": 0.1399,
-    "yield": 0.3451,
-    "fresh": 0.6,
-    "lat": 0.6818,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 223,
-     "ok": 29,
-     "raw": 0.13
-    },
-    "yield_info": {
-     "daily": 14.8,
-     "uniq_7d": 104.0
-    },
-    "fresh_info": {
-     "push_days": 2
-    },
-    "lat_info": {
-     "avg_latency": 1591
-    }
-   },
-   "push_days": 2,
-   "tested": 223,
-   "ok": 29,
-   "avail_rate": 0.13,
-   "avg_latency": 1591,
-   "last_tested": "2026-11-28",
-   "quality": 29.6
+   "tested": 61,
+   "ok": 7,
+   "avail_rate": 0.115,
+   "avg_latency": 802,
+   "last_tested": "2026-11-29",
+   "quality": 33.2
   },
   {
    "full_name": "F0rc3Run/F0rc3Run",
@@ -3044,6 +2442,79 @@
    "push_days": 0
   },
   {
+   "full_name": "Barabama/FreeNodes",
+   "stars": 3468,
+   "contributed": 13172,
+   "first_seen": "",
+   "last_seen": "2026-11-29",
+   "last_push": "2026-11-29",
+   "last_collected": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-28",
+     "raw": 3842,
+     "uniq": 330.38,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 5488,
+     "uniq": 511.84,
+     "fail": 0
+    }
+   ],
+   "quality_history": [
+    {
+     "date": "2026-11-28",
+     "tested": 624,
+     "ok": 13,
+     "rate": 0.021,
+     "latency": 2293
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 335,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    }
+   ],
+   "score": 35.7,
+   "score_parts": {
+    "rate": 0.0184,
+    "yield": 0.5993,
+    "fresh": 1.0,
+    "lat": 0.0,
+    "penalty": 1.0,
+    "penalty_reasons": [],
+    "rate_info": {
+     "tested": 959,
+     "ok": 13,
+     "raw": 0.0136
+    },
+    "yield_info": {
+     "daily": 120.3,
+     "uniq_7d": 842.2
+    },
+    "fresh_info": {
+     "push_days": 0
+    },
+    "lat_info": {
+     "avg_latency": null
+    }
+   },
+   "push_days": 0,
+   "tested": 959,
+   "ok": 13,
+   "avail_rate": 0.014,
+   "avg_latency": null,
+   "last_tested": "2026-11-29",
+   "quality": 1.0
+  },
+  {
    "full_name": "YawStar/Proxy-Hunter",
    "stars": 11,
    "contributed": 51459,
@@ -3142,13 +2613,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-20",
-     "tested": 2,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
      "date": "2026-11-22",
      "tested": 8,
      "ok": 0,
@@ -3175,20 +2639,27 @@
      "ok": 0,
      "rate": 0.0,
      "latency": null
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 7,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
     }
    ],
-   "score": 36.1,
+   "score": 35.6,
    "score_parts": {
-    "rate": 0.1429,
+    "rate": 0.1296,
     "yield": 0.416,
     "fresh": 1.0,
     "lat": 0.0,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 29,
+     "tested": 34,
      "ok": 2,
-     "raw": 0.069
+     "raw": 0.0588
     },
     "yield_info": {
      "daily": 27.0,
@@ -3202,12 +2673,85 @@
     }
    },
    "push_days": 0,
-   "tested": 29,
+   "tested": 34,
    "ok": 2,
-   "avail_rate": 0.069,
+   "avail_rate": 0.059,
    "avg_latency": null,
-   "last_tested": "2026-11-28",
-   "quality": 4.8
+   "last_tested": "2026-11-29",
+   "quality": 4.1
+  },
+  {
+   "full_name": "lucas8864/freesub",
+   "stars": 4,
+   "contributed": 4926,
+   "first_seen": "",
+   "last_seen": "2026-11-23",
+   "last_push": "2026-11-27",
+   "last_collected": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-28",
+     "raw": 1410,
+     "uniq": 58.2,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 1230,
+     "uniq": 45.75,
+     "fail": 0
+    }
+   ],
+   "quality_history": [
+    {
+     "date": "2026-11-28",
+     "tested": 223,
+     "ok": 29,
+     "rate": 0.13,
+     "latency": 1591
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 44,
+     "ok": 6,
+     "rate": 0.136,
+     "latency": 1932
+    }
+   ],
+   "score": 35.4,
+   "score_parts": {
+    "rate": 0.1394,
+    "yield": 0.3451,
+    "fresh": 0.6,
+    "lat": 0.6136,
+    "penalty": 1.0,
+    "penalty_reasons": [],
+    "rate_info": {
+     "tested": 267,
+     "ok": 35,
+     "raw": 0.1311
+    },
+    "yield_info": {
+     "daily": 14.8,
+     "uniq_7d": 104.0
+    },
+    "fresh_info": {
+     "push_days": 2
+    },
+    "lat_info": {
+     "avg_latency": 1932
+    }
+   },
+   "push_days": 2,
+   "tested": 267,
+   "ok": 35,
+   "avail_rate": 0.131,
+   "avg_latency": 1932,
+   "last_tested": "2026-11-29",
+   "quality": 27.6
   },
   {
    "full_name": "yy1588133/proxy-pool",
@@ -3286,20 +2830,27 @@
      "ok": 0,
      "rate": 0.0,
      "latency": null
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 153,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
     }
    ],
-   "score": 35.2,
+   "score": 35.1,
    "score_parts": {
-    "rate": 0.0296,
+    "rate": 0.0247,
     "yield": 0.5626,
     "fresh": 1.0,
     "lat": 0.0,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 758,
+     "tested": 911,
      "ok": 18,
-     "raw": 0.0237
+     "raw": 0.0198
     },
     "yield_info": {
      "daily": 89.4,
@@ -3313,12 +2864,12 @@
     }
    },
    "push_days": 0,
-   "tested": 758,
+   "tested": 911,
    "ok": 18,
-   "avail_rate": 0.024,
+   "avail_rate": 0.02,
    "avg_latency": null,
-   "last_tested": "2026-11-28",
-   "quality": 1.7
+   "last_tested": "2026-11-29",
+   "quality": 1.4
   },
   {
    "full_name": "MohammadBahemmat/V2ray-Collector",
@@ -3389,13 +2940,6 @@
    ],
    "quality_history": [
     {
-     "date": "2026-11-23",
-     "tested": 52,
-     "ok": 1,
-     "rate": 0.019,
-     "latency": 2457
-    },
-    {
      "date": "2026-11-24",
      "tested": 252,
      "ok": 0,
@@ -3422,20 +2966,27 @@
      "ok": 0,
      "rate": 0.0,
      "latency": null
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 47,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
     }
    ],
-   "score": 35.0,
+   "score": 34.9,
    "score_parts": {
-    "rate": 0.0147,
+    "rate": 0.0124,
     "yield": 0.5755,
     "fresh": 1.0,
     "lat": 0.0,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 387,
-     "ok": 1,
-     "raw": 0.0026
+     "tested": 382,
+     "ok": 0,
+     "raw": 0.0
     },
     "yield_info": {
      "daily": 99.3,
@@ -3449,172 +3000,12 @@
     }
    },
    "push_days": 0,
-   "tested": 387,
-   "ok": 1,
-   "avail_rate": 0.003,
+   "tested": 382,
+   "ok": 0,
+   "avail_rate": 0.0,
    "avg_latency": null,
-   "last_tested": "2026-11-28",
-   "quality": 0.2
-  },
-  {
-   "full_name": "JHC000abc/ProxyParseForSing-box",
-   "stars": 5,
-   "contributed": 1505,
-   "first_seen": "",
-   "last_seen": "2026-11-26",
-   "last_push": "2026-11-26",
-   "last_collected": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-17",
-     "raw": 59,
-     "uniq": 10.39,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-18",
-     "raw": 64,
-     "uniq": 9.1,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-19",
-     "raw": 64,
-     "uniq": 11.52,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-20",
-     "raw": 64,
-     "uniq": 13.79,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-21",
-     "raw": 46,
-     "uniq": 10.47,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-22",
-     "raw": 59,
-     "uniq": 17.06,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-23",
-     "raw": 58,
-     "uniq": 11.99,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-24",
-     "raw": 36,
-     "uniq": 9.19,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-25",
-     "raw": 62,
-     "uniq": 13.01,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-26",
-     "raw": 55,
-     "uniq": 16.51,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-27",
-     "raw": 57,
-     "uniq": 18.59,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-28",
-     "raw": 57,
-     "uniq": 16.18,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 62,
-     "uniq": 19.58,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 2,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
-     "date": "2026-11-24",
-     "tested": 2,
-     "ok": 2,
-     "rate": 1.0,
-     "latency": 1364
-    },
-    {
-     "date": "2026-11-25",
-     "tested": 16,
-     "ok": 3,
-     "rate": 0.188,
-     "latency": 2223
-    },
-    {
-     "date": "2026-11-26",
-     "tested": 40,
-     "ok": 10,
-     "rate": 0.25,
-     "latency": 1571
-    },
-    {
-     "date": "2026-11-28",
-     "tested": 30,
-     "ok": 6,
-     "rate": 0.2,
-     "latency": 2098
-    }
-   ],
-   "score": 34.8,
-   "score_parts": {
-    "rate": 0.2364,
-    "yield": 0.3463,
-    "fresh": 0.4,
-    "lat": 0.5804,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 90,
-     "ok": 21,
-     "raw": 0.2333
-    },
-    "yield_info": {
-     "daily": 15.0,
-     "uniq_7d": 105.0
-    },
-    "fresh_info": {
-     "push_days": 3
-    },
-    "lat_info": {
-     "avg_latency": 2098
-    }
-   },
-   "push_days": 3,
-   "tested": 90,
-   "ok": 21,
-   "avail_rate": 0.233,
-   "avg_latency": 2098,
-   "last_tested": "2026-11-28",
-   "quality": 33.7
+   "last_tested": "2026-11-29",
+   "quality": 0.0
   },
   {
    "full_name": "ProblemTheCode/SylphNet-public",
@@ -3863,20 +3254,27 @@
      "ok": 15,
      "rate": 0.087,
      "latency": 2253
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 216,
+     "ok": 18,
+     "rate": 0.083,
+     "latency": 1953
     }
    ],
    "score": 34.4,
    "score_parts": {
-    "rate": 0.181,
+    "rate": 0.1582,
     "yield": 0.4374,
     "fresh": 0.4,
-    "lat": 0.5494,
+    "lat": 0.6094,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 687,
-     "ok": 123,
-     "raw": 0.179
+     "tested": 903,
+     "ok": 141,
+     "raw": 0.1561
     },
     "yield_info": {
      "daily": 32.2,
@@ -3886,68 +3284,176 @@
      "push_days": 3
     },
     "lat_info": {
-     "avg_latency": 2253
+     "avg_latency": 1953
     }
    },
    "push_days": 3,
-   "tested": 687,
-   "ok": 123,
-   "avail_rate": 0.179,
-   "avg_latency": 2253,
-   "last_tested": "2026-11-28",
-   "quality": 29.0
+   "tested": 903,
+   "ok": 141,
+   "avail_rate": 0.156,
+   "avg_latency": 1953,
+   "last_tested": "2026-11-29",
+   "quality": 29.2
   },
   {
-   "full_name": "VoroninaYanina/free-nodes",
-   "stars": 107,
-   "contributed": 264,
+   "full_name": "JHC000abc/ProxyParseForSing-box",
+   "stars": 5,
+   "contributed": 1505,
    "first_seen": "",
-   "last_seen": "2026-11-29",
-   "last_push": "2026-11-29",
+   "last_seen": "2026-11-26",
+   "last_push": "2026-11-26",
    "last_collected": "2026-11-29",
    "state": "active",
    "evicted_at": "",
    "evict_reason": "",
    "yield_days": [
     {
+     "date": "2026-11-17",
+     "raw": 59,
+     "uniq": 10.39,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-18",
+     "raw": 64,
+     "uniq": 9.1,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-19",
+     "raw": 64,
+     "uniq": 11.52,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-20",
+     "raw": 64,
+     "uniq": 13.79,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-21",
+     "raw": 46,
+     "uniq": 10.47,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-22",
+     "raw": 59,
+     "uniq": 17.06,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-23",
+     "raw": 58,
+     "uniq": 11.99,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-24",
+     "raw": 36,
+     "uniq": 9.19,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-25",
+     "raw": 62,
+     "uniq": 13.01,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-26",
+     "raw": 55,
+     "uniq": 16.51,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-27",
+     "raw": 57,
+     "uniq": 18.59,
+     "fail": 0
+    },
+    {
      "date": "2026-11-28",
-     "raw": 0,
-     "uniq": 0.75,
+     "raw": 57,
+     "uniq": 16.18,
      "fail": 0
     },
     {
      "date": "2026-11-29",
-     "raw": 264,
-     "uniq": 14.15,
+     "raw": 62,
+     "uniq": 19.58,
      "fail": 0
     }
    ],
-   "quality_history": [],
-   "score": 33.6,
+   "quality_history": [
+    {
+     "date": "2026-11-24",
+     "tested": 2,
+     "ok": 2,
+     "rate": 1.0,
+     "latency": 1364
+    },
+    {
+     "date": "2026-11-25",
+     "tested": 16,
+     "ok": 3,
+     "rate": 0.188,
+     "latency": 2223
+    },
+    {
+     "date": "2026-11-26",
+     "tested": 40,
+     "ok": 10,
+     "rate": 0.25,
+     "latency": 1571
+    },
+    {
+     "date": "2026-11-28",
+     "tested": 30,
+     "ok": 6,
+     "rate": 0.2,
+     "latency": 2098
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 120,
+     "ok": 24,
+     "rate": 0.2,
+     "latency": 2030
+    }
+   ],
+   "score": 34.3,
    "score_parts": {
-    "rate": 0.25,
-    "yield": 0.1425,
-    "fresh": 1.0,
-    "lat": 0.0,
+    "rate": 0.2193,
+    "yield": 0.3463,
+    "fresh": 0.4,
+    "lat": 0.594,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 0,
-     "ok": 0,
-     "raw": null
+     "tested": 208,
+     "ok": 45,
+     "raw": 0.2163
     },
     "yield_info": {
-     "daily": 2.1,
-     "uniq_7d": 14.9
+     "daily": 15.0,
+     "uniq_7d": 105.0
     },
     "fresh_info": {
-     "push_days": 0
+     "push_days": 3
     },
     "lat_info": {
-     "avg_latency": null
+     "avg_latency": 2030
     }
    },
-   "push_days": 0
+   "push_days": 3,
+   "tested": 208,
+   "ok": 45,
+   "avail_rate": 0.216,
+   "avg_latency": 2030,
+   "last_tested": "2026-11-29",
+   "quality": 32.9
   },
   {
    "full_name": "snakem982/proxypool",
@@ -4268,113 +3774,252 @@
    "quality": 5.7
   },
   {
-   "full_name": "grisha-seleznev/free-vless-keys-russia",
-   "stars": 6,
-   "contributed": 1025,
-   "first_seen": "",
-   "last_seen": "2026-11-29",
-   "last_push": "2026-11-29",
+   "full_name": "igareck/vpn-configs-for-russia",
+   "stars": 9869,
+   "contributed": 29491,
    "last_collected": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-23",
-     "raw": 100,
-     "uniq": 6.01,
-     "fail": 0
-    },
+   "tested": 277,
+   "ok": 2,
+   "avail_rate": 0.007,
+   "avg_latency": null,
+   "quality": 0.5,
+   "last_tested": "2026-11-29",
+   "quality_history": [
     {
      "date": "2026-11-24",
-     "raw": 82,
-     "uniq": 5.52,
-     "fail": 0
+     "tested": 13,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
     },
     {
      "date": "2026-11-25",
-     "raw": 76,
-     "uniq": 4.42,
-     "fail": 0
+     "tested": 20,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
     },
     {
      "date": "2026-11-26",
-     "raw": 112,
-     "uniq": 6.98,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-27",
-     "raw": 73,
-     "uniq": 5.73,
-     "fail": 0
+     "tested": 14,
+     "ok": 1,
+     "rate": 0.071,
+     "latency": 2329
     },
     {
      "date": "2026-11-28",
-     "raw": 100,
-     "uniq": 5.6,
-     "fail": 0
+     "tested": 80,
+     "ok": 1,
+     "rate": 0.013,
+     "latency": 2509
     },
     {
      "date": "2026-11-29",
-     "raw": 97,
-     "uniq": 6.02,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 5,
-     "ok": 2,
-     "rate": 0.4,
-     "latency": 2026
-    },
-    {
-     "date": "2026-11-24",
-     "tested": 28,
-     "ok": 1,
-     "rate": 0.036,
-     "latency": 1811
-    },
-    {
-     "date": "2026-11-25",
-     "tested": 11,
-     "ok": 1,
-     "rate": 0.091,
-     "latency": 2200
-    },
-    {
-     "date": "2026-11-26",
-     "tested": 13,
-     "ok": 2,
-     "rate": 0.154,
-     "latency": 2484
-    },
-    {
-     "date": "2026-11-28",
-     "tested": 8,
+     "tested": 150,
      "ok": 0,
      "rate": 0.0,
      "latency": null
     }
    ],
-   "score": 31.1,
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-11-29",
+   "last_push": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-16",
+     "raw": 0,
+     "uniq": 6.52,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-17",
+     "raw": 0,
+     "uniq": 6.13,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-18",
+     "raw": 221,
+     "uniq": 22.19,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-19",
+     "raw": 290,
+     "uniq": 32.27,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-20",
+     "raw": 305,
+     "uniq": 40.55,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-21",
+     "raw": 288,
+     "uniq": 38.12,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-22",
+     "raw": 235,
+     "uniq": 43.16,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-23",
+     "raw": 249,
+     "uniq": 26.11,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-24",
+     "raw": 465,
+     "uniq": 35.57,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-25",
+     "raw": 151,
+     "uniq": 25.12,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-26",
+     "raw": 280,
+     "uniq": 31.44,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-27",
+     "raw": 275,
+     "uniq": 34.85,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-28",
+     "raw": 326,
+     "uniq": 41.88,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 289,
+     "uniq": 39.65,
+     "fail": 0
+    }
+   ],
+   "score": 32.0,
    "score_parts": {
-    "rate": 0.1294,
-    "yield": 0.2386,
+    "rate": 0.0236,
+    "yield": 0.4423,
     "fresh": 1.0,
     "lat": 0.0,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 65,
-     "ok": 6,
-     "raw": 0.0923
+     "tested": 277,
+     "ok": 2,
+     "raw": 0.0072
     },
     "yield_info": {
-     "daily": 5.8,
-     "uniq_7d": 40.3
+     "daily": 33.5,
+     "uniq_7d": 234.6
+    },
+    "fresh_info": {
+     "push_days": 0
+    },
+    "lat_info": {
+     "avg_latency": null
+    }
+   },
+   "push_days": 0
+  },
+  {
+   "full_name": "AzadNetCH/Clash",
+   "stars": 464,
+   "contributed": 5974,
+   "last_collected": "2026-11-29",
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-11-29",
+   "last_push": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-24",
+     "raw": 939,
+     "uniq": 56.79,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-25",
+     "raw": 939,
+     "uniq": 48.24,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-26",
+     "raw": 0,
+     "uniq": 0.09,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-27",
+     "raw": 0,
+     "uniq": 0.12,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-28",
+     "raw": 0,
+     "uniq": 0.12,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 1295,
+     "uniq": 66.75,
+     "fail": 0
+    }
+   ],
+   "quality_history": [
+    {
+     "date": "2026-11-24",
+     "tested": 494,
+     "ok": 1,
+     "rate": 0.002,
+     "latency": 2559
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 1,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    }
+   ],
+   "score": 30.6,
+   "score_parts": {
+    "rate": 0.0117,
+    "yield": 0.4049,
+    "fresh": 1.0,
+    "lat": 0.0,
+    "penalty": 1.0,
+    "penalty_reasons": [],
+    "rate_info": {
+     "tested": 495,
+     "ok": 1,
+     "raw": 0.002
+    },
+    "yield_info": {
+     "daily": 24.6,
+     "uniq_7d": 172.1
     },
     "fresh_info": {
      "push_days": 0
@@ -4384,148 +4029,12 @@
     }
    },
    "push_days": 0,
-   "tested": 65,
-   "ok": 6,
-   "avail_rate": 0.092,
+   "tested": 495,
+   "ok": 1,
+   "avail_rate": 0.002,
    "avg_latency": null,
-   "last_tested": "2026-11-28",
-   "quality": 6.4
-  },
-  {
-   "full_name": "shabane/kamaji",
-   "stars": 174,
-   "contributed": 128502,
-   "first_seen": "",
-   "last_seen": "2026-11-28",
-   "last_push": "2026-11-28",
-   "last_collected": "2026-11-29",
-   "state": "active",
-   "evicted_at": "",
-   "evict_reason": "",
-   "yield_days": [
-    {
-     "date": "2026-11-21",
-     "raw": 0,
-     "uniq": 1.3,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-22",
-     "raw": 11294,
-     "uniq": 89.55,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-23",
-     "raw": 11294,
-     "uniq": 74.63,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-24",
-     "raw": 11294,
-     "uniq": 79.05,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-25",
-     "raw": 4147,
-     "uniq": 75.99,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-26",
-     "raw": 11330,
-     "uniq": 70.65,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-27",
-     "raw": 4167,
-     "uniq": 85.57,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-28",
-     "raw": 10908,
-     "uniq": 51.76,
-     "fail": 0
-    },
-    {
-     "date": "2026-11-29",
-     "raw": 10908,
-     "uniq": 57.4,
-     "fail": 0
-    }
-   ],
-   "quality_history": [
-    {
-     "date": "2026-11-23",
-     "tested": 5,
-     "ok": 2,
-     "rate": 0.4,
-     "latency": 2126
-    },
-    {
-     "date": "2026-11-24",
-     "tested": 45,
-     "ok": 1,
-     "rate": 0.022,
-     "latency": 3569
-    },
-    {
-     "date": "2026-11-25",
-     "tested": 8,
-     "ok": 2,
-     "rate": 0.25,
-     "latency": 1872
-    },
-    {
-     "date": "2026-11-26",
-     "tested": 104,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    },
-    {
-     "date": "2026-11-28",
-     "tested": 97,
-     "ok": 0,
-     "rate": 0.0,
-     "latency": null
-    }
-   ],
-   "score": 30.8,
-   "score_parts": {
-    "rate": 0.0358,
-    "yield": 0.5337,
-    "fresh": 0.8,
-    "lat": 0.0,
-    "penalty": 1.0,
-    "penalty_reasons": [],
-    "rate_info": {
-     "tested": 259,
-     "ok": 5,
-     "raw": 0.0193
-    },
-    "yield_info": {
-     "daily": 70.7,
-     "uniq_7d": 495.1
-    },
-    "fresh_info": {
-     "push_days": 1
-    },
-    "lat_info": {
-     "avg_latency": null
-    }
-   },
-   "push_days": 1,
-   "tested": 259,
-   "ok": 5,
-   "avail_rate": 0.019,
-   "avg_latency": null,
-   "last_tested": "2026-11-28",
-   "quality": 1.3
+   "last_tested": "2026-11-29",
+   "quality": 0.1
   },
   {
    "full_name": "WhiteDNS/WhiteVPN",
@@ -4670,6 +4179,266 @@
    "quality": 26.6
   },
   {
+   "full_name": "shabane/kamaji",
+   "stars": 174,
+   "contributed": 128502,
+   "first_seen": "",
+   "last_seen": "2026-11-28",
+   "last_push": "2026-11-28",
+   "last_collected": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-21",
+     "raw": 0,
+     "uniq": 1.3,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-22",
+     "raw": 11294,
+     "uniq": 89.55,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-23",
+     "raw": 11294,
+     "uniq": 74.63,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-24",
+     "raw": 11294,
+     "uniq": 79.05,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-25",
+     "raw": 4147,
+     "uniq": 75.99,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-26",
+     "raw": 11330,
+     "uniq": 70.65,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-27",
+     "raw": 4167,
+     "uniq": 85.57,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-28",
+     "raw": 10908,
+     "uniq": 51.76,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 10908,
+     "uniq": 57.4,
+     "fail": 0
+    }
+   ],
+   "quality_history": [
+    {
+     "date": "2026-11-24",
+     "tested": 45,
+     "ok": 1,
+     "rate": 0.022,
+     "latency": 3569
+    },
+    {
+     "date": "2026-11-25",
+     "tested": 8,
+     "ok": 2,
+     "rate": 0.25,
+     "latency": 1872
+    },
+    {
+     "date": "2026-11-26",
+     "tested": 104,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-28",
+     "tested": 97,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 2,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    }
+   ],
+   "score": 30.5,
+   "score_parts": {
+    "rate": 0.029,
+    "yield": 0.5337,
+    "fresh": 0.8,
+    "lat": 0.0,
+    "penalty": 1.0,
+    "penalty_reasons": [],
+    "rate_info": {
+     "tested": 256,
+     "ok": 3,
+     "raw": 0.0117
+    },
+    "yield_info": {
+     "daily": 70.7,
+     "uniq_7d": 495.1
+    },
+    "fresh_info": {
+     "push_days": 1
+    },
+    "lat_info": {
+     "avg_latency": null
+    }
+   },
+   "push_days": 1,
+   "tested": 256,
+   "ok": 3,
+   "avail_rate": 0.012,
+   "avg_latency": null,
+   "last_tested": "2026-11-29",
+   "quality": 0.8
+  },
+  {
+   "full_name": "grisha-seleznev/free-vless-keys-russia",
+   "stars": 6,
+   "contributed": 1025,
+   "first_seen": "",
+   "last_seen": "2026-11-29",
+   "last_push": "2026-11-29",
+   "last_collected": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-23",
+     "raw": 100,
+     "uniq": 6.01,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-24",
+     "raw": 82,
+     "uniq": 5.52,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-25",
+     "raw": 76,
+     "uniq": 4.42,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-26",
+     "raw": 112,
+     "uniq": 6.98,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-27",
+     "raw": 73,
+     "uniq": 5.73,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-28",
+     "raw": 100,
+     "uniq": 5.6,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 97,
+     "uniq": 6.02,
+     "fail": 0
+    }
+   ],
+   "quality_history": [
+    {
+     "date": "2026-11-24",
+     "tested": 28,
+     "ok": 1,
+     "rate": 0.036,
+     "latency": 1811
+    },
+    {
+     "date": "2026-11-25",
+     "tested": 11,
+     "ok": 1,
+     "rate": 0.091,
+     "latency": 2200
+    },
+    {
+     "date": "2026-11-26",
+     "tested": 13,
+     "ok": 2,
+     "rate": 0.154,
+     "latency": 2484
+    },
+    {
+     "date": "2026-11-28",
+     "tested": 8,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 4,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    }
+   ],
+   "score": 30.3,
+   "score_parts": {
+    "rate": 0.1071,
+    "yield": 0.2386,
+    "fresh": 1.0,
+    "lat": 0.0,
+    "penalty": 1.0,
+    "penalty_reasons": [],
+    "rate_info": {
+     "tested": 64,
+     "ok": 4,
+     "raw": 0.0625
+    },
+    "yield_info": {
+     "daily": 5.8,
+     "uniq_7d": 40.3
+    },
+    "fresh_info": {
+     "push_days": 0
+    },
+    "lat_info": {
+     "avg_latency": null
+    }
+   },
+   "push_days": 0,
+   "tested": 64,
+   "ok": 4,
+   "avail_rate": 0.062,
+   "avg_latency": null,
+   "last_tested": "2026-11-29",
+   "quality": 4.3
+  },
+  {
    "full_name": "zueston/proxy-hub",
    "stars": 2,
    "contributed": 15996,
@@ -4719,18 +4488,25 @@
      "ok": 0,
      "rate": 0.0,
      "latency": null
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 1,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
     }
    ],
-   "score": 30.4,
+   "score": 30.2,
    "score_parts": {
-    "rate": 0.1667,
+    "rate": 0.1613,
     "yield": 0.4713,
     "fresh": 0.6,
     "lat": 0.0,
     "penalty": 1.0,
     "penalty_reasons": [],
     "rate_info": {
-     "tested": 10,
+     "tested": 11,
      "ok": 0,
      "raw": 0.0
     },
@@ -4746,11 +4522,11 @@
     }
    },
    "push_days": 2,
-   "tested": 10,
+   "tested": 11,
    "ok": 0,
    "avail_rate": 0.0,
    "avg_latency": null,
-   "last_tested": "2026-11-24",
+   "last_tested": "2026-11-29",
    "quality": 0.0
   },
   {
@@ -10681,6 +10457,72 @@
    "avail_rate": 0.0,
    "avg_latency": null,
    "last_tested": "2026-11-13",
+   "quality": 0.0
+  },
+  {
+   "full_name": "VoroninaYanina/free-nodes",
+   "stars": 107,
+   "contributed": 264,
+   "first_seen": "",
+   "last_seen": "2026-11-29",
+   "last_push": "2026-11-29",
+   "last_collected": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-28",
+     "raw": 0,
+     "uniq": 0.75,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 264,
+     "uniq": 14.15,
+     "fail": 0
+    }
+   ],
+   "quality_history": [
+    {
+     "date": "2026-11-29",
+     "tested": 27,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    }
+   ],
+   "score": 27.8,
+   "score_parts": {
+    "rate": 0.1064,
+    "yield": 0.1425,
+    "fresh": 1.0,
+    "lat": 0.0,
+    "penalty": 1.0,
+    "penalty_reasons": [],
+    "rate_info": {
+     "tested": 27,
+     "ok": 0,
+     "raw": 0.0
+    },
+    "yield_info": {
+     "daily": 2.1,
+     "uniq_7d": 14.9
+    },
+    "fresh_info": {
+     "push_days": 0
+    },
+    "lat_info": {
+     "avg_latency": null
+    }
+   },
+   "push_days": 0,
+   "tested": 27,
+   "ok": 0,
+   "avail_rate": 0.0,
+   "avg_latency": null,
+   "last_tested": "2026-11-29",
    "quality": 0.0
   },
   {
@@ -22395,6 +22237,245 @@
     }
    },
    "push_days": 4
+  },
+  {
+   "full_name": "SoliSpirit/v2ray-configs",
+   "stars": 654,
+   "contributed": 292763,
+   "first_seen": "",
+   "last_seen": "2026-11-29",
+   "last_push": "2026-11-29",
+   "last_collected": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-22",
+     "raw": 0,
+     "uniq": 0.99,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-23",
+     "raw": 24943,
+     "uniq": 3664.51,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-24",
+     "raw": 23637,
+     "uniq": 3631.93,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-25",
+     "raw": 24004,
+     "uniq": 2348.42,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-26",
+     "raw": 24283,
+     "uniq": 2388.8,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-27",
+     "raw": 24670,
+     "uniq": 2823.44,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-28",
+     "raw": 24498,
+     "uniq": 2363.91,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 24737,
+     "uniq": 2615.01,
+     "fail": 0
+    }
+   ],
+   "quality_history": [
+    {
+     "date": "2026-11-24",
+     "tested": 1326,
+     "ok": 1,
+     "rate": 0.001,
+     "latency": 2159
+    },
+    {
+     "date": "2026-11-25",
+     "tested": 952,
+     "ok": 1,
+     "rate": 0.001,
+     "latency": 3148
+    },
+    {
+     "date": "2026-11-26",
+     "tested": 716,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-28",
+     "tested": 142,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 169,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    }
+   ],
+   "score": 13.5,
+   "score_parts": {
+    "rate": 0.0021,
+    "yield": 0.9929,
+    "fresh": 1.0,
+    "lat": 0.0,
+    "penalty": 0.3,
+    "penalty_reasons": [
+     "连续3天0可用"
+    ],
+    "rate_info": {
+     "tested": 3305,
+     "ok": 2,
+     "raw": 0.0006
+    },
+    "yield_info": {
+     "daily": 2833.7,
+     "uniq_7d": 19836.0
+    },
+    "fresh_info": {
+     "push_days": 0
+    },
+    "lat_info": {
+     "avg_latency": null
+    }
+   },
+   "push_days": 0,
+   "tested": 3305,
+   "ok": 2,
+   "avail_rate": 0.001,
+   "avg_latency": null,
+   "last_tested": "2026-11-29",
+   "quality": 0.1
+  },
+  {
+   "full_name": "asgharkapk/Sub-Config-Extractor",
+   "stars": 63,
+   "contributed": 360000,
+   "first_seen": "",
+   "last_seen": "2026-11-28",
+   "last_push": "2026-11-28",
+   "last_collected": "2026-11-29",
+   "state": "active",
+   "evicted_at": "",
+   "evict_reason": "",
+   "yield_days": [
+    {
+     "date": "2026-11-25",
+     "raw": 40000,
+     "uniq": 9074.46,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-26",
+     "raw": 40000,
+     "uniq": 9448.67,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-27",
+     "raw": 40000,
+     "uniq": 10002.3,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-28",
+     "raw": 40000,
+     "uniq": 9026.37,
+     "fail": 0
+    },
+    {
+     "date": "2026-11-29",
+     "raw": 40000,
+     "uniq": 8670.33,
+     "fail": 0
+    }
+   ],
+   "quality_history": [
+    {
+     "date": "2026-11-25",
+     "tested": 2291,
+     "ok": 10,
+     "rate": 0.004,
+     "latency": 1827
+    },
+    {
+     "date": "2026-11-26",
+     "tested": 1793,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-28",
+     "tested": 754,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    },
+    {
+     "date": "2026-11-29",
+     "tested": 932,
+     "ok": 0,
+     "rate": 0.0,
+     "latency": null
+    }
+   ],
+   "score": 12.3,
+   "score_parts": {
+    "rate": 0.0026,
+    "yield": 1.0,
+    "fresh": 0.8,
+    "lat": 0.0,
+    "penalty": 0.3,
+    "penalty_reasons": [
+     "连续3天0可用"
+    ],
+    "rate_info": {
+     "tested": 5770,
+     "ok": 10,
+     "raw": 0.0017
+    },
+    "yield_info": {
+     "daily": 6603.2,
+     "uniq_7d": 46222.1
+    },
+    "fresh_info": {
+     "push_days": 1
+    },
+    "lat_info": {
+     "avg_latency": null
+    }
+   },
+   "push_days": 1,
+   "tested": 5770,
+   "ok": 10,
+   "avail_rate": 0.002,
+   "avg_latency": null,
+   "last_tested": "2026-11-29",
+   "quality": 0.1
   },
   {
    "full_name": "mack-a/v2ray-agent",
