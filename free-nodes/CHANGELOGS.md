@@ -24,6 +24,11 @@
   **镜像由 2/13 回升到 3/13**（`gh.monlor.com` 恢复），原定「连续两晚 ≤2 就补候选」的触发条件不成立，不动
   `DEFAULT_MIRROR_PREFIXES`；jsDelivr 3/4（cdn.jsdelivr.net 不可达）。
 - 闸门 `GATE: done`（四核全跑完）；`SWITCH: on` + `SWITCH_ACTION: keep`，两个窗口维持 ACTIVE。
+- **修复（known-issues 79）：起通道要试 25 个节点才发现一个能出境的**。`pool.all_uris()` 原排序是
+  `(-ok_count, latency)`，而 `ok_count` 跨天累加 ⇒ 老节点带着历史高分排在今天刚通过的节点前面，
+  11-29 起核 17 次、今晚 **25 次**。改为 `(last_ok 降序, ok_count 降序, 延迟升序)`，名额仍是每内核 10 个。
+  回归（真实池 1078 条）：旧排序前 40 名里 24 条 `last_ok` 停在 11-17~11-28，新排序 **40/40 全是今天**；
+  调用方只有 `uplink.py`，不碰采集/验证口径。
 
 ## 2026-11-29 22:00 第一窗口：量源再放量四核 225 条，无告警需改码
 

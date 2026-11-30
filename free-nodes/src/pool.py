@@ -254,8 +254,20 @@ def retest_candidates(pool, exclude_keys, limit):
     return out
 
 
+def _last_ok_rank(value):
+    """把 `last_ok`（YYYY-MM-DD）转成可比较的整数，缺失或异常记 0。"""
+    digits = "".join(ch for ch in str(value or "") if ch.isdigit())
+    return int(digits) if len(digits) >= 8 else 0
+
+
 def all_uris(root, cores=None):
-    """池里全部节点 URI（自建代理选候选用），按「通过次数多、延迟低」排序。"""
+    """池里全部节点 URI（自建代理选候选用），按「最近通过、通过次数多、延迟低」排序。
+
+    2026-11-30 修：原排序只看 `ok_count`，而 `ok_count` 是跨天累加的——老节点哪怕已经死了
+    一两周，仍带着十几二十次历史通过排在最前，起通道时逐个探活全失败（11-29 起核 17 次、
+    11-30 起核 **25 次**才命中）。现在把 `last_ok` 提到第一排序位：今天通过过的排最前，
+    同一天内再比通过次数与延迟（known-issues 79）。
+    """
     state = load_state(root)
     cores = cores or lay.CORES
     cand = []
@@ -266,8 +278,10 @@ def all_uris(root, cores=None):
                 cand.append({"uri": n["uri"], "core": core,
                              "ok_count": int(n.get("ok_count") or 0),
                              "latency": n.get("best_latency"),
+                             "last_ok": str(n.get("last_ok") or ""),
                              "proto": n.get("proto", "")})
-    cand.sort(key=lambda x: (-x["ok_count"],
+    cand.sort(key=lambda x: (-_last_ok_rank(x["last_ok"]),
+                             -x["ok_count"],
                              1 if x["latency"] is None else 0,
                              x["latency"] or 0))
     seen, out = set(), []
