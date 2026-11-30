@@ -2,55 +2,55 @@
 
 > 按日期倒序累积；同一天重跑会替换当天小节。归属按 1/N 分摊，避免转载型聚合站占据产量榜。
 
-## 2026-11-30 05:16
+## 2026-11-30 21:12
 
-- 原始提取：94131 条 → 去重后 44066 条（归属按「同一节点 N 个仓库各记 1/N」分摊）
+- 原始提取：151466 条 → 去重后 48658 条（归属按「同一节点 N 个仓库各记 1/N」分摊）
 - 独有率 = 该仓库给出的节点里「只有它给」的比例；高独有率的小仓库比全量转载的大仓库更有价值
-- 仓库池：active 400 / 出池 56，今日 push 255 个，已实测 102 个
+- 仓库池：active 400 / 出池 46，今日 push 306 个，已实测 100 个
 
 | 仓库 | 原始 | 去重归属 | 覆盖节点 | 独有节点 | 独有率 | 当前分数 |
 |---|---|---|---|---|---|---|
-| rtwo2/FastNodes | 40000 | 37695.19 | 39037 | 36988 | 95% | 51.2 |
-| aviamastersgh/vpn-free-russia | 10118 | 2337.05 | 3767 | 1681 | 45% | 49.5 |
-| sakha1370/OpenRay | 12396 | 1045.6 | 2455 | 498 | 20% | 49.9 |
-| rekt0ro/ProxyRift | 3280 | 682.12 | 1598 | 423 | 26% | 47.9 |
-| Barabama/FreeNodes | 5488 | 670.02 | 1764 | 313 | 18% | 33.5 |
-| kasesm/Free-Config | 4902 | 594.65 | 1430 | 306 | 21% | 35.3 |
-| yy1588133/proxy-pool | 1362 | 137.28 | 644 | 5 | 1% | 31.7 |
-| 0xRadikal/Free-v2ray-Configs | 4557 | 112.76 | 740 | 1 | 0% | 44.9 |
-| whoahaow/rjsxrd | 1923 | 105.44 | 403 | 20 | 5% | 39.6 |
-| zueston/proxy-hub | 1962 | 96.63 | 621 | 4 | 1% | 27.1 |
-| Mehinator/Derafsh | 500 | 93.26 | 487 | 16 | 3% | 42.6 |
-| AzadNetCH/Clash | 1295 | 79.05 | 512 | 0 | 0% | 27.7 |
-| jichangx/free-nodes | 706 | 58.83 | 328 | 0 | 0% | 39.1 |
-| lucas8864/freesub | 1182 | 54.24 | 412 | 1 | 0% | 32.6 |
-| FLAT447/v2ray-lists | 223 | 53.51 | 111 | 25 | 23% | 40.9 |
-| F0rc3Run/F0rc3Run | 1085 | 40.0 | 330 | 0 | 0% | 32.3 |
-| YawStar/Proxy-Hunter | 1611 | 26.62 | 203 | 0 | 0% | 31.5 |
-| HamoonSoleimani/Pr0xySh4rk | 198 | 22.27 | 142 | 1 | 1% | 41.9 |
-| free-proxy-nodes/free-nodes | 264 | 20.92 | 44 | 0 | 0% | 38.8 |
-| hysteria350/free-jichang | 132 | 20.92 | 44 | 0 | 0% | 28.9 |
-| JHC000abc/ProxyParseForSing-box | 61 | 17.7 | 88 | 0 | 0% | 42.5 |
-| ZendanTeam/SS44-sub | 421 | 17.68 | 146 | 0 | 0% | 33.3 |
-| Areral/ScarletDevil | 0 | 16.46 | 68 | 0 | 0% | 22.1 |
-| snakem982/proxypool | 172 | 13.44 | 65 | 0 | 0% | 29.1 |
-| igareck/vpn-configs-for-russia | 149 | 10.11 | 39 | 2 | 5% | 27.8 |
-| hello-world-1989/cn-news | 6 | 8.58 | 15 | 4 | 27% | 57.2 |
-| zhuhaiuk/free-nodes | 16 | 5.59 | 36 | 0 | 0% | 46.8 |
-| st0rer/proxy-sub | 46 | 5.53 | 29 | 0 | 0% | 35.1 |
-| shabane/kamaji | 0 | 4.82 | 21 | 0 | 0% | 26.0 |
-| WhiteDNS/WhiteVPN | 18 | 4.65 | 22 | 1 | 5% | 26.6 |
-| ermaozi01/free_clash_vpn | 0 | 3.59 | 25 | 0 | 0% | 24.5 |
-| SoliSpirit/v2ray-configs | 0 | 2.5 | 12 | 0 | 0% | 12.1 |
-| grisha-seleznev/free-vless-keys-russia | 0 | 2.08 | 6 | 0 | 0% | 26.0 |
-| asgharkapk/Sub-Config-Extractor | 0 | 1.39 | 8 | 0 | 0% | 11.1 |
-| 3000S-HTTP/sNSub | 58 | 1.31 | 17 | 0 | 0% | 27.6 |
+| rtwo2/FastNodes | 40000 | 36792.4 | 39036 | 35512 | 91% | 51.2 |
+| 10Dream/sub-mod | 40000 | 5646.11 | 9183 | 3767 | 41% | 50.9 |
+| aviamastersgh/vpn-free-russia | 11778 | 1821.01 | 4230 | 669 | 16% | 53.3 |
+| AmazingCoderA/PypsCFG | 12125 | 1056.77 | 2125 | 601 | 28% | 45.7 |
+| sakha1370/OpenRay | 12818 | 895.65 | 2536 | 378 | 15% | 53.8 |
+| kasesm/Free-Config | 9594 | 765.46 | 2224 | 311 | 14% | 39.4 |
+| Barabama/FreeNodes | 5488 | 517.58 | 1764 | 168 | 10% | 33.2 |
+| rekt0ro/ProxyRift | 3002 | 334.71 | 1528 | 50 | 3% | 51.5 |
+| whoahaow/rjsxrd | 2458 | 115.97 | 451 | 33 | 7% | 43.6 |
+| 0xRadikal/Free-v2ray-Configs | 5102 | 114.85 | 798 | 2 | 0% | 49.0 |
+| yy1588133/proxy-pool | 1142 | 109.4 | 564 | 16 | 3% | 35.6 |
+| Mehinator/Derafsh | 500 | 83.15 | 489 | 11 | 2% | 46.5 |
+| lucas8864/freesub | 1263 | 53.42 | 445 | 0 | 0% | 32.6 |
+| igareck/vpn-configs-for-russia | 487 | 43.1 | 196 | 14 | 7% | 32.2 |
+| F0rc3Run/F0rc3Run | 1096 | 38.61 | 336 | 0 | 0% | 36.3 |
+| FLAT447/v2ray-lists | 185 | 36.8 | 110 | 11 | 10% | 44.7 |
+| jichangx/free-nodes | 732 | 33.03 | 244 | 0 | 0% | 38.8 |
+| YawStar/Proxy-Hunter | 1926 | 28.97 | 231 | 3 | 1% | 35.6 |
+| HamoonSoleimani/Pr0xySh4rk | 185 | 17.39 | 127 | 0 | 0% | 45.8 |
+| JHC000abc/ProxyParseForSing-box | 61 | 16.26 | 91 | 0 | 0% | 42.5 |
+| Areral/ScarletDevil | 0 | 16.19 | 71 | 0 | 0% | 24.9 |
+| crashgfw/free-airport-nodes | 264 | 14.25 | 44 | 0 | 0% | 33.6 |
+| free-proxy-nodes/free-nodes | 264 | 14.25 | 44 | 0 | 0% | 42.6 |
+| hysteria350/free-jichang | 264 | 14.25 | 44 | 0 | 0% | 32.7 |
+| ZendanTeam/SS44-sub | 370 | 13.09 | 126 | 0 | 0% | 33.0 |
+| FanchangWang/clash_config | 17 | 12.95 | 17 | 11 | 65% | 37.3 |
+| snakem982/proxypool | 171 | 11.56 | 67 | 0 | 0% | 33.1 |
+| hello-world-1989/cn-news | 6 | 7.42 | 13 | 4 | 31% | 61.2 |
+| st0rer/proxy-sub | 92 | 6.32 | 40 | 0 | 0% | 35.2 |
+| zhuhaiuk/free-nodes | 8 | 5.36 | 36 | 0 | 0% | 50.8 |
+| shabane/kamaji | 0 | 4.38 | 22 | 0 | 0% | 26.0 |
+| ermaozi01/free_clash_vpn | 0 | 3.67 | 26 | 0 | 0% | 28.5 |
+| HotDrify/drifyconfigs | 10 | 2.58 | 14 | 0 | 0% | 31.4 |
+| SoliSpirit/v2ray-configs | 0 | 2.07 | 12 | 0 | 0% | 20.8 |
+| grisha-seleznev/free-vless-keys-russia | 0 | 1.97 | 7 | 0 | 0% | 30.0 |
+| asgharkapk/Sub-Config-Extractor | 0 | 1.68 | 9 | 0 | 0% | 20.7 |
+| 3000S-HTTP/sNSub | 58 | 1.16 | 15 | 0 | 0% | 31.5 |
+| MohammadBahemmat/V2ray-Collector | 0 | 1.12 | 4 | 0 | 0% | 34.2 |
+| WhiteDNS/WhiteVPN | 0 | 1.01 | 5 | 0 | 0% | 26.2 |
 | R3ZARAHIMI/tg-v2ray-configs-every2h | 0 | 0.83 | 2 | 0 | 0% | 21.0 |
-| VoroninaYanina/free-nodes | 0 | 0.75 | 3 | 0 | 0% | 23.9 |
-| crashgfw/free-airport-nodes | 0 | 0.75 | 3 | 0 | 0% | 20.6 |
-| MohammadBahemmat/V2ray-Collector | 0 | 0.63 | 3 | 0 | 0% | 30.2 |
-| 10Dream/sub-mod | 0 | 0.5 | 1 | 0 | 0% | 20.7 |
-| … | 共 43 个仓库 | | | | | |
+| … | 共 44 个仓库 | | | | | |
 
 ## 2026-11-29 21:10
 

@@ -2,120 +2,124 @@
 
 > 每次运行一条，含执行阶段、仓库明细与结果；按日期倒序
 
-## 2026-11-30 05:16
+## 2026-11-30 21:12
 
 - 执行阶段：阶段1·仓库池按评分
-- 仓库优先级（质量分从高到低）：hello-world-1989/cn-news(分56.9/可用率66%/push0天前)、rtwo2/FastNodes(分51.2/可用率0%/push0天前)、sakha1370/OpenRay(分49.4/可用率3%/push0天前)、aviamastersgh/vpn-free-russia(分48.7/可用率0%/push0天前)、rekt0ro/ProxyRift(分47.1/可用率10%/push0天前)、zhuhaiuk/free-nodes(分46.3/可用率42%/push0天前)、0xRadikal/Free-v2ray-Configs(分44.4/可用率14%/push0天前)、Mehinator/Derafsh(分41.9/可用率8%/push0天前)
+- 仓库优先级（质量分从高到低）：hello-world-1989/cn-news(分57.2/可用率66%/push1天前)、rtwo2/FastNodes(分51.2/可用率0%/push1天前)、sakha1370/OpenRay(分49.9/可用率3%/push1天前)、aviamastersgh/vpn-free-russia(分49.5/可用率0%/push1天前)、rekt0ro/ProxyRift(分47.9/可用率10%/push1天前)、zhuhaiuk/free-nodes(分46.8/可用率42%/push1天前)、0xRadikal/Free-v2ray-Configs(分44.9/可用率14%/push1天前)、Mehinator/Derafsh(分42.6/可用率8%/push1天前)
 - 阶段1·仓库池按评分 仓库明细（68 个）：
   - hello-world-1989/cn-news：6 条
-  - zhuhaiuk/free-nodes：16 条
-  - WhiteDNS/WhiteVPN：18 条
-  - st0rer/proxy-sub：46 条
+  - zhuhaiuk/free-nodes：8 条
+  - st0rer/proxy-sub：92 条
+  - FanchangWang/clash_config：17 条
   - TelegaVPN/free-vpn-keys：0 条（文件已下载但解析不到节点）
-  - DiningFactory/panda-vpn-pro：0 条（文件已下载但解析不到节点）
+  - 2dust/v2rayN：0 条（文件已下载但解析不到节点）
   - Aethersailor/Custom_OpenClash_Rules：0 条（文件已下载但解析不到节点）
-  - Jsnzkpg/Jsnzkpg：README 未声明订阅链接，跳过（readme-only）
+  - ZeroDeng01/sublinkPro：下载失败（HTTP 526）
+  - Abao130/jichangtizi-tuijian：README 未声明订阅链接，跳过（readme-only）
+  - bq2015/FreeProxies：0 条（文件已下载但解析不到节点）
   - YuanDevTeam/OneXray：README 未声明订阅链接，跳过（readme-only）
   - Leadaxe/LxBox：README 未声明订阅链接，跳过（readme-only）
   - OpenNetCN/clash：0 条（文件已下载但解析不到节点）
   - CCSH/IPTV：0 条（文件已下载但解析不到节点）
+  - abshare3/abshare3.github.io：README 未声明订阅链接，跳过（readme-only）
+  - Mistgate/mistgate：README 未声明订阅链接，跳过（readme-only）
   - MhdiTaheri/V2rayCollector：0 条（文件已下载但解析不到节点）
+  - crashgfw/free-airport-nodes：264 条
   - Surfboardv2ray/TGParse：README 未声明订阅链接，跳过（readme-only）
-  - Lemonochka/keqdroid：README 未声明订阅链接，跳过（readme-only）
+  - bujiwa/vpn：README 未声明订阅链接，跳过（readme-only）
   - V2RayRoot/V2RayConfig：README 未声明订阅链接，跳过（readme-only）
-  - JohnWatsoon/WatTunnel：README 未声明订阅链接，跳过（readme-only）
   - LancelotRar/free-subs：README 未声明订阅链接，跳过（readme-only）
   - Romaxa55/MegaV_Public：README 未声明订阅链接，跳过（readme-only）
+  - AandStep/ResultV：0 条（文件已下载但解析不到节点）
   - Rxflex/BedolagaBD：0 条（文件已下载但解析不到节点）
   - Shayanthn/V2ray-Tester-Pro：README 未声明订阅链接，跳过（readme-only）
   - Mr-Meshky/vify：README 未声明订阅链接，跳过（readme-only）
   - CatEacc/vps-xray-runbook：README 未声明订阅链接，跳过（readme-only）
-  - Dushnilin/tachyon-proxy：README 未声明订阅链接，跳过（readme-only）
   - CatEacc/vps-singbox-runbook：README 未声明订阅链接，跳过（readme-only）
   - Arianlavi/RebeldevConfig：README 未声明订阅链接，跳过（readme-only）
-  - AdamWilliam69/nowhere-：README 未声明订阅链接，跳过（readme-only）
   - XVSVTsama/XVSVT-Clash-Config：README 未声明订阅链接，跳过（readme-only）
-  - Dokoyamo-Lisa/Meridian：README 未声明订阅链接，跳过（readme-only）
+  - 10Dream/sub-mod：40000 条
+  - G1oow/SubBoost-Worker-Lite：README 未声明订阅链接，跳过（readme-only）
   - T3stAcc/V2Ray：README 未声明订阅链接，跳过（readme-only）
   - LalatinaHub/LatinaSub：README 未声明订阅链接，跳过（readme-only）
-  - MohammadBahemmat/npvt-collector：0 条（文件已下载但解析不到节点）
-  - RikkaSaiko1/clash_config：0 条（文件已下载但解析不到节点）
-  - BROadmin/BROray：README 未声明订阅链接，跳过（readme-only）
+  - PavelLizunov/VPNRouter：README 未声明订阅链接，跳过（readme-only）
   - Egor051/vpnbot：README 未声明订阅链接，跳过（readme-only）
   - NeuralNode-Dev/vpn：README 未声明订阅链接，跳过（readme-only）
-  - Phoenix15049/Phi2ray：README 未声明订阅链接，跳过（readme-only）
   - TheCrowCreature/v2rayExtractor：README 未声明订阅链接，跳过（readme-only）
+  - AmazingCoderA/PypsCFG：12125 条
   - MFSGA/Chimera：README 未声明订阅链接，跳过（readme-only）
-  - NamiraNet/V2Configs：README 未声明订阅链接，跳过（readme-only）
+  - Voya9e/Clash-meta-Config：0 条（文件已下载但解析不到节点）
   - JHC000abc/ProxyParseForSing-box：61 条
-  - jichangx/free-nodes：706 条
-  - HamoonSoleimani/Pr0xySh4rk：198 条
-  - 0xRadikal/Free-v2ray-Configs：4557 条
-  - lucas8864/freesub：1182 条
-  - ZendanTeam/SS44-sub：421 条
-  - snakem982/proxypool：172 条
+  - HotDrify/drifyconfigs：10 条
+  - jichangx/free-nodes：732 条
+  - HamoonSoleimani/Pr0xySh4rk：185 条
+  - 0xRadikal/Free-v2ray-Configs：5102 条
+  - lucas8864/freesub：1263 条
+  - ZendanTeam/SS44-sub：370 条
+  - snakem982/proxypool：171 条
   - free-proxy-nodes/free-nodes：264 条
-  - rekt0ro/ProxyRift：3280 条
-  - FLAT447/v2ray-lists：223 条
+  - rekt0ro/ProxyRift：3002 条
+  - FLAT447/v2ray-lists：185 条
   - Mehinator/Derafsh：500 条
-  - hysteria350/free-jichang：132 条
-  - YawStar/Proxy-Hunter：1611 条
-  - sakha1370/OpenRay：12396 条
-  - yy1588133/proxy-pool：1362 条
+  - hysteria350/free-jichang：264 条
+  - YawStar/Proxy-Hunter：1926 条
+  - sakha1370/OpenRay：12818 条
+  - yy1588133/proxy-pool：1142 条
   - Barabama/FreeNodes：5488 条
-  - whoahaow/rjsxrd：1923 条
-  - igareck/vpn-configs-for-russia：149 条
+  - whoahaow/rjsxrd：2458 条
+  - igareck/vpn-configs-for-russia：487 条
   - rtwo2/FastNodes：40000 条
-  - kasesm/Free-Config：4902 条
-  - AzadNetCH/Clash：1295 条
-  - aviamastersgh/vpn-free-russia：10118 条
-  - F0rc3Run/F0rc3Run：1085 条
+  - kasesm/Free-Config：9594 条
+  - aviamastersgh/vpn-free-russia：11778 条
+  - F0rc3Run/F0rc3Run：1096 条
   - ProblemTheCode/SylphNet-public：质量过低跳过
-  - zueston/proxy-hub：1962 条
   - MohammadBahemmat/V2ray-Collector：质量过低跳过
-  - wa3duck/freenodes：质量过低跳过
   - 3000S-HTTP/sNSub：58 条
-- README 订阅链接（38 个仓库声明了链接）：
+- README 订阅链接（42 个仓库声明了链接）：
+  - 10Dream/sub-mod：声明 6 个 → 提取 40000 条
   - rtwo2/FastNodes：声明 6 个 → 提取 40000 条
-  - sakha1370/OpenRay：声明 6 个 → 提取 12396 条
-  - aviamastersgh/vpn-free-russia：声明 4 个 → 提取 10118 条
+  - sakha1370/OpenRay：声明 6 个 → 提取 12818 条
+  - AmazingCoderA/PypsCFG：声明 6 个 → 提取 12125 条
+  - aviamastersgh/vpn-free-russia：声明 4 个 → 提取 11778 条
+  - kasesm/Free-Config：声明 6 个 → 提取 9594 条
   - Barabama/FreeNodes：声明 6 个 → 提取 5488 条
-  - kasesm/Free-Config：声明 6 个 → 提取 4902 条
-  - 0xRadikal/Free-v2ray-Configs：声明 6 个 → 提取 4557 条
-  - rekt0ro/ProxyRift：声明 6 个 → 提取 3280 条
-  - zueston/proxy-hub：声明 3 个 → 提取 1962 条
-  - whoahaow/rjsxrd：声明 6 个 → 提取 1923 条
-  - YawStar/Proxy-Hunter：声明 6 个 → 提取 1611 条
-  - yy1588133/proxy-pool：声明 4 个 → 提取 1362 条
-  - AzadNetCH/Clash：声明 2 个 → 提取 1295 条
-  - lucas8864/freesub：声明 6 个 → 提取 1182 条
-  - F0rc3Run/F0rc3Run：声明 6 个 → 提取 1085 条
-  - jichangx/free-nodes：声明 2 个 → 提取 706 条
+  - 0xRadikal/Free-v2ray-Configs：声明 6 个 → 提取 5102 条
+  - rekt0ro/ProxyRift：声明 6 个 → 提取 3002 条
+  - whoahaow/rjsxrd：声明 6 个 → 提取 2458 条
+  - YawStar/Proxy-Hunter：声明 6 个 → 提取 1926 条
+  - lucas8864/freesub：声明 6 个 → 提取 1263 条
+  - yy1588133/proxy-pool：声明 4 个 → 提取 1142 条
+  - F0rc3Run/F0rc3Run：声明 6 个 → 提取 1096 条
+  - jichangx/free-nodes：声明 2 个 → 提取 732 条
   - Mehinator/Derafsh：声明 1 个 → 提取 500 条
-  - ZendanTeam/SS44-sub：声明 5 个 → 提取 421 条
+  - igareck/vpn-configs-for-russia：声明 6 个 → 提取 487 条
+  - ZendanTeam/SS44-sub：声明 5 个 → 提取 370 条
+  - crashgfw/free-airport-nodes：声明 6 个 → 提取 264 条
   - free-proxy-nodes/free-nodes：声明 6 个 → 提取 264 条
-  - FLAT447/v2ray-lists：声明 6 个 → 提取 223 条
-  - HamoonSoleimani/Pr0xySh4rk：声明 1 个 → 提取 198 条
-  - snakem982/proxypool：声明 3 个 → 提取 172 条
-  - igareck/vpn-configs-for-russia：声明 3 个 → 提取 149 条
-  - hysteria350/free-jichang：声明 3 个 → 提取 132 条
+  - hysteria350/free-jichang：声明 6 个 → 提取 264 条
+  - HamoonSoleimani/Pr0xySh4rk：声明 1 个 → 提取 185 条
+  - FLAT447/v2ray-lists：声明 6 个 → 提取 185 条
+  - snakem982/proxypool：声明 3 个 → 提取 171 条
+  - st0rer/proxy-sub：声明 5 个 → 提取 92 条
   - JHC000abc/ProxyParseForSing-box：声明 1 个 → 提取 61 条
   - 3000S-HTTP/sNSub：声明 1 个 → 提取 58 条
-  - st0rer/proxy-sub：声明 5 个 → 提取 46 条
-  - WhiteDNS/WhiteVPN：声明 1 个 → 提取 18 条
-  - zhuhaiuk/free-nodes：声明 3 个 → 提取 16 条
+  - FanchangWang/clash_config：声明 1 个 → 提取 17 条
+  - HotDrify/drifyconfigs：声明 2 个 → 提取 10 条
+  - zhuhaiuk/free-nodes：声明 3 个 → 提取 8 条
   - hello-world-1989/cn-news：声明 1 个 → 提取 6 条
   - TelegaVPN/free-vpn-keys：声明 6 个 → 提取 0 条
-  - DiningFactory/panda-vpn-pro：声明 1 个 → 提取 0 条
+  - 2dust/v2rayN：声明 1 个 → 提取 0 条
   - Aethersailor/Custom_OpenClash_Rules：声明 2 个 → 提取 0 条
+  - ZeroDeng01/sublinkPro：声明 1 个 → 提取 0 条
+  - bq2015/FreeProxies：声明 2 个 → 提取 0 条
   - OpenNetCN/clash：声明 6 个 → 提取 0 条
   - CCSH/IPTV：声明 3 个 → 提取 0 条
   - MhdiTaheri/V2rayCollector：声明 1 个 → 提取 0 条
+  - AandStep/ResultV：声明 1 个 → 提取 0 条
   - Rxflex/BedolagaBD：声明 1 个 → 提取 0 条
-  - MohammadBahemmat/npvt-collector：声明 1 个 → 提取 0 条
-  - RikkaSaiko1/clash_config：声明 3 个 → 提取 0 条
-- 结果：原始 94131 条 → 两级去重后 44066 条（剔除 50065）
-- 协议分布：vless 27423 / trojan 6806 / ss 5506 / vmess 3082 / hysteria2 1056 / tuic 108 / ssr 57 / hysteria 28
+  - Voya9e/Clash-meta-Config：声明 1 个 → 提取 0 条
+- 结果：原始 151466 条 → 两级去重后 48658 条（剔除 102808）
+- 协议分布：vless 30902 / trojan 7069 / ss 6061 / vmess 3332 / hysteria2 1097 / tuic 108 / ssr 55 / hysteria 34
 - 输出目录：`/home/runner/work/Test/Test/free-nodes`（nodes/ 下 v2ray_sub.txt / xray_sub.txt / clash_sub.yaml / singbox_sub.json / nodes_uris.txt；Docs/ 下 report.md）
 
 ## 2026-11-29 21:11
