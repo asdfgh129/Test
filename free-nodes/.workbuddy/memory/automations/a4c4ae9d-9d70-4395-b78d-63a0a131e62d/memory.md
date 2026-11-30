@@ -614,3 +614,26 @@
   与 11-28 晚的 2500/1000/1000/1000 相同，属弹性反推稳态，别当成「测少了」；
   ② 自检 warn 条数会随上游状态浮动（本次 2、前几晚 3），比对时看**类别**不看条数
 
+## 2026-11-30 晚 23:45（第三十三次记录：GATE: done，未跑验证）
+
+- 开工前：`tasklist` 查 python 与四内核均「没有找到进程」→ 无并发窗口、无残留；未跑 taskkill（无活可干）
+- 闸门退出码 0：采集日 **2026-11-30（生成于 22:42:11）**，四核均「已测满单轮上限」，各按自己 cap：
+  v2ray **2375/2352**、xray 1028/1000、clash 1024/1000、singbox 1030/1000，`elapsed_min=32.4`
+- 本日可用（summary.ok）：v2ray 28 / xray 64 / clash 59 / singbox 77 = 合计 **228**（正常水位）；
+  四核 `partial=false`、`exhausted=false`
+  - 主清单 14368 条全 TCP 可达（中位 238ms）、采集总量 48658；仓库效率 31 有产出 / 10 解析不到 / 1 下载失败（产出率 74%）
+- 按 11-26 的教训做了闸门之外的三项核对，**全部齐全**：`health_check.json` 的 `date=2026-11-30`、
+  `generated_at=22:42:39`；`HEAD` = `449bfb1 chore(free-nodes): 更新 2026-11-30 免费节点订阅`（今日第三次提交）
+  ⇒ 第一窗口验证/自检/发布三件事都做了，本窗口无需补做任何一步
+- 自检 0 critical / 2 warn，全属既定类别：v2ray 可用率 1.2%（28/2375，已测满 cap 2352 ⇒ 源池质量）、
+  镜像失效 10/13（环境，可用 3 个：gh-proxy.com / gh-proxy.org / gh.monlor.com）。
+  **未改任何代码、未调任何参数**（无 critical，按规则不动手）
+- 尾巴检查（写本文件前）：无 `.git/free-nodes-pending-push.json`；`rev-list --left-right --count origin/master...HEAD` = 0/0；
+  `git status --short -- free-nodes .github` 仅一项 `M free-nodes/.workbuddy/memory/automations/a3d7bb22…/memory.md`
+  （主窗口自己的 memory）
+- 开关：本次未跑 `--first-window`，故未读 `window_switch.json`（闸门 done 不启验证，读它无意义）
+- 本窗口零验证、零自检、零修复；写完本文件后 publish 一次收掉 memory 尾巴
+- **给后续窗口的要点**：① v2ray cap 2352 比 2500 略低、tested 2375 略超 cap，属弹性反推的取整边界，
+  闸门判「已测满」是按 `tested >= cap`，别看到 2375≠2500 以为口径变了；
+  ② 采集总量 48658 / 去重 14368 / 发布 14368，与 11-29 的 52427/15633 同量级，源池规模稳定
+
