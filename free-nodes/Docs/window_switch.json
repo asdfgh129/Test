@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "followup_windows": "on",
-  "updated_at": "2026-11-30 22:42:56",
-  "reason": "维持 on：最近 7 晚跑完 7 晚（需 7 晚连续达标才停用，耗时达标=False）",
+  "followup_windows": "off",
+  "updated_at": "2026-12-01 23:01:12",
+  "reason": "最近 7 个有运行的夜晚（2026-11-22~2026-12-01）首窗全部跑完、最长 47.2 分钟（≤50），后两窗口用不上",
   "streak_done": 7,
   "required_streak": 7,
   "max_elapsed_min": 50.0,
@@ -167,10 +167,18 @@
       "pending": [],
       "summary_date": "2026-11-30",
       "source": "first_window"
+    },
+    {
+      "date": "2026-12-01",
+      "gate": "done",
+      "elapsed_min": 35.2,
+      "pending": [],
+      "summary_date": "2026-12-01",
+      "source": "first_window"
     }
   ],
   "followup_used": [],
-  "last_pause_at": "2026-11-14 22:58:31",
+  "last_pause_at": "2026-12-01 23:01:12",
   "last_resume_at": "2026-11-21 23:11:49",
   "stale_recovered": false
 }
