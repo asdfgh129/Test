@@ -227,18 +227,18 @@
    "tls": true
   },
   {
-   "name": "🇳🇱 荷兰 | NLD",
+   "name": "SS44-074",
    "type": "vless",
-   "server": "72.56.4.84",
-   "port": 443,
-   "uuid": "Fluffy_VPN-zKZUa4Ie",
+   "server": "194.26.229.207",
+   "port": 2200,
+   "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
    "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "absolute-disaster.org",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0"
+   "network": "ws",
+   "ws-opts": {
+    "path": "/v1",
+    "headers": {
+     "Host": "rzd.ru"
+    }
    }
   },
   {
@@ -288,21 +288,6 @@
     "1.1"
    ],
    "client-fingerprint": "chrome"
-  },
-  {
-   "name": "SS44-074",
-   "type": "vless",
-   "server": "194.26.229.207",
-   "port": 2200,
-   "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
-   "udp": true,
-   "network": "ws",
-   "ws-opts": {
-    "path": "/v1",
-    "headers": {
-     "Host": "rzd.ru"
-    }
-   }
   },
   {
    "name": "DE德国(mibei77.com 米贝节点分享)",
@@ -431,6 +416,22 @@
    }
   },
   {
+   "name": "@tootffarangi🍓",
+   "type": "vless",
+   "server": "185.134.203.106",
+   "port": 443,
+   "uuid": "cfa7fab8-9aef-4291-b4a2-9b0fd464457a",
+   "udp": true,
+   "flow": "xtls-rprx-vision",
+   "tls": true,
+   "servername": "1.3.3.7",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+    "short-id": "db04ce8bdb8900f1"
+   }
+  },
+  {
    "name": "ProxyRift 555",
    "type": "vless",
    "server": "84.32.108.7",
@@ -462,6 +463,23 @@
     "1.1"
    ],
    "client-fingerprint": "firefox"
+  },
+  {
+   "name": "🇹🇼25@exclavevpn",
+   "type": "vless",
+   "server": "free.fugui.lol",
+   "port": 51283,
+   "uuid": "ead3595f-4020-4e76-a3ec-c248e1a2f2f7",
+   "udp": true,
+   "flow": "xtls-rprx-vision",
+   "tls": true,
+   "servername": "swdist.apple.com",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
+    "short-id": "fa514b83"
+   },
+   "skip-cert-verify": true
   },
   {
    "name": "ProxyRift 1208",
@@ -528,6 +546,22 @@
    "reality-opts": {
     "public-key": "5gncThwqPFzLu23WO3mPTEhG7-KgVYlGVvveHjM2SUo",
     "short-id": "6a60e7e382d6"
+   }
+  },
+  {
+   "name": "🇸🇬 Singapore, Singapore (Downtown Core) | [BL]",
+   "type": "vless",
+   "server": "vl-x2.qz10086.top",
+   "port": 37998,
+   "uuid": "d235ad20-8f30-441e-871e-ee2695e4c430",
+   "udp": true,
+   "flow": "xtls-rprx-vision",
+   "tls": true,
+   "servername": "www.apple.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "j7lihAdLvNKWg67WMGQsRSM8WFbaUK5dAi7D2R7iXHM",
+    "short-id": "d5a01375"
    }
   },
   {
@@ -646,38 +680,7 @@
    "skip-cert-verify": true
   },
   {
-   "name": "@tootffarangi🍓",
-   "type": "vless",
-   "server": "185.134.203.106",
-   "port": 443,
-   "uuid": "cfa7fab8-9aef-4291-b4a2-9b0fd464457a",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "1.3.3.7",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-    "short-id": "db04ce8bdb8900f1"
-   }
-  },
-  {
-   "name": "🇳🇱 NL | f0d7aft.nl13.h1clayd.click | VLESS [C3F7] | @ScDevNetwork",
-   "type": "vless",
-   "server": "f0d7aft.nl13.h1clayd.click",
-   "port": 443,
-   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-   "udp": true,
-   "tls": true,
-   "servername": "f0d7aft.nl13.h1clayd.click",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI",
-    "short-id": "8956c57cb4c4f8d2"
-   }
-  },
-  {
-   "name": "🇳🇱 荷兰 | NLD #2",
+   "name": "🇳🇱 荷兰 | NLD",
    "type": "vless",
    "server": "104.171.135.229",
    "port": 443,
@@ -690,6 +693,24 @@
    "reality-opts": {
     "public-key": "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0"
    }
+  },
+  {
+   "name": "ProxyRift 1719",
+   "type": "vless",
+   "server": "159.194.197.39",
+   "port": 8443,
+   "uuid": "f292f543-0e0c-4e36-9b38-970c50dac445",
+   "udp": true,
+   "network": "grpc",
+   "grpc-opts": {
+    "grpc-service-name": "v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com"
+   },
+   "tls": true,
+   "servername": "v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com",
+   "alpn": [
+    "h2"
+   ],
+   "client-fingerprint": "chrome"
   },
   {
    "name": "🇮🇩 印尼 | IDN",
@@ -798,6 +819,22 @@
     "public-key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ",
     "short-id": "a7c92e4b10d6f835"
    }
+  },
+  {
+   "name": "ProxyRift 620",
+   "type": "vless",
+   "server": "13.143.167.51",
+   "port": 443,
+   "uuid": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
+   "udp": true,
+   "network": "xhttp",
+   "xhttp-opts": {
+    "path": "/y64dg77dnk7xzr5k",
+    "mode": "auto"
+   },
+   "tls": true,
+   "servername": "de3.vpsphones.site",
+   "client-fingerprint": "firefox"
   },
   {
    "name": "🇪🇪 爱沙尼亚 | EST",
@@ -921,27 +958,6 @@
    "client-fingerprint": "firefox"
   },
   {
-   "name": "FI \\U0001F1EB\\U0001F1EE | @Raydikalx | 73A3DB",
-   "type": "vless",
-   "server": "31.76.31.240",
-   "port": 4443,
-   "uuid": "62995b2a-8f82-41f8-ac80-dfdfc1253e76",
-   "udp": true,
-   "network": "xhttp",
-   "xhttp-opts": {
-    "path": "/astral-edge-fi",
-    "mode": "auto",
-    "host": "gallery.kristinadmitriywedding.ru"
-   },
-   "tls": true,
-   "servername": "gallery.kristinadmitriywedding.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "NORtYfSTVbYq7r3qD1p8f7GWN8lCapPxqQTzGE7-3WQ",
-    "short-id": "69e9f04fdfe55673"
-   }
-  },
-  {
    "name": "🇯🇵 #2",
    "type": "vless",
    "server": "zfapi.zalolink.com",
@@ -999,22 +1015,6 @@
    }
   },
   {
-   "name": "ProxyRift 1152",
-   "type": "vless",
-   "server": "196.196.208.20",
-   "port": 443,
-   "uuid": "2208b003-78b1-453c-b5ca-ce847ff0efd6",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "45b545t.fi7.h1clayd.click",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "jRHg94HymqCnI9LLFHMBxvi9URv_AOMgJxhLkOVuCl8",
-    "short-id": "0bfd7d104dcc9cae"
-   }
-  },
-  {
    "name": "RU #3",
    "type": "vless",
    "server": "harbor.gerqix.online",
@@ -1035,22 +1035,6 @@
     "1.1"
    ],
    "client-fingerprint": "chrome"
-  },
-  {
-   "name": "🇹🇼_台湾 (2)",
-   "type": "vless",
-   "server": "free.fugui.lol",
-   "port": 51283,
-   "uuid": "ead3595f-4020-4e76-a3ec-c248e1a2f2f7",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "swdist.apple.com",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
-    "short-id": "fa514b83"
-   }
   },
   {
    "name": "🇮🇪_爱尔兰 (2)",
@@ -1375,22 +1359,6 @@
    "udp": true
   },
   {
-   "name": "🇸🇬 Singapore, Singapore (Downtown Core) | [BL]",
-   "type": "vless",
-   "server": "vl-x2.qz10086.top",
-   "port": 37998,
-   "uuid": "d235ad20-8f30-441e-871e-ee2695e4c430",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "www.apple.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "j7lihAdLvNKWg67WMGQsRSM8WFbaUK5dAi7D2R7iXHM",
-    "short-id": "d5a01375"
-   }
-  },
-  {
    "name": "end-gfw-kr64-SS #3",
    "type": "ss",
    "server": "3.38.150.98",
@@ -1422,15 +1390,6 @@
    "port": 28014,
    "cipher": "chacha20-ietf-poly1305",
    "password": "abc62f00-95a8-4c2e-a85d-36a2cdc977da",
-   "udp": true
-  },
-  {
-   "name": "🇫🇷 France - Paris | 15.188.27.50:443",
-   "type": "ss",
-   "server": "15.188.27.50",
-   "port": 443,
-   "cipher": "aes-256-cfb",
-   "password": "amazonskr05",
    "udp": true
   },
   {
@@ -1580,21 +1539,6 @@
    "client-fingerprint": "random"
   },
   {
-   "name": "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd",
-   "type": "vless",
-   "server": "88.216.211.36",
-   "port": 443,
-   "uuid": "a30903dc-1bf0-4be5-8b1b-603a3a56211c",
-   "udp": true,
-   "tls": true,
-   "servername": "de8.galioncc.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ",
-    "short-id": "c4e7a1902b8d6f35"
-   }
-  },
-  {
    "name": "ProxyRift 1272",
    "type": "vless",
    "server": "185.16.110.62",
@@ -1610,13 +1554,15 @@
    }
   },
   {
-   "name": "🇫🇷 France - Paris | 15.236.134.147:443",
-   "type": "ss",
-   "server": "15.236.134.147",
-   "port": 443,
-   "cipher": "aes-256-cfb",
-   "password": "amazonskr05",
-   "udp": true
+   "name": "🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]",
+   "type": "trojan",
+   "server": "173.234.15.84",
+   "port": 48994,
+   "password": "Z5lvhmLqSc",
+   "udp": true,
+   "tls": true,
+   "sni": "m.microsoft.com",
+   "skip-cert-verify": true
   },
   {
    "name": "ProxyRift 1886",
@@ -1659,25 +1605,6 @@
    "cipher": "2022-blake3-chacha20-poly1305",
    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
    "udp": true
-  },
-  {
-   "name": "ProxyRift 1599",
-   "type": "vless",
-   "server": "89.23.107.105",
-   "port": 443,
-   "uuid": "49db4ce7-ad48-41a3-9b6f-4c6dabd94504",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "stone.quietgarden.live",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "qvkq-JHpqq3clyDm-SGTvWYuJZo6kmMBwryWXsUZfH4",
-    "short-id": "bbb86c07ea6dadef"
-   }
   },
   {
    "name": "🇸🇪 瑞典 | SWE",
@@ -1764,21 +1691,6 @@
    }
   },
   {
-   "name": "🇱🇹",
-   "type": "vless",
-   "server": "84.32.248.124",
-   "port": 443,
-   "uuid": "a30903dc-1bf0-4be5-8b1b-603a3a56211c",
-   "udp": true,
-   "tls": true,
-   "servername": "net-io-api.galioncc.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ",
-    "short-id": "a7d309e4c16b825f"
-   }
-  },
-  {
    "name": "ProxyRift 014",
    "type": "vless",
    "server": "89.127.192.104",
@@ -1817,34 +1729,6 @@
    }
   },
   {
-   "name": "🇸🇪 瑞典 | SWE 3",
-   "type": "vless",
-   "server": "sweden.dance-tonic.rutube.info",
-   "port": 8443,
-   "uuid": "0ed9418b-e687-4c2d-8869-7e368c44887e",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "thelocal.se",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "9OYY5pqE32-AqAkHK9Pv2TNoaAFwFFRMJKT4_ccSil4",
-    "short-id": "08"
-   }
-  },
-  {
-   "name": "@tootffarangi🍓 #2",
-   "type": "hysteria2",
-   "server": "89.144.8.91",
-   "port": 18888,
-   "password": "R1jGEIdkkdgxUmduZjeR1Pfi",
-   "udp": true,
-   "skip-cert-verify": false
-  },
-  {
    "name": "end-gfw-sg89-VLESS #3",
    "type": "vless",
    "server": "47.131.229.91",
@@ -1858,25 +1742,6 @@
    "reality-opts": {
     "public-key": "x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g",
     "short-id": "819a87bf1651bf44"
-   }
-  },
-  {
-   "name": "ProxyRift 030",
-   "type": "vless",
-   "server": "84.32.149.211",
-   "port": 443,
-   "uuid": "49db4ce7-ad48-41a3-9b6f-4c6dabd94504",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "acorn.willowfen.top",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "M-cE7q2hNgBeNv7COM8DS2QC3GGi6Pu7pD1lvUfG0mo",
-    "short-id": "e4fc6803b3212ad4"
    }
   },
   {
@@ -1961,25 +1826,6 @@
    "client-fingerprint": "random"
   },
   {
-   "name": "🇸🇪 瑞典 | SWE #2",
-   "type": "vless",
-   "server": "88.216.189.20",
-   "port": 8443,
-   "uuid": "0ed9418b-e687-4c2d-8869-7e368c44887e",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "thelocal.se",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "9OYY5pqE32-AqAkHK9Pv2TNoaAFwFFRMJKT4_ccSil4",
-    "short-id": "08"
-   }
-  },
-  {
    "name": "ProxyRift 1182",
    "type": "vless",
    "server": "132.243.65.148",
@@ -2056,22 +1902,6 @@
    "client-fingerprint": "random"
   },
   {
-   "name": "US",
-   "type": "vless",
-   "server": "23.129.180.171",
-   "port": 443,
-   "uuid": "8197b9b9-8945-460f-99c9-325ef8a8a7c3",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "us5.gofizzin.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "tKA5ivaRbvqJ9RcSgp1ZtcCNfHAAuhWfve3tjMXse2w",
-    "short-id": "678ce913b8266e"
-   }
-  },
-  {
    "name": "Бесплатный",
    "type": "vless",
    "server": "144.124.233.38",
@@ -2085,25 +1915,6 @@
    "reality-opts": {
     "public-key": "zIHFpNtKYjBFcy87epOyQ29Fj_oHSTUMNDKU48mch00",
     "short-id": "a1bb1245"
-   }
-  },
-  {
-   "name": "EE \\U0001F1EA\\U0001F1EA | @Raydikalx | 2D12F0",
-   "type": "vless",
-   "server": "ee126.own-homelab.cloud",
-   "port": 443,
-   "uuid": "0ed9418b-e687-4c2d-8869-7e368c44887e",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "ee126.own-homelab.cloud",
-   "client-fingerprint": "edge",
-   "reality-opts": {
-    "public-key": "4XnNIGFrNW2uKqvNJly-X_J52O_SDOdWwejuGQU_IAs",
-    "short-id": "05c0787b9357f4a8"
    }
   },
   {
@@ -2174,25 +1985,6 @@
    "client-fingerprint": "firefox"
   },
   {
-   "name": "🇱🇹 #2",
-   "type": "vless",
-   "server": "84.32.149.222",
-   "port": 443,
-   "uuid": "49db4ce7-ad48-41a3-9b6f-4c6dabd94504",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "folio.willowfen.top",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "kZZd7-Pzutoww6ZOnQQwvanbxDbixSAVH5FvEfAXBls",
-    "short-id": "2c25ffa1927ebf0f"
-   }
-  },
-  {
    "name": "ProxyRift 022 #2",
    "type": "hysteria2",
    "server": "48.102.139.88",
@@ -2255,21 +2047,6 @@
    }
   },
   {
-   "name": "🇳🇱 Netherlands | TG: @HardVpn_robot t.me/rjsxrd",
-   "type": "vless",
-   "server": "37.49.225.93",
-   "port": 443,
-   "uuid": "a30903dc-1bf0-4be5-8b1b-603a3a56211c",
-   "udp": true,
-   "tls": true,
-   "servername": "net-rpc-api.galioncc.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ",
-    "short-id": "868419504747f6de"
-   }
-  },
-  {
    "name": "🇺🇸 美国 | USA",
    "type": "vless",
    "server": "156.229.167.109",
@@ -2310,64 +2087,6 @@
    }
   },
   {
-   "name": "SE \\U0001F1F8\\U0001F1EA | @Raydikalx | F55DE4",
-   "type": "vless",
-   "server": "136.148.208.218",
-   "port": 443,
-   "uuid": "bda6e235-c778-4e57-bfcd-5a9026fec8c9",
-   "udp": true,
-   "tls": true,
-   "servername": "d58daft.plp1.h1cloud.net",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "ixnCbdlT5sAVd-ilp2nG11CvnNsBCf9xPD56TlXxlR4",
-    "short-id": "a91531ad58c8611c"
-   }
-  },
-  {
-   "name": "EE \\U0001F1EA\\U0001F1EA | @Raydikalx | 6794EC",
-   "type": "vless",
-   "server": "178.130.46.226",
-   "port": 443,
-   "uuid": "3619ae0e-bd3a-458c-bb0a-c0479019d9ec",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "serv1.fishtohome.ru"
-  },
-  {
-   "name": "JP \\U0001F1EF\\U0001F1F5 | @Raydikalx | B7CCBD",
-   "type": "vless",
-   "server": "zfapi.zalolink.com",
-   "port": 55688,
-   "uuid": "57beeeb0-03fc-4fc9-94da-7604488a7134",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "bilibili-vn.biliimg.com",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "6dqd0hqbC0bht9RtsYamvlYdMpxyUbk7uXw0xtO8DzQ",
-    "short-id": "865c1b2c"
-   }
-  },
-  {
-   "name": "SG \\U0001F1F8\\U0001F1EC | @Raydikalx | BC9555",
-   "type": "vless",
-   "server": "win2loxfde0202.gggrelay.org",
-   "port": 54528,
-   "uuid": "57beeeb0-03fc-4fc9-94da-7604488a7134",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "www.apple.com",
-   "client-fingerprint": "ios",
-   "reality-opts": {
-    "public-key": "7GvJVbR6BRhtrc8-rcZvB8qTFUF1LPeM_MmoZ04mBxo",
-    "short-id": "54cca3c1c1c7"
-   }
-  },
-  {
    "name": "🇷🇺",
    "type": "ss",
    "server": "45.147.200.232",
@@ -2393,23 +2112,16 @@
    "client-fingerprint": "ios"
   },
   {
-   "name": "EE \\U0001F1EA\\U0001F1EA | @Raydikalx | 708F44",
-   "type": "vless",
-   "server": "89.106.88.126",
-   "port": 443,
-   "uuid": "0ed9418b-e687-4c2d-8869-7e368c44887e",
+   "name": "hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art:21584",
+   "type": "vmess",
+   "server": "hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art",
+   "port": 21584,
+   "uuid": "d687b024-a5cf-3433-8d06-1c99e2e28821",
+   "alterId": 1,
+   "cipher": "auto",
    "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
    "tls": true,
-   "servername": "ee126.own-homelab.cloud",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "4XnNIGFrNW2uKqvNJly-X_J52O_SDOdWwejuGQU_IAs",
-    "short-id": "05c0787b9357f4a8"
-   }
+   "servername": "hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art"
   },
   {
    "name": "🔒Pr0xySh4rk🦈[HYSTERIA2][21][🇵🇱][848ms]",
@@ -2461,33 +2173,6 @@
    }
   },
   {
-   "name": "DE \\U0001F1E9\\U0001F1EA | @Raydikalx | 2A91F9",
-   "type": "vless",
-   "server": "vpn.asdfghjuyt.ru",
-   "port": 9443,
-   "uuid": "5d5f84aa-d65f-4843-bfad-383bb9ca9989",
-   "udp": true,
-   "network": "xhttp",
-   "xhttp-opts": {
-    "path": "/malibu-xh",
-    "mode": "auto",
-    "host": "xh.asdfghjuyt.ru"
-   },
-   "tls": true,
-   "servername": "xh.asdfghjuyt.ru"
-  },
-  {
-   "name": "EE \\U0001F1EA\\U0001F1EA | @Raydikalx | 059AD2",
-   "type": "vless",
-   "server": "serv1.fishtohome.ru",
-   "port": 443,
-   "uuid": "3619ae0e-bd3a-458c-bb0a-c0479019d9ec",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "serv1.fishtohome.ru"
-  },
-  {
    "name": "[1085",
    "type": "vless",
    "server": "83.217.201.82",
@@ -2517,22 +2202,6 @@
    "reality-opts": {
     "public-key": "x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g",
     "short-id": "819a87bf1651bf44"
-   }
-  },
-  {
-   "name": "🇸🇪 瑞典 | SWE 4",
-   "type": "vless",
-   "server": "195.72.62.7",
-   "port": 443,
-   "uuid": "8197b9b9-8945-460f-99c9-325ef8a8a7c3",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "fexzoo.net",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "GQC47B2ZbBygpgJap7Em9lZmCZZkzlckiadXWXlVxGU",
-    "short-id": "2a67748b0d641e16"
    }
   },
   {
@@ -2618,25 +2287,6 @@
    "client-fingerprint": "firefox"
   },
   {
-   "name": "🇹🇷 Türkiye | TG: @HardVpn_robot t.me/rjsxrd",
-   "type": "vless",
-   "server": "77.83.245.22",
-   "port": 443,
-   "uuid": "49db4ce7-ad48-41a3-9b6f-4c6dabd94504",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "birch.quietbrook.top",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "NLYZX3_IyPp1Qi7uF1OQMfd29L0ecThy8XKtarm4IDg",
-    "short-id": "1b01cb32688c4612"
-   }
-  },
-  {
    "name": "ProxyRift 470",
    "type": "vless",
    "server": "185.79.139.163",
@@ -2656,24 +2306,6 @@
     "h2",
     "http",
     "1.1"
-   ],
-   "client-fingerprint": "chrome"
-  },
-  {
-   "name": "ProxyRift 1719",
-   "type": "vless",
-   "server": "159.194.197.39",
-   "port": 8443,
-   "uuid": "f292f543-0e0c-4e36-9b38-970c50dac445",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com"
-   },
-   "tls": true,
-   "servername": "v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com",
-   "alpn": [
-    "h2"
    ],
    "client-fingerprint": "chrome"
   },
@@ -2708,23 +2340,6 @@
     "public-key": "IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA",
     "short-id": "c9899c71959d69e4"
    }
-  },
-  {
-   "name": "🇺🇸",
-   "type": "vless",
-   "server": "129.101.100.219",
-   "port": 443,
-   "uuid": "7ad63b26-bf70-4872-8fab-ebaf73a1e19d",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "db-28.topp-con.xyz",
-   "alpn": [
-    "h2",
-    "http",
-    "1.1"
-   ],
-   "client-fingerprint": "firefox"
   },
   {
    "name": "🔥Join+Telegram:@Farah_VPN🟣",
@@ -2809,6 +2424,21 @@
    "reality-opts": {
     "public-key": "uc610xVav3aFo020WeOeitgSp-_hecAeCDYRBuNa7Sg",
     "short-id": "5a8e1a04f3d92b67"
+   }
+  },
+  {
+   "name": "𔒰‎ ＳＥＧＡＲＯ",
+   "type": "vless",
+   "server": "103.106.229.177",
+   "port": 21001,
+   "uuid": "67952583-8572-42e1-943d-0602794f885b",
+   "udp": true,
+   "tls": true,
+   "servername": "www.cloudflare.com",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+    "short-id": "a51c3ccb2320024a"
    }
   },
   {
@@ -2925,22 +2555,6 @@
    "skip-cert-verify": false
   },
   {
-   "name": "🇨🇭",
-   "type": "vless",
-   "server": "83.141.70.167",
-   "port": 443,
-   "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "ch.primarymaster.online",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY",
-    "short-id": "8b8dd8a1c0c468d3"
-   }
-  },
-  {
    "name": "ProxyRift 1492 #2",
    "type": "hysteria2",
    "server": "48.102.139.122",
@@ -3008,22 +2622,6 @@
    "client-fingerprint": "firefox"
   },
   {
-   "name": "ProxyRift 620",
-   "type": "vless",
-   "server": "13.143.167.51",
-   "port": 443,
-   "uuid": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
-   "udp": true,
-   "network": "xhttp",
-   "xhttp-opts": {
-    "path": "/y64dg77dnk7xzr5k",
-    "mode": "auto"
-   },
-   "tls": true,
-   "servername": "de3.vpsphones.site",
-   "client-fingerprint": "firefox"
-  },
-  {
    "name": "🇩🇪",
    "type": "vless",
    "server": "37.114.37.192",
@@ -3082,30 +2680,6 @@
    "reality-opts": {
     "public-key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
    }
-  },
-  {
-   "name": "US \\U0001F1FA\\U0001F1F8 | @Raydikalx | 9B3D26",
-   "type": "vless",
-   "server": "48.103.120.3",
-   "port": 443,
-   "uuid": "a30903dc-1bf0-0002-8b1b-603a3a56211c",
-   "udp": true,
-   "tls": true,
-   "servername": "de1b.galioncc.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ",
-    "short-id": "868419504747f6de"
-   }
-  },
-  {
-   "name": "🇩🇪 德国 | DEU 2",
-   "type": "ss",
-   "server": "47.85.201.22",
-   "port": 443,
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA=",
-   "udp": true
   },
   {
    "name": "US \\U0001F1FA\\U0001F1F8 | @Raydikalx | 3274C4",
@@ -3238,25 +2812,6 @@
    }
   },
   {
-   "name": "ProxyRift 240",
-   "type": "vless",
-   "server": "138.124.181.197",
-   "port": 443,
-   "uuid": "49db4ce7-ad48-41a3-9b6f-4c6dabd94504",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "dune.brackenhill.top",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "is57aC-2dUxQGNRcwwdYPyfpPwh2Spmu695NcweLC1k",
-    "short-id": "ff97c04684f118c8"
-   }
-  },
-  {
    "name": "ProxyRift 1512",
    "type": "vless",
    "server": "5.23.53.44",
@@ -3274,21 +2829,6 @@
     "1.1"
    ],
    "client-fingerprint": "edge"
-  },
-  {
-   "name": "ProxyRift 1688",
-   "type": "vless",
-   "server": "201.51.11.65",
-   "port": 443,
-   "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "absolute-disaster.org",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8"
-   }
   },
   {
    "name": "🇷🇺 #2",
@@ -3461,18 +3001,6 @@
    }
   },
   {
-   "name": "Бесплатный #2",
-   "type": "vless",
-   "server": "130.78.30.147",
-   "port": 443,
-   "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "105ky37.virtual-network.lol",
-   "client-fingerprint": "firefox"
-  },
-  {
    "name": "🇩🇪 DE | imgs.my-cdn.me | HYSTERIA2 [FB5B] | @ScDevNetwork",
    "type": "hysteria2",
    "server": "imgs.my-cdn.me",
@@ -3625,22 +3153,6 @@
    "servername": "luetheras.bootless.ru"
   },
   {
-   "name": "ProxyRift 1858",
-   "type": "vless",
-   "server": "ce5afbt.us14.h1clayd.click",
-   "port": 443,
-   "uuid": "2208b003-78b1-453c-b5ca-ce847ff0efd6",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "ce5afbt.us14.h1clayd.click",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "h1RM4xbCSspYaSwNHFIeECHKJ0gdvE6ezCqlAuFiC04",
-    "short-id": "d475b402ccbe2ff9"
-   }
-  },
-  {
    "name": "🇸🇨_塞舌尔 (14)",
    "type": "vless",
    "server": "196.196.149.81",
@@ -3730,18 +3242,6 @@
    },
    "tls": true,
    "servername": "fennel-reach.cdn.cachefleet.com",
-   "client-fingerprint": "firefox"
-  },
-  {
-   "name": "🇷🇺 #3",
-   "type": "vless",
-   "server": "188.225.24.62",
-   "port": 443,
-   "uuid": "c0c949fc-2ed6-4597-b680-a1a3276ebf87",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "img.bokovskay.app",
    "client-fingerprint": "firefox"
   },
   {
@@ -3896,23 +3396,6 @@
    }
   },
   {
-   "name": "ProxyRift 983",
-   "type": "vless",
-   "server": "ee.point.cookie-line.cc",
-   "port": 443,
-   "uuid": "dfe50e18-28ce-459e-a6b9-0f2585bcc3b6",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "ee.point.cookie-line.cc",
-   "alpn": [
-    "h2",
-    "http",
-    "1.1"
-   ],
-   "client-fingerprint": "firefox"
-  },
-  {
    "name": "ProxyRift 012",
    "type": "trojan",
    "server": "pationgfdder-production.up.railway.app",
@@ -3998,22 +3481,6 @@
    "client-fingerprint": "chrome"
   },
   {
-   "name": "CY \\U0001F1E8\\U0001F1FE | @Raydikalx | 56484F",
-   "type": "vless",
-   "server": "194.55.167.133",
-   "port": 443,
-   "uuid": "8197b9b9-8945-460f-99c9-325ef8a8a7c3",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "cy1.gofizz.in",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "XSh3jB8zXtqpI38glgwN2Bn5imxN8Rkyc39LeBSD8BQ",
-    "short-id": "24f1fa53275b"
-   }
-  },
-  {
    "name": "ProxyRift 113",
    "type": "ss",
    "server": "8.211.56.98",
@@ -4021,24 +3488,6 @@
    "cipher": "2022-blake3-chacha20-poly1305",
    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
    "udp": true
-  },
-  {
-   "name": "ProxyRift 1738",
-   "type": "vless",
-   "server": "207.65.189.9",
-   "port": 443,
-   "uuid": "57715fc4-f787-4e90-9eb2-53fa515fbf37",
-   "udp": true,
-   "network": "ws",
-   "ws-opts": {
-    "path": "/",
-    "headers": {
-     "Host": "spsudu.pages.dev"
-    }
-   },
-   "tls": true,
-   "servername": "spsudu.pages.dev",
-   "client-fingerprint": "chrome"
   },
   {
    "name": "ProxyRift 1137",
@@ -4084,7 +3533,7 @@
    "udp": true
   },
   {
-   "name": "Бесплатный #3",
+   "name": "Бесплатный #2",
    "type": "vless",
    "server": "13.141.36.51",
    "port": 443,
@@ -4341,15 +3790,6 @@
    }
   },
   {
-   "name": "@tootffarangi🍓 #3",
-   "type": "ss",
-   "server": "dlc.deltapc.digital",
-   "port": 11133,
-   "cipher": "xchacha20-ietf-poly1305",
-   "password": "mDLpXyVaIwCQ5GjuekgBxYMtVT9Z/nkb3K2SXpwHCLU=",
-   "udp": true
-  },
-  {
    "name": "ProxyRift 956",
    "type": "hysteria2",
    "server": "89.117.172.45",
@@ -4379,7 +3819,7 @@
    }
   },
   {
-   "name": "US #2",
+   "name": "US",
    "type": "vless",
    "server": "345739t.de15.h1clayd.click",
    "port": 443,
@@ -4394,7 +3834,7 @@
    }
   },
   {
-   "name": "Бесплатный #4",
+   "name": "Бесплатный #3",
    "type": "vless",
    "server": "af48d6t.pl10.h1clayd.shop",
    "port": 443,
@@ -4725,25 +4165,6 @@
    "client-fingerprint": "firefox"
   },
   {
-   "name": "ProxyRift 1531",
-   "type": "hysteria2",
-   "server": "167.17.179.175",
-   "port": 443,
-   "password": "SW_COSMOS:sYcUMf7G9g67Zuho",
-   "udp": true,
-   "sni": "spacearea.onthewifi.com",
-   "skip-cert-verify": false
-  },
-  {
-   "name": "https://t.me/ForceRunVPN-🇩🇪-FrankfurtamMain-794ms-Tempest Hosting LLC",
-   "type": "ss",
-   "server": "47.254.175.2",
-   "port": 443,
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-   "udp": true
-  },
-  {
    "name": "ProxyRift 219",
    "type": "vless",
    "server": "2.26.11.234",
@@ -4777,26 +4198,6 @@
    },
    "tls": true,
    "servername": "zoomgov.nathaya.web.id"
-  },
-  {
-   "name": "ProxyRift 577",
-   "type": "vless",
-   "server": "fc82dfx.nl8.h1clayd.click",
-   "port": 443,
-   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-   "udp": true,
-   "network": "xhttp",
-   "xhttp-opts": {
-    "path": "/0616f2d729aa",
-    "mode": "auto"
-   },
-   "tls": true,
-   "servername": "fc82dfx.nl8.h1clayd.click",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
-    "short-id": "7b2b1a14a6e0630d"
-   }
   },
   {
    "name": "🇺🇸 New York City 12",
@@ -4867,22 +4268,6 @@
    "tls": true,
    "servername": "xray-vless-179b-farham4377.xhostd.app",
    "client-fingerprint": "chrome"
-  },
-  {
-   "name": "🇯🇵 #3",
-   "type": "vless",
-   "server": "zfapi.zalolink.com",
-   "port": 47691,
-   "uuid": "57beeeb0-03fc-4fc9-94da-7604488a7134",
-   "udp": true,
-   "flow": "xtls-rprx-vision",
-   "tls": true,
-   "servername": "m.media-amazon.com",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "6PbC7GxOg_YdXya-53llPReUzoU_yknQbkDvI4uorBg",
-    "short-id": "2905326a"
-   }
   },
   {
    "name": "end-gfw-kr64-VLESS #2",
@@ -5102,21 +4487,6 @@
    "client-fingerprint": "firefox"
   },
   {
-   "name": "🇬🇧",
-   "type": "vless",
-   "server": "203.57.82.106",
-   "port": 443,
-   "uuid": "a30903dc-1bf0-4be5-8b1b-603a3a56211c",
-   "udp": true,
-   "tls": true,
-   "servername": "api-gw-net.galioncc.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ",
-    "short-id": "9a3f6c21d8e047b5"
-   }
-  },
-  {
    "name": "SG \\U0001F1F8\\U0001F1EC | @Raydikalx | A524AE",
    "type": "vless",
    "server": "206.238.239.20",
@@ -5154,26 +4524,6 @@
    "tls": true,
    "servername": "usr-6b09ce88-api-v3.alcors.net",
    "client-fingerprint": "firefox"
-  },
-  {
-   "name": "ProxyRift 620 #2",
-   "type": "vless",
-   "server": "da696cx.us14.h1clayd.click",
-   "port": 443,
-   "uuid": "2208b003-78b1-453c-b5ca-ce847ff0efd6",
-   "udp": true,
-   "network": "xhttp",
-   "xhttp-opts": {
-    "path": "/",
-    "mode": "auto"
-   },
-   "tls": true,
-   "servername": "da696cx.us14.h1clayd.click",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "H9qjXYNxgMvibCCpYtEZsTNnd7FAT0VM68bpZmyR2nI",
-    "short-id": "bbedf168b5852c13"
-   }
   },
   {
    "name": "ProxyRift 674",
@@ -5231,7 +4581,7 @@
    "skip-cert-verify": false
   },
   {
-   "name": "Бесплатный #5",
+   "name": "Бесплатный #4",
    "type": "vless",
    "server": "144.31.109.227",
    "port": 443,
@@ -5310,6 +4660,15 @@
    }
   },
   {
+   "name": "end-gfw-sg89-SS #8",
+   "type": "ss",
+   "server": "54.169.214.77",
+   "port": 8443,
+   "cipher": "chacha20-ietf-poly1305",
+   "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+   "udp": true
+  },
+  {
    "name": "ProxyRift 1285",
    "type": "vless",
    "server": "bridge.funky-monkey.app",
@@ -5322,26 +4681,6 @@
    "client-fingerprint": "firefox",
    "reality-opts": {
     "public-key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-   }
-  },
-  {
-   "name": "ProxyRift 626",
-   "type": "vless",
-   "server": "240ffdx.nl19.h1clayd.shop",
-   "port": 443,
-   "uuid": "2208b003-78b1-453c-b5ca-ce847ff0efd6",
-   "udp": true,
-   "network": "xhttp",
-   "xhttp-opts": {
-    "path": "/543df6ec86cb",
-    "mode": "auto"
-   },
-   "tls": true,
-   "servername": "240ffdx.nl19.h1clayd.shop",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "7ftQ5mfHdH5seKsEg7SePuCPBLWOBywMqSA5rpzopU4",
-    "short-id": "ba9b7f04590755a0"
    }
   },
   {
@@ -5383,6 +4722,21 @@
    "client-fingerprint": "random"
   },
   {
+   "name": "🇭🇰 https://t.me/ConfigsDuke VLESS-HK",
+   "type": "vless",
+   "server": "103.238.227.211",
+   "port": 21003,
+   "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
+   "udp": true,
+   "tls": true,
+   "servername": "www.cloudflare.com",
+   "reality-opts": {
+    "public-key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
+    "short-id": "eb9539689690d35c"
+   },
+   "client-fingerprint": "chrome"
+  },
+  {
    "name": "ProxyRift 1412",
    "type": "vless",
    "server": "213.171.25.82",
@@ -5420,25 +4774,6 @@
    "tls": true,
    "servername": "api-v1-6b09ce88.vmagnum.win",
    "client-fingerprint": "firefox"
-  },
-  {
-   "name": "8",
-   "type": "vless",
-   "server": "92.255.58.59",
-   "port": 443,
-   "uuid": "a30903dc-1bf0-0001-8b1b-603a3a56211c",
-   "udp": true,
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   },
-   "tls": true,
-   "servername": "api-gw-cfg.galioncc.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ",
-    "short-id": "344f83372596eea2"
-   }
   },
   {
    "name": "🇹🇷",
@@ -5536,28 +4871,6 @@
    }
   },
   {
-   "name": "ProxyRift 1010",
-   "type": "vless",
-   "server": "mi5678uyg-production.up.railway.app",
-   "port": 443,
-   "uuid": "97248448-f9c6-4a55-8dd4-3f87fc4f2022",
-   "udp": true,
-   "network": "ws",
-   "ws-opts": {
-    "path": "/api/R8c_my",
-    "headers": {
-     "Host": "mi5678uyg-production.up.railway.app"
-    }
-   },
-   "tls": true,
-   "servername": "mi5678uyg-production.up.railway.app",
-   "alpn": [
-    "http",
-    "1.1"
-   ],
-   "client-fingerprint": "chrome"
-  },
-  {
    "name": "[OpenRay] 🇮🇷IR-50",
    "type": "hysteria2",
    "server": "185.164.72.192",
@@ -5647,26 +4960,6 @@
    "reality-opts": {
     "public-key": "p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM",
     "short-id": "92aee92130b46fe2"
-   }
-  },
-  {
-   "name": "ProxyRift 619",
-   "type": "vless",
-   "server": "35295cx.us8.h1clayd.click",
-   "port": 443,
-   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-   "udp": true,
-   "network": "xhttp",
-   "xhttp-opts": {
-    "path": "/1812842934d4",
-    "mode": "auto"
-   },
-   "tls": true,
-   "servername": "35295cx.us8.h1clayd.click",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI",
-    "short-id": "9acff4d98e2fbcc6"
    }
   },
   {
@@ -5785,11 +5078,10 @@
     "RU 21 [vless]",
     "ProxyRift 1437",
     "RU \\U0001F1F7\\U0001F1FA | @Raydikalx | 2A91F2",
-    "🇳🇱 荷兰 | NLD",
+    "SS44-074",
     "美国节点0902 | 1倍率",
     "🇹🇼_台湾 (4)",
     "RU",
-    "SS44-074",
     "DE德国(mibei77.com 米贝节点分享)",
     "🇸🇨_塞舌尔 (3)",
     "🇸🇨_塞舌尔 (10)",
@@ -5798,12 +5090,15 @@
     "[841",
     "JP \\U0001F1EF\\U0001F1F5 | @Raydikalx | 6F81B6",
     "🇹🇼_台湾 (3)",
+    "@tootffarangi🍓",
     "ProxyRift 555",
     "DE - zhuhai.uk 05",
+    "🇹🇼25@exclavevpn",
     "ProxyRift 1208",
     "RU - zhuhai.uk 02",
     "US - zhuhai.uk 02",
     "🇯🇵",
+    "🇸🇬 Singapore, Singapore (Downtown Core) | [BL]",
     "德国(yudou99.com 玉豆分享)",
     "SE - zhuhai.uk 02",
     "DE - zhuhai.uk 01",
@@ -5813,9 +5108,8 @@
     "FR \\U0001F1EB\\U0001F1F7 | @Raydikalx | C2FD56",
     "ProxyRift 1238",
     "ProxyRift 397",
-    "@tootffarangi🍓",
-    "🇳🇱 NL | f0d7aft.nl13.h1clayd.click | VLESS [C3F7] | @ScDevNetwork",
-    "🇳🇱 荷兰 | NLD #2",
+    "🇳🇱 荷兰 | NLD",
+    "ProxyRift 1719",
     "🇮🇩 印尼 | IDN",
     "🔒Pr0xySh4rk🦈[VLESS][02][🇺🇸][649.9Mbps][69ms]",
     "🇩🇪 德国 | DEU",
@@ -5823,6 +5117,7 @@
     "🔒Pr0xySh4rk🦈[HYSTERIA2][09][🇩🇪][45.4Mbps][771ms]",
     "PL \\U0001F1F5\\U0001F1F1 | @Raydikalx | 1E6632",
     "SE - zhuhai.uk 03",
+    "ProxyRift 620",
     "🇪🇪 爱沙尼亚 | EST",
     "[OpenRay] 🇷🇺RU-301",
     "ProxyRift 316",
@@ -5830,13 +5125,10 @@
     "ProxyRift 923",
     "ProxyRift 1225",
     "🇩🇪 德国 | DEU #2",
-    "FI \\U0001F1EB\\U0001F1EE | @Raydikalx | 73A3DB",
     "🇯🇵 #2",
     "RU #2",
     "🇩🇪_德国 (20)",
-    "ProxyRift 1152",
     "RU #3",
-    "🇹🇼_台湾 (2)",
     "🇮🇪_爱尔兰 (2)",
     "[1170",
     "ProxyRift 1256",
@@ -5863,11 +5155,9 @@
     "end-gfw-sg89-SS #7",
     "🇯🇵 JP | 18.176.55.211 | SS [7ED0] | @ScDevNetwork",
     "end-gfw-kr64-SS #2",
-    "🇸🇬 Singapore, Singapore (Downtown Core) | [BL]",
     "end-gfw-kr64-SS #3",
     "ProxyRift 036",
     "US美国(mibei77.com 米贝节点分享)",
-    "🇫🇷 France - Paris | 15.188.27.50:443",
     "end-gfw-kr64-SS #4",
     "ProxyRift 007",
     "end-gfw-kr64-VLESS",
@@ -5878,13 +5168,11 @@
     "179.43.140.24:42831",
     "ProxyRift 1457",
     "ProxyRift 048",
-    "🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd",
     "ProxyRift 1272",
-    "🇫🇷 France - Paris | 15.236.134.147:443",
+    "🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]",
     "ProxyRift 1886",
     "ProxyRift 1288",
     "ProxyRift 269",
-    "ProxyRift 1599",
     "🇸🇪 瑞典 | SWE",
     "\\U0001F1E9\\U0001F1EA | @WhiteDNS | DE268|34.3MB/s|DNSOK|GPT⁺-DE",
     "ProxyRift 1898",
@@ -5892,74 +5180,56 @@
     "🇯🇵 JP | wximg.qq.com | TROJAN [7B55] | @ScDevNetwork",
     "ProxyRift 1123",
     "end-gfw-sg89-VLESS #2",
-    "🇱🇹",
     "ProxyRift 014",
     "\\U0001F1EC\\U0001F1E7 | @WhiteDNS | GB72|24.6MB/s|DNSOK|GPT⁺-GB",
-    "🇸🇪 瑞典 | SWE 3",
-    "@tootffarangi🍓 #2",
     "end-gfw-sg89-VLESS #3",
-    "ProxyRift 030",
     "🇻🇳_越南",
     "ProxyRift 1474",
     "ProxyRift 1287",
     "🇫🇮",
     "ProxyRift 1471",
-    "🇸🇪 瑞典 | SWE #2",
     "ProxyRift 1182",
     "ProxyRift 089",
     "end-gfw-sg89-VLESS #4",
     "[OpenRay] 🇩🇪DE-130",
     "ProxyRift 1476",
-    "US",
     "Бесплатный",
-    "EE \\U0001F1EA\\U0001F1EA | @Raydikalx | 2D12F0",
     "ProxyRift 013",
     "ProxyRift 022",
     "ProxyRift 1492",
     "ProxyRift 1524",
-    "🇱🇹 #2",
     "ProxyRift 022 #2",
     "US \\U0001F1FA\\U0001F1F8 | @Raydikalx | 868265",
     "ProxyRift 1467",
     "ProxyRift 1657",
-    "🇳🇱 Netherlands | TG: @HardVpn_robot t.me/rjsxrd",
     "🇺🇸 美国 | USA",
     "end-gfw-kr64-SS #5",
     "ProxyRift 1603",
-    "SE \\U0001F1F8\\U0001F1EA | @Raydikalx | F55DE4",
-    "EE \\U0001F1EA\\U0001F1EA | @Raydikalx | 6794EC",
-    "JP \\U0001F1EF\\U0001F1F5 | @Raydikalx | B7CCBD",
-    "SG \\U0001F1F8\\U0001F1EC | @Raydikalx | BC9555",
     "🇷🇺",
     "ProxyRift 1116",
-    "EE \\U0001F1EA\\U0001F1EA | @Raydikalx | 708F44",
+    "hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art:21584",
     "🔒Pr0xySh4rk🦈[HYSTERIA2][21][🇵🇱][848ms]",
     "RU - zhuhai.uk 02 #2",
     "ProxyRift 204",
     "ProxyRift 1286",
-    "DE \\U0001F1E9\\U0001F1EA | @Raydikalx | 2A91F9",
-    "EE \\U0001F1EA\\U0001F1EA | @Raydikalx | 059AD2",
     "[1085",
     "end-gfw-sg89-VLESS #5",
-    "🇸🇪 瑞典 | SWE 4",
     "🇹🇼 🇨🇳 台湾 | TWN",
     "RU #4",
     "TW",
     "🇩🇪_德国 (18)",
     "🇦🇪",
     "ProxyRift 043",
-    "🇹🇷 Türkiye | TG: @HardVpn_robot t.me/rjsxrd",
     "ProxyRift 470",
-    "ProxyRift 1719",
     "ProxyRift 353",
     "ProxyRift 1397",
-    "🇺🇸",
     "🔥Join+Telegram:@Farah_VPN🟣",
     "ProxyRift 384",
     "🇷🇸",
     "🇭🇰 香港 | HKG",
     "ProxyRift 015",
     "🇩🇪 德国 | DEU #3",
+    "𔒰‎ ＳＥＧＡＲＯ",
     "ProxyRift 520",
     "ProxyRift 500",
     "ProxyRift 1330",
@@ -5967,19 +5237,15 @@
     "ProxyRift 1747",
     "ProxyRift 1331",
     "ProxyRift 903",
-    "🇨🇭",
     "ProxyRift 1492 #2",
     "[OpenRay] 🌐XX-150",
     "🇺🇸 US | 345739t.de15.h1clayd.click | VLESS [B10C] | @ScDevNetwork",
     "end-gfw-kr64-SS #6",
     "🇳🇱",
-    "ProxyRift 620",
     "🇩🇪",
     "ProxyRift 264",
     "ProxyRift 120",
     "🇳🇱 #2",
-    "US \\U0001F1FA\\U0001F1F8 | @Raydikalx | 9B3D26",
-    "🇩🇪 德国 | DEU 2",
     "US \\U0001F1FA\\U0001F1F8 | @Raydikalx | 3274C4",
     "91.108.152.89:3051",
     "ProxyRift 1882",
@@ -5989,9 +5255,7 @@
     "ProxyRift 970",
     "ProxyRift 1323",
     "ProxyRift 1291",
-    "ProxyRift 240",
     "ProxyRift 1512",
-    "ProxyRift 1688",
     "🇷🇺 #2",
     "🔒Pr0xySh4rk🦈[HYSTERIA2][12][🇩🇪][30.0Mbps][676ms]",
     "ProxyRift 1748",
@@ -6003,7 +5267,6 @@
     "ProxyRift 1416",
     "US - zhuhai.uk 11",
     "ProxyRift 312",
-    "Бесплатный #2",
     "🇩🇪 DE | imgs.my-cdn.me | HYSTERIA2 [FB5B] | @ScDevNetwork",
     "@npv_vpn11 #2",
     "ProxyRift 1613",
@@ -6015,14 +5278,12 @@
     "ProxyRift 082",
     "🇺🇸_US_美国_IPV4 (11",
     "🇵🇱 Warsaw 1",
-    "ProxyRift 1858",
     "🇸🇨_塞舌尔 (14)",
     "ProxyRift 013 #2",
     "🇩🇪 #2",
     "ProxyRift 1421",
     "ProxyRift 328",
     "ProxyRift 1328",
-    "🇷🇺 #3",
     "vegatu3-production.up.railway.app:443",
     "🇵🇱 PL | kraw-pl-5.fantoff.online | HYSTERIA2 [6028] | @ScDevNetwork",
     "ProxyRift 1290",
@@ -6032,19 +5293,16 @@
     "ProxyRift 1457 #2",
     "ProxyRift 708",
     "ProxyRift 1184",
-    "ProxyRift 983",
     "ProxyRift 012",
     "🇩🇪 德国 | DEU #6",
     "ProxyRift 082 #2",
     "ProxyRift 824",
     "ProxyRift 1190",
-    "CY \\U0001F1E8\\U0001F1FE | @Raydikalx | 56484F",
     "ProxyRift 113",
-    "ProxyRift 1738",
     "ProxyRift 1137",
     "ProxyRift 1072",
     "@npv_vpn11 #3",
-    "Бесплатный #3",
+    "Бесплатный #2",
     "🇭🇰 HK | 43.103.2.53 | HYSTERIA2 [F4B8] | @ScDevNetwork",
     "RU \\U0001F1F7\\U0001F1FA | @Raydikalx | 14F4EA",
     "176.123.162.16:443",
@@ -6061,10 +5319,45 @@
     "🇳🇱 #4",
     "[OpenRay] 🌐XX-87",
     "[OpenRay] 🌐XX-1645",
-    "@tootffarangi🍓 #3",
     "ProxyRift 956",
     "ProxyRift 1082",
-    "US #2",
+    "US",
+    "Бесплатный #3",
+    "ProxyRift 069",
+    "🇮🇷_伊朗 (4)",
+    "192.220.47.85:44441",
+    "ProxyRift 1342",
+    "ProxyRift 1199",
+    "[OpenRay] 🌐XX-255",
+    "ProxyRift 370",
+    "ProxyRift 1487",
+    "ProxyRift 1289",
+    "ProxyRift 645",
+    "ProxyRift 1398",
+    "🔥Join+Telegram:@Farah_VPN🟣 #2",
+    "🔥Join+Telegram:@Farah_VPN🟣 #3",
+    "🇳🇴 Norway, Oslo | [BL]",
+    "🇮🇳 印度 | IND",
+    "🇪🇸 Spain, Madrid | [BL]",
+    "ProxyRift 116",
+    "timewhite655.thebestqas.am:443",
+    "ProxyRift 1476 #2",
+    "🇫🇷 Paris 4",
+    "🇩🇪 德国 | DEU #7",
+    "ProxyRift 219",
+    "support.zoom.us:443",
+    "🇺🇸 New York City 12",
+    "ProxyRift 231",
+    "🇷🇺 RU | max.ru | VLESS [C3A4] | @ScDevNetwork",
+    "ProxyRift 1403",
+    "end-gfw-kr64-VLESS #2",
+    "ProxyRift 792",
+    "RU \\U0001F1F7\\U0001F1FA | @Raydikalx | 28575D",
+    "🇸🇬 新加坡 | SGP",
+    "ProxyRift 1382",
+    "ProxyRift 1460",
+    "🇺🇸 Kansas City 3",
+    "🇷🇺 RU | xykmh-ru-70sb.my-fade.cloud | HYSTERIA2 [181A] | @ScDevNetwork",
     "DIRECT"
    ]
   }

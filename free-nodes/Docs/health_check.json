@@ -1,83 +1,95 @@
 {
- "generated_at": "2026-11-30T22:42:39+08:00",
- "date": "2026-11-30",
- "verdict": "无严重问题，2 个告警可优化",
+ "generated_at": "2026-12-01T22:58:16+08:00",
+ "date": "2026-12-01",
+ "verdict": "无严重问题，4 个告警可优化",
  "metrics": {
   "输出目录": "C:\\Users\\bemin\\WorkBuddy\\Test\\free-nodes",
   "目标节点": 1000,
-  "去重后节点": 14368,
-  "采集总量(过滤前)": 48658,
-  "各内核订阅": "v2ray 10589、xray 10048、clash 13987、singbox 13387",
-  "协议分布": "hy2 11 / hysteria2 29 / ss 309 / ssr 2 / trojan 1650 / tuic 4 / vless 11652 / vmess 711",
-  "TCP 可达": "14368/14368（中位数 238ms）",
+  "去重后节点": 23272,
+  "采集总量(过滤前)": 67218,
+  "各内核订阅": "v2ray 19711、xray 18913、clash 22875、singbox 22341",
+  "协议分布": "hy2 68 / hysteria2 206 / ss 3193 / ssr 95 / trojan 3373 / tuic 6 / vless 12647 / vmess 3684",
+  "TCP 可达": "23272/23272（中位数 229ms）",
   "验证已执行": "是",
   "各内核可用": {
-   "v2ray": "28/2375",
-   "xray": "64/1028",
-   "clash": "59/1024",
-   "singbox": "77/1030"
+   "v2ray": "14/2513",
+   "xray": "36/1020",
+   "clash": "11/1016",
+   "singbox": "27/1015"
   },
-  "可用节点池": "v2ray 246、xray 628、clash 389、singbox 414"
+  "可用节点池": "v2ray 249、xray 602、clash 345、singbox 373"
  },
  "findings": [
   {
    "level": "warn",
    "area": "验证",
-   "title": "v2ray 可用率异常低 1.2%（28/2375）",
+   "title": "v2ray 可用率异常低 0.6%（14/2513）",
+   "action": "同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准"
+  },
+  {
+   "level": "warn",
+   "area": "验证",
+   "title": "clash 可用率异常低 1.1%（11/1016）",
+   "action": "同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准"
+  },
+  {
+   "level": "warn",
+   "area": "验证",
+   "title": "singbox 可用率异常低 2.7%（27/1015）",
    "action": "同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准"
   },
   {
    "level": "warn",
    "area": "下载通道",
-   "title": "镜像失效 10/13：https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/、https://gh.monlor.com/",
+   "title": "镜像失效 11/13：https://gh.monlor.com/、https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/",
    "action": "失效项已从下载链剔除（不再逐个重试），本次不影响采集。若可用数降到 1 个，建议在 DEFAULT_MIRROR_PREFIXES 补新候选"
   },
   {
    "level": "info",
    "area": "产物",
-   "title": "主清单 14368 条；各内核订阅：v2ray 10589、xray 10048、clash 13987、singbox 13387",
+   "title": "主清单 23272 条；各内核订阅：v2ray 19711、xray 18913、clash 22875、singbox 22341",
    "action": ""
   },
   {
    "level": "info",
    "area": "规模",
-   "title": "节点数 14368 达到目标 1000",
+   "title": "节点数 23272 达到目标 1000",
    "action": ""
   },
   {
    "level": "info",
    "area": "仓库效率",
-   "title": "扫描仓库 66 个：有产出 31、解析不到节点 10、下载失败 1、无候选文件 0、README 无订阅链接跳过 24（产出率 74%，按有尝试采集的 42 个计算）",
+   "title": "扫描仓库 66 个：有产出 46、解析不到节点 5、下载失败 3、无候选文件 0、README 无订阅链接跳过 12（产出率 85%，按有尝试采集的 54 个计算）",
    "action": ""
   },
   {
    "level": "info",
    "area": "README 采集",
-   "title": "42 个仓库的 README 声明了订阅链接，提取 151466 条节点",
+   "title": "54 个仓库的 README 声明了订阅链接，提取 328059 条节点",
    "action": ""
   },
   {
    "level": "info",
    "area": "延迟排序",
-   "title": "14368/14368 个服务器 TCP 可达（100%），延迟中位数 238ms，<100ms 共 908 条",
+   "title": "23272/23272 个服务器 TCP 可达（100%），延迟中位数 229ms，<100ms 共 1049 条",
    "action": ""
   },
   {
    "level": "info",
    "area": "延迟排序",
-   "title": "2003/14368 条为 Cloudflare 前置节点（TCP 快但代理多不通），已排在真实节点之后",
+   "title": "9782/23272 条为 Cloudflare 前置节点（TCP 快但代理多不通），已排在真实节点之后",
    "action": ""
   },
   {
    "level": "info",
    "area": "仓库质量",
-   "title": "已评分 108 个仓库，可用率 >=10% 的 17 个，零可用 47 个（7 天内跳过、过期自动重采，known-issues 53）",
+   "title": "已评分 67 个仓库，可用率 >=10% 的 14 个，零可用 13 个（7 天内跳过、过期自动重采，known-issues 53）",
    "action": ""
   },
   {
    "level": "info",
    "area": "节点池",
-   "title": "池内节点：v2ray 246、xray 628、clash 389、singbox 414",
+   "title": "池内节点：v2ray 249、xray 602、clash 345、singbox 373",
    "action": ""
   },
   {
@@ -89,7 +101,7 @@
   {
    "level": "info",
    "area": "配额",
-   "title": "GitHub 配额剩余 core 5000/5000、search 30/30（已配置 token ghp_…x6hY）",
+   "title": "GitHub 配额剩余 core 4835/5000、search 30/30（已配置 token ghp_…x6hY）",
    "action": ""
   }
  ],
@@ -97,13 +109,25 @@
   {
    "level": "warn",
    "area": "验证",
-   "title": "v2ray 可用率异常低 1.2%（28/2375）",
+   "title": "v2ray 可用率异常低 0.6%（14/2513）",
+   "action": "同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准"
+  },
+  {
+   "level": "warn",
+   "area": "验证",
+   "title": "clash 可用率异常低 1.1%（11/1016）",
+   "action": "同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准"
+  },
+  {
+   "level": "warn",
+   "area": "验证",
+   "title": "singbox 可用率异常低 2.7%（27/1015）",
    "action": "同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准"
   },
   {
    "level": "warn",
    "area": "下载通道",
-   "title": "镜像失效 10/13：https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/、https://gh.monlor.com/",
+   "title": "镜像失效 11/13：https://gh.monlor.com/、https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/",
    "action": "失效项已从下载链剔除（不再逐个重试），本次不影响采集。若可用数降到 1 个，建议在 DEFAULT_MIRROR_PREFIXES 补新候选"
   }
  ]

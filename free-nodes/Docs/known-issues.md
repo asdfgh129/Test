@@ -2357,7 +2357,57 @@ V2RayA 的**分类页**和一篇**博客文章**——路径里的 `free-nodes` 
   ③ 域名是自建 VPS → 多半是站点限流或证书问题。
   这条与第 44 条（`URLError`/429/5xx 已重试过一次）互补：**402 不属于可重试类别**，重试只会白烧单仓预算。
 
+## 80. 开工发现 `src/`、`Docs/`、`.workbuddy/memory` 被整体清空：61 个跟踪文件消失（2026-12-01 第一窗口）
+
+- **现象**：22:00 开窗，`publish_free_nodes.py --sync-only` 报 `can't open file
+  ...\free-nodes\src\publish_free_nodes.py`。核对磁盘：`src/`、`Docs/` **目录存在但为空**，
+  `nodes/`（订阅、池、tested_state）完好；`git status` 给出 **61 个 ` D`**（src 15 + Docs 17 +
+  .workbuddy/memory 29），无任何 ` M`。时间戳显示三个目录同时被改到当天 17:05。
+- **根因**：不在本仓库代码里——是**外部（宿主/清理动作）把这三个目录的内容删掉**，只留下空目录。
+  61 个文件全部是 git 跟踪的，`nodes/` 未被波及，所以「删除」不等于「发布产物丢失」，但**整条链路没有脚本可跑**。
+  注意这不是 `collect_nodes.py` 的清理逻辑（它只清 `free-nodes/` 下的历史日期目录，见第 28/30 条），
+  也不是 `.gitignore` 生效——被删的是跟踪文件，状态是 ` D` 而不是「忽略」。
+- **修复**：`git checkout HEAD -- free-nodes/src free-nodes/Docs free-nodes/.workbuddy`。
+  前置判断是**先 `git status --porcelain` 确认 free-nodes 下没有 ` M`**（当晚确实只有 61 个 ` D`
+  和 14 个仓库根的 `??` 草稿），所以这条命令只补删除、不可能覆盖任何未提交修改；
+  路径限定在 free-nodes 内，绝不碰 `Test\`、`Test.sln` 等用户的 C++ 改动。
+- **教训**：① 开窗第一件事不是跑脚本，而是**先确认脚本还在**——固定路径报 `No such file` 时，
+  先 `ls src` 再看 `git status`，不要怀疑参数或解释器；② 恢复用**路径限定的 `checkout HEAD --`**，
+  而不是 `reset --hard`/`stash`（后者会连用户的 C++ 改动一起动手，见 prompt 的红线）；
+  ③ 恢复后必须核对 `git status` 只剩恢复前的条目，才算没顺手改坏别的东西。
+
+## 81. prompt 里写死的 Python 路径 `versions/3.13.12` 已不存在（2026-12-01 第一窗口）
+
+- **现象**：`C:\Users\bemin\.workbuddy\binaries\python\versions\3.13.12\python.exe` 报
+  `No such file or directory`；`versions/` 下只剩一个内容为 `3.13.12` 的 `current` 指针文件，
+  实际版本目录已不在。同理 `envs/default/Scripts/python.exe` 也起不来（`pyvenv.cfg` 的
+  `home` 仍指向 3.13.12），`PATH` 上的 `python` 是同一套 shim，一样失败。
+- **可用替代**：`C:\Users\bemin\.workbuddy\binaries\python\envs\py311\Scripts\python.exe`（3.11.5，
+  `home` 指向 `AppData\Local\Programs\Python\Python311`，该解释器存在）。
+  本链路全部脚本是**纯标准库**（第 122 行「无需安装任何依赖」），3.11 与 3.13 无行为差异，实测四个内核全部跑通。
+- **处置**：本次全程用 py311；**没有去改 prompt 里的绝对路径**（那是定时任务配置，改错会让后续窗口全挂），
+  改由本条记录「路径失效时按 `envs/py311` 兜底」这一事实。若后续 3.13 恢复，直接切回即可。
+- **教训**：宿主升级 Python 时会留下 `current` 指针却删掉版本目录，**`current` 文件有内容不代表解释器存在**；
+  判断可用性只能靠 `python -c "import sys"` 真的跑一次。
+
 ## 自检发现（health_check 自动维护，按日期倒序）
+
+### 2026-12-01 自检发现
+
+**结论：无严重问题，4 个告警可优化**
+
+| 级别 | 领域 | 问题 | 建议动作 |
+|---|---|---|---|
+| warn | 验证 | v2ray 可用率异常低 0.6%（14/2513） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
+| warn | 验证 | clash 可用率异常低 1.1%（11/1016） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
+| warn | 验证 | singbox 可用率异常低 2.7%（27/1015） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
+| warn | 下载通道 | 镜像失效 11/13：https://gh.monlor.com/、https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/ | 失效项已从下载链剔除（不再逐个重试），本次不影响采集。若可用数降到 1 个，建议在 DEFAULT_MIRROR_PREFIXES 补新候选 |
+
+### 2026-12-01 内核检查发现
+
+- xray 有新版本 26.11.9（本地 26.10.21），可用 --update 自动升级
+- clash 有新版本 1.19.34（本地 1.19.33），可用 --update 自动升级
+- singbox 有新版本 1.14.7（本地 1.14.4），可用 --update 自动升级
 
 ### 2026-11-30 自检发现
 
@@ -2591,20 +2641,3 @@ V2RayA 的**分类页**和一篇**博客文章**——路径里的 `free-nodes` 
 | warn | 验证 | clash 可用率异常低 1.4%（36/2505） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
 | warn | 验证 | singbox 可用率异常低 0.7%（17/2507） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
 | warn | 下载通道 | 镜像失效 11/13：https://gh-proxy.com/、https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.org/、https://gh.monlor.com/ | 失效项已从下载链剔除（不再逐个重试），本次不影响采集。若可用数降到 1 个，建议在 DEFAULT_MIRROR_PREFIXES 补新候选 |
-
-### 2026-11-15 内核检查发现
-
-- xray 有新版本 26.11.9（本地 26.10.21），可用 --update 自动升级
-- clash 有新版本 1.19.34（本地 1.19.33），可用 --update 自动升级
-
-### 2026-11-14 自检发现
-
-**结论：无严重问题，5 个告警可优化**
-
-| 级别 | 领域 | 问题 | 建议动作 |
-|---|---|---|---|
-| warn | 验证 | v2ray 可用率异常低 0.6%（15/2514） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
-| warn | 验证 | xray 可用率异常低 0.8%（11/1398） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
-| warn | 验证 | clash 可用率异常低 0.5%（12/2365） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
-| warn | 验证 | singbox 可用率异常低 0.6%（12/1992） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
-| warn | 下载通道 | 镜像失效 10/13：https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/、https://gh.monlor.com/ | 失效项已从下载链剔除（不再逐个重试），本次不影响采集。若可用数降到 1 个，建议在 DEFAULT_MIRROR_PREFIXES 补新候选 |
