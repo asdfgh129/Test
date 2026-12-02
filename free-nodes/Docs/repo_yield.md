@@ -2,55 +2,55 @@
 
 > 按日期倒序累积；同一天重跑会替换当天小节。归属按 1/N 分摊，避免转载型聚合站占据产量榜。
 
-## 2026-12-02 19:53
+## 2026-12-02 22:11
 
-- 原始提取：381468 条 → 去重后 53718 条（归属按「同一节点 N 个仓库各记 1/N」分摊）
+- 原始提取：383514 条 → 去重后 58845 条（归属按「同一节点 N 个仓库各记 1/N」分摊）
 - 独有率 = 该仓库给出的节点里「只有它给」的比例；高独有率的小仓库比全量转载的大仓库更有价值
-- 仓库池：active 400 / 出池 26，今日 push 398 个，已实测 54 个
+- 仓库池：active 400 / 出池 25，今日 push 398 个，已实测 54 个
 
 | 仓库 | 原始 | 去重归属 | 覆盖节点 | 独有节点 | 独有率 | 当前分数 |
 |---|---|---|---|---|---|---|
-| rtwo2/FastNodes | 40000 | 14592.65 | 17581 | 13004 | 74% | 41.2 |
-| MaxFreudDrethe/VCC | 29014 | 10564.2 | 16483 | 8346 | 51% | 52.4 |
-| asgharkapk/Sub-Config-Extractor | 40000 | 6890.97 | 14397 | 3745 | 26% | 51.5 |
-| KillerKingSolo/RealityHop | 40000 | 6176.43 | 8978 | 4601 | 51% | 51.2 |
-| 10Dream/sub-mod | 40000 | 3782.1 | 8576 | 2285 | 27% | 56.8 |
-| SoliSpirit/v2ray-configs | 25030 | 1744.03 | 6668 | 132 | 2% | 55.1 |
-| MustafaBaqer/VestraNet-Nodes | 16592 | 1683.23 | 2335 | 1458 | 62% | 47.1 |
-| MatinGhanbari/v2ray-configs | 4983 | 1518.29 | 3881 | 417 | 11% | 46.8 |
-| AmazingCoderA/PypsCFG | 16054 | 1161.12 | 2636 | 764 | 29% | 47.1 |
-| Adan03ac/ADAN-V2Ray-Free-Pack | 17008 | 881.89 | 4975 | 85 | 2% | 45.4 |
-| aviamastersgh/vpn-free-russia | 12749 | 710.13 | 4125 | 42 | 1% | 42.3 |
-| kasesm/Free-Config | 10312 | 536.75 | 2413 | 201 | 8% | 39.7 |
-| sakha1370/OpenRay | 12854 | 512.75 | 2384 | 155 | 7% | 55.2 |
-| rekt0ro/ProxyRift | 3460 | 438.53 | 1756 | 179 | 10% | 53.2 |
-| DukeMehdi/FreeList-V2ray-Configs | 19071 | 361.98 | 2552 | 0 | 0% | 43.8 |
-| NiREvil/vless | 19676 | 337.96 | 2404 | 0 | 0% | 42.2 |
-| MahanKenway/Freedom-V2Ray | 5822 | 337.64 | 1460 | 0 | 0% | 42.2 |
-| whoahaow/rjsxrd | 2305 | 129.13 | 749 | 36 | 5% | 37.8 |
-| R3ZARAHIMI/tg-v2ray-configs-every2h | 1711 | 127.94 | 717 | 23 | 3% | 39.2 |
-| VOID-Anonymity/V.O.I.D-VPN_Bypass | 897 | 123.55 | 212 | 85 | 40% | 39.1 |
-| zueston/proxy-hub | 3020 | 112.92 | 637 | 24 | 4% | 36.0 |
-| SoliSpirit/SolVPN | 300 | 112.01 | 292 | 64 | 22% | 38.8 |
-| ShatakVPN/ConfigForge-V2Ray | 1484 | 107.94 | 578 | 28 | 5% | 38.7 |
-| yy1588133/proxy-pool | 1444 | 79.26 | 693 | 2 | 0% | 37.9 |
-| 0xRadikal/Free-v2ray-Configs | 5820 | 72.33 | 841 | 2 | 0% | 47.1 |
+| rtwo2/FastNodes | 40000 | 14304.26 | 17581 | 12461 | 71% | 41.2 |
+| KillerKingSolo/RealityHop | 40000 | 12195.34 | 16936 | 9636 | 57% | 53.3 |
+| MaxFreudDrethe/VCC | 29117 | 10570.78 | 16491 | 8403 | 51% | 52.4 |
+| asgharkapk/Sub-Config-Extractor | 40000 | 6826.55 | 14397 | 3692 | 26% | 51.5 |
+| 10Dream/sub-mod | 40000 | 3537.24 | 8576 | 1888 | 22% | 56.8 |
+| SoliSpirit/v2ray-configs | 25047 | 1707.06 | 6670 | 116 | 2% | 55.0 |
+| MustafaBaqer/VestraNet-Nodes | 17889 | 1551.71 | 2315 | 1273 | 55% | 46.9 |
+| MatinGhanbari/v2ray-configs | 4983 | 1516.29 | 3881 | 416 | 11% | 46.8 |
+| AmazingCoderA/PypsCFG | 15361 | 1007.19 | 2455 | 584 | 24% | 47.0 |
+| Adan03ac/ADAN-V2Ray-Free-Pack | 17008 | 838.24 | 4975 | 56 | 1% | 45.3 |
+| aviamastersgh/vpn-free-russia | 12749 | 677.01 | 4126 | 36 | 1% | 42.3 |
+| kasesm/Free-Config | 10312 | 522.01 | 2413 | 186 | 8% | 39.7 |
+| sakha1370/OpenRay | 12854 | 480.25 | 2384 | 108 | 5% | 55.2 |
+| rekt0ro/ProxyRift | 3370 | 461.15 | 1715 | 202 | 12% | 53.3 |
+| DukeMehdi/FreeList-V2ray-Configs | 19071 | 356.76 | 2552 | 0 | 0% | 43.8 |
+| MahanKenway/Freedom-V2Ray | 5822 | 339.34 | 1460 | 0 | 0% | 42.2 |
+| NiREvil/vless | 19676 | 332.86 | 2404 | 0 | 0% | 42.1 |
+| LoneKingCode/free-proxy-db | 718 | 199.29 | 359 | 174 | 48% | 40.6 |
+| R3ZARAHIMI/tg-v2ray-configs-every2h | 1711 | 122.69 | 717 | 20 | 3% | 39.1 |
+| zueston/proxy-hub | 3020 | 114.6 | 637 | 26 | 4% | 36.0 |
+| ShatakVPN/ConfigForge-V2Ray | 1484 | 105.58 | 578 | 27 | 5% | 38.7 |
+| SoliSpirit/SolVPN | 300 | 102.42 | 292 | 48 | 16% | 38.6 |
+| VOID-Anonymity/V.O.I.D-VPN_Bypass | 897 | 86.1 | 212 | 16 | 8% | 38.1 |
+| whoahaow/rjsxrd | 2205 | 83.02 | 603 | 6 | 1% | 37.7 |
+| yy1588133/proxy-pool | 1444 | 79.39 | 693 | 3 | 0% | 37.9 |
+| 0xRadikal/Free-v2ray-Configs | 5978 | 68.6 | 841 | 0 | 0% | 47.1 |
 | Jump-Internet/FreeSSClashV2rayTrojanSSRShare | 61 | 61.0 | 61 | 61 | 100% | 37.1 |
-| igareck/vpn-configs-for-russia | 1115 | 56.78 | 306 | 26 | 8% | 46.0 |
-| FLAT447/v2ray-lists | 770 | 52.79 | 235 | 7 | 3% | 37.1 |
-| Mai-kun/vless-sub-hub | 556 | 50.66 | 236 | 16 | 7% | 38.7 |
-| lucas8864/freesub | 1707 | 45.57 | 577 | 2 | 0% | 37.4 |
-| Mehinator/Derafsh | 500 | 43.56 | 486 | 0 | 0% | 47.0 |
-| JHC000abc/ProxyParseForSing-box | 56 | 27.16 | 98 | 0 | 0% | 45.7 |
-| snakem982/proxypool | 172 | 23.52 | 59 | 4 | 7% | 33.3 |
-| OgdenThomas/freesub | 750 | 23.37 | 249 | 1 | 0% | 34.6 |
-| TG-NAV/clashnode | 591 | 23.27 | 156 | 7 | 4% | 34.6 |
-| jichangx/free-nodes | 554 | 23.07 | 292 | 0 | 0% | 40.1 |
-| F0rc3Run/F0rc3Run | 1097 | 20.31 | 330 | 0 | 0% | 36.3 |
-| LeilaoMi/AutoMergePublicNodes-Optimized | 963 | 19.6 | 281 | 0 | 0% | 34.2 |
-| K0033/v2rayfree | 40 | 14.5 | 29 | 0 | 0% | 33.5 |
-| K0033/clashfree | 40 | 14.5 | 29 | 0 | 0% | 33.5 |
-| … | 共 63 个仓库 | | | | | |
+| igareck/vpn-configs-for-russia | 1115 | 56.43 | 306 | 25 | 8% | 46.0 |
+| FLAT447/v2ray-lists | 770 | 54.23 | 238 | 5 | 2% | 37.1 |
+| lucas8864/freesub | 1707 | 45.31 | 577 | 2 | 0% | 37.4 |
+| Mai-kun/vless-sub-hub | 532 | 44.25 | 224 | 11 | 5% | 38.5 |
+| Mehinator/Derafsh | 500 | 41.46 | 483 | 0 | 0% | 47.0 |
+| JHC000abc/ProxyParseForSing-box | 56 | 26.25 | 98 | 0 | 0% | 45.6 |
+| snakem982/proxypool | 172 | 23.34 | 59 | 4 | 7% | 33.3 |
+| TG-NAV/clashnode | 591 | 23.16 | 156 | 7 | 4% | 34.6 |
+| OgdenThomas/freesub | 750 | 23.08 | 249 | 1 | 0% | 34.6 |
+| jichangx/free-nodes | 554 | 22.78 | 292 | 0 | 0% | 44.1 |
+| hysteria350/free-jichang | 264 | 20.92 | 44 | 0 | 0% | 33.3 |
+| free-proxy-nodes/free-nodes | 264 | 20.92 | 44 | 0 | 0% | 34.3 |
+| F0rc3Run/F0rc3Run | 1097 | 20.16 | 330 | 0 | 0% | 36.3 |
+| … | 共 69 个仓库 | | | | | |
 
 ## 2026-12-01 22:09
 
