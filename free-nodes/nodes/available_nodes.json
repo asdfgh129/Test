@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "generated_at": "2026-12-01 22:55:48",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02 23:01:45",
  "targets": [
   "primary",
   "github",
@@ -9,110 +9,11 @@
   "youtube"
  ],
  "bw_enabled": true,
- "total": 62,
+ "total": 83,
  "nodes": [
   {
-   "key": "173.234.15.84:48994",
-   "host": "173.234.15.84",
-   "port": 48994,
-   "proto": "trojan",
-   "cores": [
-    "v2ray",
-    "clash",
-    "singbox"
-   ],
-   "repos": [
-    "igareck/vpn-configs-for-russia"
-   ],
-   "tcp_latency": 109,
-   "latency": {
-    "v2ray": 554,
-    "clash": 894,
-    "singbox": 1243
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 554,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 664,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 613,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 992,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 404,
-     "code": 200
-    }
-   },
-   "bw_mbps": 12.35,
-   "in_pool": false
-  },
-  {
-   "key": "m.cnmjin.net:16622",
-   "host": "m.cnmjin.net",
-   "port": 16622,
-   "proto": "vmess",
-   "cores": [
-    "v2ray",
-    "xray",
-    "singbox"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 49,
-   "latency": {
-    "v2ray": 569,
-    "xray": 640,
-    "singbox": 1889
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 569,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 432,
-     "code": 403,
-     "err": "httperror 403"
-    },
-    "x": {
-     "ok": true,
-     "ms": 604,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 257,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 282,
-     "code": 200
-    }
-   },
-   "bw_mbps": 19.2,
-   "in_pool": false
-  },
-  {
-   "key": "139.162.91.137:443",
-   "host": "139.162.91.137",
+   "key": "139.162.101.74:443",
+   "host": "139.162.101.74",
    "port": 443,
    "proto": "vless",
    "cores": [
@@ -120,129 +21,39 @@
    ],
    "repos": [
     "sakha1370/OpenRay"
-   ],
-   "tcp_latency": 105,
-   "latency": {
-    "singbox": 583
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 583,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 598,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 722,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 468,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 544,
-     "code": 200
-    }
-   },
-   "bw_mbps": 12.69,
-   "in_pool": false
-  },
-  {
-   "key": "172.105.203.15:443",
-   "host": "172.105.203.15",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "sakha1370/OpenRay"
-   ],
-   "tcp_latency": 77,
-   "latency": {
-    "singbox": 654
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 654,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 764,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 1054,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 519,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 474,
-     "code": 200
-    }
-   },
-   "bw_mbps": 11.12,
-   "in_pool": false
-  },
-  {
-   "key": "139.162.91.224:443",
-   "host": "139.162.91.224",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "zhuhaiuk/free-nodes"
    ],
    "tcp_latency": 86,
    "latency": {
-    "singbox": 669
+    "singbox": 511
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 669,
+     "ms": 511,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 698,
+     "ms": 719,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 767,
+     "ms": 936,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 540,
+     "ms": 825,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 616,
+     "ms": 1060,
      "code": 200
     }
    },
-   "bw_mbps": 11.29,
+   "bw_mbps": 11.02,
    "in_pool": false
   },
   {
@@ -256,178 +67,43 @@
    "repos": [
     "sakha1370/OpenRay"
    ],
-   "tcp_latency": 86,
+   "tcp_latency": 82,
    "latency": {
-    "singbox": 670
+    "singbox": 519
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 670,
+     "ms": 519,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 598,
+     "ms": 654,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 821,
+     "ms": 719,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 517,
+     "ms": 784,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 584,
+     "ms": 900,
      "code": 200
     }
    },
-   "bw_mbps": 11.84,
+   "bw_mbps": 11.61,
    "in_pool": false
   },
   {
-   "key": "172.105.216.21:443",
-   "host": "172.105.216.21",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "sakha1370/OpenRay"
-   ],
-   "tcp_latency": 87,
-   "latency": {
-    "singbox": 725
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 725,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 780,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 663,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 557,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 684,
-     "code": 200
-    }
-   },
-   "bw_mbps": 10.09,
-   "in_pool": false
-  },
-  {
-   "key": "172.105.212.91:443",
-   "host": "172.105.212.91",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "sakha1370/OpenRay"
-   ],
-   "tcp_latency": 85,
-   "latency": {
-    "singbox": 733
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 733,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 673,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 823,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 661,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 554,
-     "code": 200
-    }
-   },
-   "bw_mbps": 11.5,
-   "in_pool": false
-  },
-  {
-   "key": "172.104.186.205:443",
-   "host": "172.104.186.205",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "sakha1370/OpenRay"
-   ],
-   "tcp_latency": 75,
-   "latency": {
-    "singbox": 734
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 734,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 659,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 868,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 566,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 510,
-     "code": 200
-    }
-   },
-   "bw_mbps": 13.02,
-   "in_pool": false
-  },
-  {
-   "key": "139.162.20.241:443",
-   "host": "139.162.20.241",
+   "key": "139.162.91.224:443",
+   "host": "139.162.91.224",
    "port": 443,
    "proto": "vless",
    "cores": [
@@ -436,318 +112,39 @@
    "repos": [
     "zhuhaiuk/free-nodes"
    ],
-   "tcp_latency": 82,
+   "tcp_latency": 90,
    "latency": {
-    "singbox": 734
+    "singbox": 588
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 734,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 615,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 678,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 429,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 547,
-     "code": 200
-    }
-   },
-   "bw_mbps": 12.47,
-   "in_pool": false
-  },
-  {
-   "key": "172.104.86.181:443",
-   "host": "172.104.86.181",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "10Dream/sub-mod"
-   ],
-   "tcp_latency": 110,
-   "latency": {
-    "singbox": 734
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 734,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 713,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 765,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 617,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 559,
-     "code": 200
-    }
-   },
-   "bw_mbps": 11.3,
-   "in_pool": false
-  },
-  {
-   "key": "vt50k-g01.jp05-6786-vm0.entry.fr0307a.art:46482",
-   "host": "vt50k-g01.jp05-6786-vm0.entry.fr0307a.art",
-   "port": 46482,
-   "proto": "vmess",
-   "cores": [
-    "v2ray"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 176,
-   "latency": {
-    "v2ray": 769
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 769,
+     "ms": 588,
      "code": 204
     },
     "github": {
      "ok": false,
-     "ms": 411,
+     "ms": 950,
      "code": 403,
      "err": "httperror 403"
     },
     "x": {
-     "ok": false,
-     "ms": 257,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-    },
-    "cloudflare": {
-     "ok": false,
-     "ms": 268,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-    },
-    "youtube": {
-     "ok": false,
-     "ms": 1277,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-    }
-   },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "139.162.101.74:443",
-   "host": "139.162.101.74",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "sakha1370/OpenRay"
-   ],
-   "tcp_latency": 85,
-   "latency": {
-    "singbox": 775
-   },
-   "targets": {
-    "primary": {
      "ok": true,
-     "ms": 775,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 628,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 819,
+     "ms": 1081,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 568,
+     "ms": 794,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 567,
+     "ms": 626,
      "code": 200
     }
    },
-   "bw_mbps": 10.66,
-   "in_pool": false
-  },
-  {
-   "key": "139.162.91.232:443",
-   "host": "139.162.91.232",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "sakha1370/OpenRay"
-   ],
-   "tcp_latency": 97,
-   "latency": {
-    "singbox": 781
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 781,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 698,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 770,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 590,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 523,
-     "code": 200
-    }
-   },
-   "bw_mbps": 11.74,
-   "in_pool": false
-  },
-  {
-   "key": "172.105.197.24:443",
-   "host": "172.105.197.24",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "singbox"
-   ],
-   "repos": [
-    "ZendanTeam/SS44-sub"
-   ],
-   "tcp_latency": 87,
-   "latency": {
-    "singbox": 830
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 830,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 594,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 643,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 574,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 481,
-     "code": 200
-    }
-   },
-   "bw_mbps": 11.31,
-   "in_pool": false
-  },
-  {
-   "key": "103.106.229.177:21001",
-   "host": "103.106.229.177",
-   "port": 21001,
-   "proto": "vless",
-   "cores": [
-    "xray",
-    "clash",
-    "singbox"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 70,
-   "latency": {
-    "xray": 910,
-    "clash": 1392,
-    "singbox": 1897
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 910,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 3223,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "x": {
-     "ok": false,
-     "ms": 3048,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 728,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1263,
-     "code": 200
-    }
-   },
-   "bw_mbps": 4.88,
+   "bw_mbps": 11.7,
    "in_pool": false
   },
   {
@@ -761,176 +158,83 @@
    "repos": [
     "sakha1370/OpenRay"
    ],
-   "tcp_latency": 84,
+   "tcp_latency": 81,
    "latency": {
-    "singbox": 924
+    "singbox": 655
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 924,
+     "ms": 655,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 572,
+     "ms": 1102,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 678,
+     "ms": 1162,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 613,
+     "ms": 943,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 642,
+     "ms": 724,
      "code": 200
     }
    },
-   "bw_mbps": 11.59,
+   "bw_mbps": 11.41,
    "in_pool": false
   },
   {
-   "key": "85.189.89.191:20087",
-   "host": "85.189.89.191",
-   "port": 20087,
+   "key": "172.105.197.24:443",
+   "host": "172.105.197.24",
+   "port": 443,
    "proto": "vless",
    "cores": [
-    "xray"
+    "singbox"
    ],
    "repos": [
-    "MaxFreudDrethe/VCC"
+    "ZendanTeam/SS44-sub"
    ],
-   "tcp_latency": 50,
+   "tcp_latency": 78,
    "latency": {
-    "xray": 932
+    "singbox": 656
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 932,
+     "ms": 656,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 436,
+     "ms": 667,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 627,
+     "ms": 835,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 426,
+     "ms": 857,
      "code": 200
     },
     "youtube": {
-     "ok": true,
-     "ms": 804,
-     "code": 200
-    }
-   },
-   "bw_mbps": 0.23,
-   "in_pool": false
-  },
-  {
-   "key": "45.136.14.186:20087",
-   "host": "45.136.14.186",
-   "port": 20087,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 49,
-   "latency": {
-    "xray": 942
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 942,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 515,
-     "code": 200
-    },
-    "x": {
      "ok": true,
      "ms": 886,
      "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 469,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 491,
-     "code": 200
     }
    },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art:21584",
-   "host": "hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art",
-   "port": 21584,
-   "proto": "vmess",
-   "cores": [
-    "v2ray",
-    "clash"
-   ],
-   "repos": [
-    "SoliSpirit/v2ray-configs"
-   ],
-   "tcp_latency": 187,
-   "latency": {
-    "v2ray": 1040,
-    "clash": 1215
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1040,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 487,
-     "code": 200
-    },
-    "x": {
-     "ok": false,
-     "ms": 377,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 568,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 589,
-     "code": 200
-    }
-   },
-   "bw_mbps": null,
+   "bw_mbps": 7.43,
    "in_pool": false
   },
   {
@@ -944,79 +248,769 @@
    "repos": [
     "zhuhaiuk/free-nodes"
    ],
-   "tcp_latency": 82,
+   "tcp_latency": 80,
    "latency": {
-    "singbox": 1073
+    "singbox": 667
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1073,
+     "ms": 667,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 692,
+     "ms": 763,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 774,
+     "ms": 1064,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 641,
+     "ms": 893,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 554,
+     "ms": 1035,
      "code": 200
     }
    },
-   "bw_mbps": 10.63,
+   "bw_mbps": 11.69,
    "in_pool": false
   },
   {
-   "key": "172.104.48.194:443",
-   "host": "172.104.48.194",
+   "key": "139.162.91.232:443",
+   "host": "139.162.91.232",
    "port": 443,
    "proto": "vless",
    "cores": [
     "singbox"
    ],
    "repos": [
-    "MaxFreudDrethe/VCC"
+    "sakha1370/OpenRay"
    ],
-   "tcp_latency": 70,
+   "tcp_latency": 82,
    "latency": {
-    "singbox": 1173
+    "singbox": 671
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1173,
+     "ms": 671,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 588,
+     "ms": 774,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 948,
+     "ms": 1067,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 718,
+     "ms": 712,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 744,
+     "ms": 1149,
+     "code": 200
+    }
+   },
+   "bw_mbps": 12.58,
+   "in_pool": false
+  },
+  {
+   "key": "173.234.15.84:48994",
+   "host": "173.234.15.84",
+   "port": 48994,
+   "proto": "trojan",
+   "cores": [
+    "v2ray",
+    "clash",
+    "singbox"
+   ],
+   "repos": [
+    "KillerKingSolo/RealityHop"
+   ],
+   "tcp_latency": 76,
+   "latency": {
+    "v2ray": 687,
+    "clash": 607,
+    "singbox": 1066
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 687,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 466,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 675,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1284,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 731,
+     "code": 200
+    }
+   },
+   "bw_mbps": 14.09,
+   "in_pool": false
+  },
+  {
+   "key": "172.104.186.205:443",
+   "host": "172.104.186.205",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "KillerKingSolo/RealityHop"
+   ],
+   "tcp_latency": 73,
+   "latency": {
+    "singbox": 696
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 696,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 787,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 671,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 485,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 470,
+     "code": 200
+    }
+   },
+   "bw_mbps": 11.84,
+   "in_pool": false
+  },
+  {
+   "key": "139.162.20.241:443",
+   "host": "139.162.20.241",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "zhuhaiuk/free-nodes"
+   ],
+   "tcp_latency": 63,
+   "latency": {
+    "singbox": 706
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 706,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 564,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1146,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 606,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1017,
+     "code": 200
+    }
+   },
+   "bw_mbps": 10.79,
+   "in_pool": false
+  },
+  {
+   "key": "172.105.203.15:443",
+   "host": "172.105.203.15",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 87,
+   "latency": {
+    "singbox": 714
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 714,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 837,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1015,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 964,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 625,
+     "code": 200
+    }
+   },
+   "bw_mbps": 11.93,
+   "in_pool": false
+  },
+  {
+   "key": "172.105.212.91:443",
+   "host": "172.105.212.91",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 83,
+   "latency": {
+    "singbox": 743
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 743,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 955,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1585,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 720,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 666,
+     "code": 200
+    }
+   },
+   "bw_mbps": 10.54,
+   "in_pool": false
+  },
+  {
+   "key": "103.115.17.193:8388",
+   "host": "103.115.17.193",
+   "port": 8388,
+   "proto": "ss",
+   "cores": [
+    "xray",
+    "clash"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 235,
+   "latency": {
+    "xray": 752,
+    "clash": 2064
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 752,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 3058,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "x": {
+     "ok": false,
+     "ms": 3059,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 881,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 734,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "187.54.52.254:30115",
+   "host": "187.54.52.254",
+   "port": 30115,
+   "proto": "ss",
+   "cores": [
+    "xray"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 150,
+   "latency": {
+    "xray": 788
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 788,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 683,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 701,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 490,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 587,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "sd61lqhke.jp-node.552213.xyz:20000",
+   "host": "sd61lqhke.jp-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 657,
+   "latency": {
+    "clash": 846
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 846,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 577,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 619,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 465,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 661,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "18.171.57.116:443",
+   "host": "18.171.57.116",
+   "port": 443,
+   "proto": "ss",
+   "cores": [
+    "xray",
+    "clash"
+   ],
+   "repos": [
+    "asgharkapk/Sub-Config-Extractor"
+   ],
+   "tcp_latency": 231,
+   "latency": {
+    "xray": 859,
+    "clash": 1278
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 859,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 976,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1359,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2689,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 948,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.41,
+   "in_pool": false
+  },
+  {
+   "key": "18.170.213.90:443",
+   "host": "18.170.213.90",
+   "port": 443,
+   "proto": "ss",
+   "cores": [
+    "xray",
+    "clash"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 233,
+   "latency": {
+    "xray": 887,
+    "clash": 950
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 887,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 862,
+     "code": 403,
+     "err": "httperror 403"
+    },
+    "x": {
+     "ok": true,
+     "ms": 965,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 842,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 2585,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.12,
+   "in_pool": false
+  },
+  {
+   "key": "8.211.50.195:443",
+   "host": "8.211.50.195",
+   "port": 443,
+   "proto": "ss",
+   "cores": [
+    "xray"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 258,
+   "latency": {
+    "xray": 909
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 909,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 3120,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2332,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1269,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 2153,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.09,
+   "in_pool": false
+  },
+  {
+   "key": "13.40.69.237:443",
+   "host": "13.40.69.237",
+   "port": 443,
+   "proto": "ss",
+   "cores": [
+    "xray",
+    "clash"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 259,
+   "latency": {
+    "xray": 967,
+    "clash": 975
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 967,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 838,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 996,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 896,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 808,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.13,
+   "in_pool": false
+  },
+  {
+   "key": "angel.wowwow851.ir:20873",
+   "host": "angel.wowwow851.ir",
+   "port": 20873,
+   "proto": "vless",
+   "cores": [
+    "v2ray"
+   ],
+   "repos": [
+    "st0rer/proxy-sub"
+   ],
+   "tcp_latency": 227,
+   "latency": {
+    "v2ray": 989
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 989,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1146,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 967,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 856,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 823,
+     "code": 200
+    }
+   },
+   "bw_mbps": 4.73,
+   "in_pool": false
+  },
+  {
+   "key": "172.237.27.143:443",
+   "host": "172.237.27.143",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "jichangx/free-nodes"
+   ],
+   "tcp_latency": 87,
+   "latency": {
+    "singbox": 994
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 994,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 989,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1573,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 609,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 486,
+     "code": 200
+    }
+   },
+   "bw_mbps": 10.09,
+   "in_pool": false
+  },
+  {
+   "key": "139.162.91.137:443",
+   "host": "139.162.91.137",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 103,
+   "latency": {
+    "singbox": 997
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 997,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 625,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 842,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 485,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 597,
      "code": 200
     }
    },
@@ -1024,48 +1018,596 @@
    "in_pool": false
   },
   {
-   "key": "38.147.173.119:20087",
-   "host": "38.147.173.119",
-   "port": 20087,
+   "key": "172.238.18.103:443",
+   "host": "172.238.18.103",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 94,
+   "latency": {
+    "singbox": 1003
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1003,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 955,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1254,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 625,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 671,
+     "code": 200
+    }
+   },
+   "bw_mbps": 11.85,
+   "in_pool": false
+  },
+  {
+   "key": "3.67.13.158:443",
+   "host": "3.67.13.158",
+   "port": 443,
+   "proto": "ss",
+   "cores": [
+    "xray"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 223,
+   "latency": {
+    "xray": 1012
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1012,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 882,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1051,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1206,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 844,
+     "code": 200
+    }
+   },
+   "bw_mbps": 5.29,
+   "in_pool": false
+  },
+  {
+   "key": "3.68.231.169:443",
+   "host": "3.68.231.169",
+   "port": 443,
+   "proto": "ss",
+   "cores": [
+    "xray",
+    "clash"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 227,
+   "latency": {
+    "xray": 1040,
+    "clash": 938
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1040,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 766,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1060,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 901,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 839,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.14,
+   "in_pool": false
+  },
+  {
+   "key": "47.254.143.169:443",
+   "host": "47.254.143.169",
+   "port": 443,
+   "proto": "ss",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "asgharkapk/Sub-Config-Extractor"
+   ],
+   "tcp_latency": 249,
+   "latency": {
+    "clash": 1053
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1053,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 829,
+     "code": 403,
+     "err": "httperror 403"
+    },
+    "x": {
+     "ok": true,
+     "ms": 969,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 887,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1095,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "172.104.105.212:443",
+   "host": "172.104.105.212",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 90,
+   "latency": {
+    "singbox": 1086
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1086,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 932,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 814,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 628,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 648,
+     "code": 200
+    }
+   },
+   "bw_mbps": 11.85,
+   "in_pool": false
+  },
+  {
+   "key": "172.105.216.21:443",
+   "host": "172.105.216.21",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 102,
+   "latency": {
+    "singbox": 1149
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1149,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 578,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 740,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 541,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 594,
+     "code": 200
+    }
+   },
+   "bw_mbps": 11.75,
+   "in_pool": false
+  },
+  {
+   "key": "192.220.47.85:44441",
+   "host": "192.220.47.85",
+   "port": 44441,
+   "proto": "vmess",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "JHC000abc/ProxyParseForSing-box"
+   ],
+   "tcp_latency": 202,
+   "latency": {
+    "singbox": 1189
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1189,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 804,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1241,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2518,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 831,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.16,
+   "in_pool": false
+  },
+  {
+   "key": "85.10.147.85:443",
+   "host": "85.10.147.85",
+   "port": 443,
    "proto": "vless",
    "cores": [
     "xray"
    ],
    "repos": [
-    "MaxFreudDrethe/VCC"
+    "rekt0ro/ProxyRift"
    ],
-   "tcp_latency": 47,
+   "tcp_latency": 214,
    "latency": {
-    "xray": 1244
+    "xray": 1200
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1244,
+     "ms": 1200,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 947,
+     "ms": 1979,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 703,
+     "ms": 1204,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 435,
+     "ms": 1099,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 491,
+     "ms": 1262,
      "code": 200
     }
    },
-   "bw_mbps": 0.58,
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "172.237.14.205:443",
+   "host": "172.237.14.205",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 97,
+   "latency": {
+    "singbox": 1230
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1230,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 683,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 719,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 581,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 552,
+     "code": 200
+    }
+   },
+   "bw_mbps": 7.65,
+   "in_pool": false
+  },
+  {
+   "key": "176.114.83.135:443",
+   "host": "176.114.83.135",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "v2ray",
+    "clash"
+   ],
+   "repos": [
+    "NiREvil/vless"
+   ],
+   "tcp_latency": 244,
+   "latency": {
+    "v2ray": 1249,
+    "clash": 2350
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1249,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 1922,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    },
+    "x": {
+     "ok": false,
+     "ms": 2789,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2753,
+     "code": 200
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 3060,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "172.236.239.126:443",
+   "host": "172.236.239.126",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 234,
+   "latency": {
+    "singbox": 1252
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1252,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 2760,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1176,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2370,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 2129,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.12,
+   "in_pool": false
+  },
+  {
+   "key": "free.fugui.lol:47396",
+   "host": "free.fugui.lol",
+   "port": 47396,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "asgharkapk/Sub-Config-Extractor"
+   ],
+   "tcp_latency": 82,
+   "latency": {
+    "clash": 1337
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1337,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 719,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1382,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 890,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 883,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.95,
+   "in_pool": false
+  },
+  {
+   "key": "172.233.142.149:443",
+   "host": "172.233.142.149",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "jichangx/free-nodes"
+   ],
+   "tcp_latency": 210,
+   "latency": {
+    "singbox": 1399
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1399,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1443,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2228,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1431,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1450,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
    "in_pool": false
   },
   {
@@ -1079,323 +1621,182 @@
    "repos": [
     "st0rer/proxy-sub"
    ],
-   "tcp_latency": 456,
+   "tcp_latency": 218,
    "latency": {
-    "xray": 1262
+    "xray": 1504
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1262,
+     "ms": 1504,
      "code": 204
     },
     "github": {
      "ok": false,
-     "ms": 1931,
+     "ms": 852,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "x": {
      "ok": false,
-     "ms": 702,
+     "ms": 872,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1052,
+     "ms": 1035,
      "code": 200
     },
     "youtube": {
      "ok": false,
-     "ms": 2716,
+     "ms": 1054,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     }
    },
-   "bw_mbps": 5.01,
+   "bw_mbps": 3.28,
    "in_pool": false
   },
   {
-   "key": "38.207.177.206:20087",
-   "host": "38.207.177.206",
-   "port": 20087,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 48,
-   "latency": {
-    "xray": 1291
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1291,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 996,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 1037,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 767,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 848,
-     "code": 200
-    }
-   },
-   "bw_mbps": 0.66,
-   "in_pool": false
-  },
-  {
-   "key": "69.8.129.43:443",
-   "host": "69.8.129.43",
+   "key": "176.114.83.137:443",
+   "host": "176.114.83.137",
    "port": 443,
    "proto": "vless",
-   "cores": [
-    "v2ray"
-   ],
-   "repos": [
-    "Mai-kun/vless-sub-hub"
-   ],
-   "tcp_latency": 199,
-   "latency": {
-    "v2ray": 1353
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1353,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 3054,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "x": {
-     "ok": false,
-     "ms": 3063,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1995,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1333,
-     "code": 200
-    }
-   },
-   "bw_mbps": 0.42,
-   "in_pool": false
-  },
-  {
-   "key": "54.169.214.77:8443",
-   "host": "54.169.214.77",
-   "port": 8443,
-   "proto": "ss",
    "cores": [
     "v2ray",
     "xray",
-    "clash",
-    "singbox"
+    "clash"
    ],
    "repos": [
-    "hello-world-1989/cn-news"
+    "NiREvil/vless"
    ],
-   "tcp_latency": 135,
+   "tcp_latency": 250,
    "latency": {
-    "v2ray": 1364,
-    "xray": 1511,
-    "clash": 3128,
-    "singbox": 987
+    "v2ray": 1528,
+    "xray": 1836,
+    "clash": 1337
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1364,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1931,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 1472,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1842,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1023,
-     "code": 200
-    }
-   },
-   "bw_mbps": 0.14,
-   "in_pool": false
-  },
-  {
-   "key": "103.106.229.177:21004",
-   "host": "103.106.229.177",
-   "port": 21004,
-   "proto": "vless",
-   "cores": [
-    "xray",
-    "singbox"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 71,
-   "latency": {
-    "xray": 1373,
-    "singbox": 1522
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1373,
+     "ms": 1528,
      "code": 204
     },
     "github": {
      "ok": false,
-     "ms": 3317,
+     "ms": 1927,
      "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "x": {
      "ok": false,
-     "ms": 3102,
+     "ms": 2879,
      "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1253,
+     "ms": 1281,
      "code": 200
     },
     "youtube": {
-     "ok": true,
-     "ms": 642,
-     "code": 200
+     "ok": false,
+     "ms": 1911,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     }
    },
-   "bw_mbps": 10.38,
+   "bw_mbps": 3.54,
    "in_pool": false
   },
   {
-   "key": "112.119.146.104:443",
-   "host": "112.119.146.104",
+   "key": "172.235.50.209:443",
+   "host": "172.235.50.209",
    "port": 443,
    "proto": "vless",
    "cores": [
-    "xray",
     "singbox"
    ],
    "repos": [
-    "DukeMehdi/FreeList-V2ray-Configs"
+    "sakha1370/OpenRay"
    ],
-   "tcp_latency": 215,
+   "tcp_latency": 231,
    "latency": {
-    "xray": 1433,
-    "singbox": 3013
+    "singbox": 1536
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1433,
+     "ms": 1536,
      "code": 204
     },
     "github": {
-     "ok": false,
-     "ms": 1343,
-     "code": 403,
-     "err": "httperror 403"
+     "ok": true,
+     "ms": 1923,
+     "code": 200
     },
     "x": {
-     "ok": true,
-     "ms": 2346,
-     "code": 200
+     "ok": false,
+     "ms": 3082,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1929,
+     "ms": 1094,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1971,
+     "ms": 1103,
      "code": 200
     }
    },
-   "bw_mbps": 1.64,
+   "bw_mbps": null,
    "in_pool": false
   },
   {
-   "key": "free.fugui.lol:19482",
-   "host": "free.fugui.lol",
-   "port": 19482,
+   "key": "172.236.241.130:443",
+   "host": "172.236.241.130",
+   "port": 443,
    "proto": "vless",
    "cores": [
-    "xray"
+    "singbox"
    ],
    "repos": [
-    "SoliSpirit/v2ray-configs"
+    "lucas8864/freesub"
    ],
-   "tcp_latency": 79,
+   "tcp_latency": 237,
    "latency": {
-    "xray": 1472
+    "singbox": 1545
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1472,
+     "ms": 1545,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 1841,
+     "ms": 3618,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1353,
+     "ms": 2820,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1619,
+     "ms": 2322,
      "code": 200
     },
     "youtube": {
-     "ok": true,
-     "ms": 2681,
-     "code": 200
+     "ok": false,
+     "ms": 3062,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     }
    },
    "bw_mbps": null,
@@ -1413,38 +1814,81 @@
    "repos": [
     "Adan03ac/ADAN-V2Ray-Free-Pack"
    ],
-   "tcp_latency": 347,
+   "tcp_latency": 319,
    "latency": {
-    "v2ray": 1484,
-    "singbox": 1449
+    "v2ray": 1583,
+    "singbox": 1507
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1484,
+     "ms": 1583,
      "code": 204
     },
     "github": {
      "ok": false,
-     "ms": 3120,
+     "ms": 3078,
      "code": 0,
      "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     },
     "x": {
-     "ok": false,
-     "ms": 3172,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+     "ok": true,
+     "ms": 2484,
+     "code": 200
     },
     "cloudflare": {
-     "ok": false,
-     "ms": 3063,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+     "ok": true,
+     "ms": 1485,
+     "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1490,
+     "ms": 1360,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.74,
+   "in_pool": false
+  },
+  {
+   "key": "k3ctqfdse.de-node.552213.xyz:20000",
+   "host": "k3ctqfdse.de-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 867,
+   "latency": {
+    "clash": 1597
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1597,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1195,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 970,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1200,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1168,
      "code": 200
     }
    },
@@ -1452,46 +1896,136 @@
    "in_pool": false
   },
   {
-   "key": "free.fugui.lol:51283",
-   "host": "free.fugui.lol",
-   "port": 51283,
+   "key": "172.235.32.253:443",
+   "host": "172.235.32.253",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 1217,
+   "latency": {
+    "singbox": 1604
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1604,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1965,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1423,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2215,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1396,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "201.34.142.108:443",
+   "host": "201.34.142.108",
+   "port": 443,
    "proto": "vless",
    "cores": [
     "xray",
     "clash"
    ],
    "repos": [
-    "Adan03ac/ADAN-V2Ray-Free-Pack"
+    "NiREvil/vless"
    ],
-   "tcp_latency": 71,
+   "tcp_latency": 272,
    "latency": {
-    "xray": 1503,
-    "clash": 1265
+    "xray": 1627,
+    "clash": 2239
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1503,
+     "ms": 1627,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 945,
+     "ms": 1403,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1081,
+     "ms": 1370,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 868,
+     "ms": 707,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1868,
+     "ms": 769,
+     "code": 200
+    }
+   },
+   "bw_mbps": 0.52,
+   "in_pool": false
+  },
+  {
+   "key": "vbfuo90ye.uawy-node.552213.xyz:20000",
+   "host": "vbfuo90ye.uawy-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 407,
+   "latency": {
+    "clash": 1633
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1633,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1934,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1596,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1487,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1197,
      "code": 200
     }
    },
@@ -1504,46 +2038,42 @@
    "port": 443,
    "proto": "hysteria2",
    "cores": [
-    "v2ray",
-    "xray",
-    "singbox"
+    "clash"
    ],
    "repos": [
-    "Adan03ac/ADAN-V2Ray-Free-Pack"
+    "NiREvil/vless"
    ],
-   "tcp_latency": 214,
+   "tcp_latency": 218,
    "latency": {
-    "v2ray": 1508,
-    "xray": 1806,
-    "singbox": 1611
+    "clash": 1656
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1508,
+     "ms": 1656,
      "code": 204
     },
     "github": {
      "ok": false,
-     "ms": 459,
+     "ms": 325,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "x": {
      "ok": false,
-     "ms": 438,
+     "ms": 321,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "cloudflare": {
      "ok": false,
-     "ms": 537,
+     "ms": 781,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "youtube": {
      "ok": false,
-     "ms": 516,
+     "ms": 342,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     }
@@ -1552,512 +2082,45 @@
    "in_pool": false
   },
   {
-   "key": "13.143.167.51:443",
-   "host": "13.143.167.51",
+   "key": "13.209.18.187:443",
+   "host": "13.209.18.187",
    "port": 443,
    "proto": "vless",
    "cores": [
-    "xray",
-    "clash"
-   ],
-   "repos": [
-    "rekt0ro/ProxyRift"
-   ],
-   "tcp_latency": 348,
-   "latency": {
-    "xray": 1620,
-    "clash": 1594
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1620,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1098,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 1421,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 750,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 725,
-     "code": 200
-    }
-   },
-   "bw_mbps": 3.96,
-   "in_pool": false
-  },
-  {
-   "key": "43.202.37.145:8443",
-   "host": "43.202.37.145",
-   "port": 8443,
-   "proto": "ss",
-   "cores": [
-    "v2ray",
     "xray"
    ],
    "repos": [
     "hello-world-1989/cn-news"
    ],
-   "tcp_latency": 130,
+   "tcp_latency": 190,
    "latency": {
-    "v2ray": 1668,
-    "xray": 1777
+    "xray": 1715
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 1668,
+     "ms": 1715,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 1421,
+     "ms": 773,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1092,
+     "ms": 1152,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1056,
+     "ms": 862,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1090,
+     "ms": 865,
      "code": 200
-    }
-   },
-   "bw_mbps": 0.27,
-   "in_pool": false
-  },
-  {
-   "key": "85.10.147.85:443",
-   "host": "85.10.147.85",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "rekt0ro/ProxyRift"
-   ],
-   "tcp_latency": 194,
-   "latency": {
-    "xray": 1679
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1679,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1230,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 1118,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1187,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1151,
-     "code": 200
-    }
-   },
-   "bw_mbps": 0.44,
-   "in_pool": false
-  },
-  {
-   "key": "103.238.227.211:21003",
-   "host": "103.238.227.211",
-   "port": 21003,
-   "proto": "vless",
-   "cores": [
-    "xray",
-    "clash",
-    "singbox"
-   ],
-   "repos": [
-    "DukeMehdi/FreeList-V2ray-Configs"
-   ],
-   "tcp_latency": 176,
-   "latency": {
-    "xray": 1718,
-    "clash": 3274,
-    "singbox": 1810
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1718,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 3058,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "x": {
-     "ok": false,
-     "ms": 3062,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 3280,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1979,
-     "code": 200
-    }
-   },
-   "bw_mbps": 1.21,
-   "in_pool": false
-  },
-  {
-   "key": "153.52.87.7:8443",
-   "host": "153.52.87.7",
-   "port": 8443,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "rekt0ro/ProxyRift"
-   ],
-   "tcp_latency": 262,
-   "latency": {
-    "xray": 1727
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1727,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1438,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 1447,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1139,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1267,
-     "code": 200
-    }
-   },
-   "bw_mbps": 4.35,
-   "in_pool": false
-  },
-  {
-   "key": "85.189.89.161:20087",
-   "host": "85.189.89.161",
-   "port": 20087,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 54,
-   "latency": {
-    "xray": 1750
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1750,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1227,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 2363,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": false,
-     "ms": 3063,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 2693,
-     "code": 200
-    }
-   },
-   "bw_mbps": 1.12,
-   "in_pool": false
-  },
-  {
-   "key": "45.152.64.77:20087",
-   "host": "45.152.64.77",
-   "port": 20087,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 41,
-   "latency": {
-    "xray": 1752
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1752,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 982,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 767,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 581,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1038,
-     "code": 200
-    }
-   },
-   "bw_mbps": 0.74,
-   "in_pool": false
-  },
-  {
-   "key": "45.152.64.55:20087",
-   "host": "45.152.64.55",
-   "port": 20087,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 40,
-   "latency": {
-    "xray": 1803
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1803,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1237,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 2147,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1237,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1247,
-     "code": 200
-    }
-   },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "122.9.123.248:44306",
-   "host": "122.9.123.248",
-   "port": 44306,
-   "proto": "vless",
-   "cores": [
-    "xray",
-    "singbox"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 33,
-   "latency": {
-    "xray": 1843,
-    "singbox": 3344
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1843,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1983,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 1958,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1998,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 2028,
-     "code": 200
-    }
-   },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "159.194.197.39:8443",
-   "host": "159.194.197.39",
-   "port": 8443,
-   "proto": "vless",
-   "cores": [
-    "clash"
-   ],
-   "repos": [
-    "rekt0ro/ProxyRift"
-   ],
-   "tcp_latency": 288,
-   "latency": {
-    "clash": 1876
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 1876,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 3058,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "x": {
-     "ok": false,
-     "ms": 3066,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 829,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 832,
-     "code": 200
-    }
-   },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "194.48.250.194:2053",
-   "host": "194.48.250.194",
-   "port": 2053,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "DukeMehdi/FreeList-V2ray-Configs"
-   ],
-   "tcp_latency": 309,
-   "latency": {
-    "xray": 2056
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 2056,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 3281,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "x": {
-     "ok": true,
-     "ms": 1914,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1630,
-     "code": 200
-    },
-    "youtube": {
-     "ok": false,
-     "ms": 3046,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     }
    },
    "bw_mbps": null,
@@ -2075,41 +2138,180 @@
    "repos": [
     "sakha1370/OpenRay"
    ],
-   "tcp_latency": 287,
+   "tcp_latency": 315,
    "latency": {
-    "v2ray": 2059,
-    "clash": 1570
+    "v2ray": 1795,
+    "clash": 1764
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2059,
+     "ms": 1795,
      "code": 204
     },
     "github": {
-     "ok": true,
-     "ms": 1617,
-     "code": 200
+     "ok": false,
+     "ms": 3064,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     },
     "x": {
      "ok": false,
-     "ms": 3051,
+     "ms": 3066,
      "code": 0,
      "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     },
     "cloudflare": {
-     "ok": false,
-     "ms": 3050,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+     "ok": true,
+     "ms": 1377,
+     "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1441,
+     "ms": 1430,
      "code": 200
     }
    },
-   "bw_mbps": 0.75,
+   "bw_mbps": 0.74,
+   "in_pool": false
+  },
+  {
+   "key": "free.fugui.lol:54075",
+   "host": "free.fugui.lol",
+   "port": 54075,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "asgharkapk/Sub-Config-Extractor"
+   ],
+   "tcp_latency": 63,
+   "latency": {
+    "clash": 1822
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1822,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1511,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2775,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2328,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1599,
+     "code": 200
+    }
+   },
+   "bw_mbps": 1.49,
+   "in_pool": false
+  },
+  {
+   "key": "172.235.51.71:443",
+   "host": "172.235.51.71",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 210,
+   "latency": {
+    "singbox": 1823
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1823,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 3049,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "x": {
+     "ok": true,
+     "ms": 2003,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1188,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1762,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "83.141.73.90:443",
+   "host": "83.141.73.90",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "zhuhaiuk/free-nodes"
+   ],
+   "tcp_latency": 509,
+   "latency": {
+    "clash": 1823
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1823,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 3076,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "x": {
+     "ok": false,
+     "ms": 3105,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1965,
+     "code": 200
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 3063,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    }
+   },
+   "bw_mbps": 3.04,
    "in_pool": false
   },
   {
@@ -2123,35 +2325,79 @@
    "repos": [
     "Mehinator/Derafsh"
    ],
-   "tcp_latency": 252,
+   "tcp_latency": 231,
    "latency": {
-    "xray": 2082
+    "xray": 1844
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2082,
+     "ms": 1844,
      "code": 204
     },
     "github": {
-     "ok": false,
-     "ms": 2981,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+     "ok": true,
+     "ms": 1273,
+     "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1467,
+     "ms": 1257,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1564,
+     "ms": 1138,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1051,
+     "ms": 1296,
+     "code": 200
+    }
+   },
+   "bw_mbps": 1.85,
+   "in_pool": false
+  },
+  {
+   "key": "172.235.53.103:443",
+   "host": "172.235.53.103",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "lucas8864/freesub"
+   ],
+   "tcp_latency": 243,
+   "latency": {
+    "singbox": 1851
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1851,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1487,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1423,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2275,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1192,
      "code": 200
     }
    },
@@ -2159,44 +2405,44 @@
    "in_pool": false
   },
   {
-   "key": "201.24.124.136:443",
-   "host": "201.24.124.136",
+   "key": "188.225.44.208:443",
+   "host": "188.225.44.208",
    "port": 443,
    "proto": "vless",
    "cores": [
-    "v2ray"
+    "clash"
    ],
    "repos": [
     "rekt0ro/ProxyRift"
    ],
-   "tcp_latency": 288,
+   "tcp_latency": 244,
    "latency": {
-    "v2ray": 2110
+    "clash": 1868
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2110,
+     "ms": 1868,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 1122,
+     "ms": 729,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1954,
+     "ms": 1163,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 855,
+     "ms": 717,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1291,
+     "ms": 735,
      "code": 200
     }
    },
@@ -2204,182 +2450,94 @@
    "in_pool": false
   },
   {
-   "key": "185.134.203.106:443",
-   "host": "185.134.203.106",
+   "key": "176.114.83.136:443",
+   "host": "176.114.83.136",
    "port": 443,
    "proto": "vless",
+   "cores": [
+    "v2ray",
+    "xray",
+    "clash"
+   ],
+   "repos": [
+    "NiREvil/vless"
+   ],
+   "tcp_latency": 249,
+   "latency": {
+    "v2ray": 1888,
+    "xray": 2831,
+    "clash": 1938
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1888,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 2062,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    },
+    "x": {
+     "ok": false,
+     "ms": 1999,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1523,
+     "code": 200
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 1834,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    }
+   },
+   "bw_mbps": 3.12,
+   "in_pool": false
+  },
+  {
+   "key": "47.254.149.88:443",
+   "host": "47.254.149.88",
+   "port": 443,
+   "proto": "ss",
    "cores": [
     "xray",
     "clash"
    ],
    "repos": [
-    "st0rer/proxy-sub"
+    "asgharkapk/Sub-Config-Extractor"
    ],
-   "tcp_latency": 330,
+   "tcp_latency": 231,
    "latency": {
-    "xray": 2112,
-    "clash": 3552
+    "xray": 1930,
+    "clash": 2476
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2112,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 3165,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "x": {
-     "ok": true,
-     "ms": 2082,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 2056,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1704,
-     "code": 200
-    }
-   },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "85.192.48.20:443",
-   "host": "85.192.48.20",
-   "port": 443,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "DukeMehdi/FreeList-V2ray-Configs"
-   ],
-   "tcp_latency": 331,
-   "latency": {
-    "xray": 2316
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 2316,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 3168,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "x": {
-     "ok": true,
-     "ms": 2987,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": false,
-     "ms": 3069,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    },
-    "youtube": {
-     "ok": false,
-     "ms": 3052,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-    }
-   },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "141.133.207.67:443",
-   "host": "141.133.207.67",
-   "port": 443,
-   "proto": "hysteria2",
-   "cores": [
-    "v2ray",
-    "xray"
-   ],
-   "repos": [
-    "st0rer/proxy-sub"
-   ],
-   "tcp_latency": 293,
-   "latency": {
-    "v2ray": 2436,
-    "xray": 1753
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 2436,
+     "ms": 1930,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 1589,
+     "ms": 2232,
      "code": 200
     },
     "x": {
-     "ok": true,
-     "ms": 1065,
-     "code": 200
+     "ok": false,
+     "ms": 3122,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     },
     "cloudflare": {
      "ok": true,
-     "ms": 953,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1121,
-     "code": 200
-    }
-   },
-   "bw_mbps": 0.24,
-   "in_pool": false
-  },
-  {
-   "key": "vl-x2.qz10086.top:37998",
-   "host": "vl-x2.qz10086.top",
-   "port": 37998,
-   "proto": "vless",
-   "cores": [
-    "clash"
-   ],
-   "repos": [
-    "AmazingCoderA/PypsCFG"
-   ],
-   "tcp_latency": 1262,
-   "latency": {
-    "clash": 2495
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 2495,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1350,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 1424,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1442,
+     "ms": 1002,
      "code": 200
     },
     "youtube": {
@@ -2389,58 +2547,203 @@
      "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     }
    },
-   "bw_mbps": 6.48,
+   "bw_mbps": null,
    "in_pool": false
   },
   {
-   "key": "wryly-messiest.video-streams.org:443",
-   "host": "wryly-messiest.video-streams.org",
-   "port": 443,
+   "key": "q7crs4afe.plwy-node.552213.xyz:20000",
+   "host": "q7crs4afe.plwy-node.552213.xyz",
+   "port": 20000,
    "proto": "vless",
    "cores": [
-    "v2ray"
+    "clash"
    ],
    "repos": [
-    "MaxFreudDrethe/VCC"
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
    ],
-   "tcp_latency": 83,
+   "tcp_latency": 413,
    "latency": {
-    "v2ray": 2564
+    "clash": 1970
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2564,
+     "ms": 1970,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 1760,
+     "ms": 2341,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1715,
+     "ms": 1359,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1698,
+     "ms": 1321,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1858,
+     "ms": 1233,
      "code": 200
     }
    },
-   "bw_mbps": 4.21,
+   "bw_mbps": null,
    "in_pool": false
   },
   {
-   "key": "95.163.153.141:8443",
-   "host": "95.163.153.141",
-   "port": 8443,
+   "key": "103.238.227.211:21003",
+   "host": "103.238.227.211",
+   "port": 21003,
+   "proto": "vless",
+   "cores": [
+    "xray",
+    "clash",
+    "singbox"
+   ],
+   "repos": [
+    "DukeMehdi/FreeList-V2ray-Configs"
+   ],
+   "tcp_latency": 195,
+   "latency": {
+    "xray": 1996,
+    "clash": 1890,
+    "singbox": 2911
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 1996,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 3058,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "x": {
+     "ok": false,
+     "ms": 3056,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1681,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1702,
+     "code": 200
+    }
+   },
+   "bw_mbps": 2.4,
+   "in_pool": false
+  },
+  {
+   "key": "lhjr3snje.thwy-node.552213.xyz:20000",
+   "host": "lhjr3snje.thwy-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 321,
+   "latency": {
+    "clash": 2059
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2059,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 2198,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2275,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 3405,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 2355,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "de-tg.fastlanehosting.ru:443",
+   "host": "de-tg.fastlanehosting.ru",
+   "port": 443,
+   "proto": "hysteria2",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "NiREvil/vless"
+   ],
+   "tcp_latency": 246,
+   "latency": {
+    "clash": 2144
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2144,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 279,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    },
+    "x": {
+     "ok": false,
+     "ms": 280,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    },
+    "cloudflare": {
+     "ok": false,
+     "ms": 361,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 306,
+     "code": 0,
+     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "n4.fernstatic.com:443",
+   "host": "n4.fernstatic.com",
+   "port": 443,
    "proto": "vless",
    "cores": [
     "xray"
@@ -2448,36 +2751,81 @@
    "repos": [
     "rekt0ro/ProxyRift"
    ],
-   "tcp_latency": 235,
+   "tcp_latency": 1682,
    "latency": {
-    "xray": 2644
+    "xray": 2282
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2644,
+     "ms": 2282,
      "code": 204
     },
     "github": {
-     "ok": false,
-     "ms": 3094,
-     "code": 0,
-     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+     "ok": true,
+     "ms": 1991,
+     "code": 200
     },
     "x": {
      "ok": false,
-     "ms": 3049,
+     "ms": 3050,
      "code": 0,
      "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1284,
+     "ms": 4744,
+     "code": 200
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 5466,
+     "code": 0,
+     "err": "TimeoutError: The read operation timed out"
+    }
+   },
+   "bw_mbps": 2.0,
+   "in_pool": false
+  },
+  {
+   "key": "47.254.149.216:443",
+   "host": "47.254.149.216",
+   "port": 443,
+   "proto": "ss",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "NiREvil/vless"
+   ],
+   "tcp_latency": 239,
+   "latency": {
+    "clash": 2321
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2321,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 2997,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2805,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2630,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 2752,
+     "ms": 2107,
      "code": 200
     }
    },
@@ -2485,44 +2833,180 @@
    "in_pool": false
   },
   {
-   "key": "fdd919g.de40.h1clayd.shop:443",
-   "host": "fdd919g.de40.h1clayd.shop",
+   "key": "6kgslkwye.uk-node.552213.xyz:20000",
+   "host": "6kgslkwye.uk-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 512,
+   "latency": {
+    "clash": 2329
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2329,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1524,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1962,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1451,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1190,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "217.60.55.103:443",
+   "host": "217.60.55.103",
    "port": 443,
    "proto": "vless",
    "cores": [
     "xray"
    ],
    "repos": [
-    "DukeMehdi/FreeList-V2ray-Configs"
+    "rekt0ro/ProxyRift"
    ],
-   "tcp_latency": 300,
+   "tcp_latency": 309,
    "latency": {
-    "xray": 2676
+    "xray": 2336
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2676,
+     "ms": 2336,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 794,
+     "ms": 1709,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 863,
+     "ms": 2112,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 689,
+     "ms": 1567,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 712,
+     "ms": 3024,
+     "code": 200
+    }
+   },
+   "bw_mbps": 3.04,
+   "in_pool": false
+  },
+  {
+   "key": "172.235.36.11:443",
+   "host": "172.235.36.11",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 1230,
+   "latency": {
+    "singbox": 2340
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2340,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1795,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2274,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1416,
+     "code": 200
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 3075,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "13.141.36.136:443",
+   "host": "13.141.36.136",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 244,
+   "latency": {
+    "clash": 2372
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2372,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 2090,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2776,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2414,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 3110,
      "code": 200
     }
    },
@@ -2530,49 +3014,333 @@
    "in_pool": false
   },
   {
-   "key": "select-sg.ddnskunlun.com:9039",
-   "host": "select-sg.ddnskunlun.com",
-   "port": 9039,
-   "proto": "vmess",
+   "key": "18.130.195.106:443",
+   "host": "18.130.195.106",
+   "port": 443,
+   "proto": "ss",
    "cores": [
-    "singbox"
+    "xray",
+    "clash"
    ],
    "repos": [
-    "MaxFreudDrethe/VCC"
+    "rekt0ro/ProxyRift"
    ],
-   "tcp_latency": 77,
+   "tcp_latency": 284,
    "latency": {
-    "singbox": 2797
+    "xray": 2525,
+    "clash": 1251
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2797,
+     "ms": 2525,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 895,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 907,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 842,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 851,
+     "code": 200
+    }
+   },
+   "bw_mbps": 4.43,
+   "in_pool": false
+  },
+  {
+   "key": "176.114.83.144:443",
+   "host": "176.114.83.144",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "v2ray",
+    "xray",
+    "clash"
+   ],
+   "repos": [
+    "NiREvil/vless"
+   ],
+   "tcp_latency": 214,
+   "latency": {
+    "v2ray": 2726,
+    "xray": 1505,
+    "clash": 2039
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2726,
      "code": 204
     },
     "github": {
      "ok": false,
-     "ms": 308,
+     "ms": 1857,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "x": {
      "ok": false,
-     "ms": 345,
+     "ms": 1780,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
     },
     "cloudflare": {
-     "ok": false,
-     "ms": 313,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+     "ok": true,
+     "ms": 1191,
+     "code": 200
     },
     "youtube": {
      "ok": false,
-     "ms": 334,
+     "ms": 1924,
      "code": 0,
      "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+    }
+   },
+   "bw_mbps": 4.53,
+   "in_pool": false
+  },
+  {
+   "key": "jsj6x0y1e.frwy-node.552213.xyz:20000",
+   "host": "jsj6x0y1e.frwy-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 1524,
+   "latency": {
+    "clash": 2740
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2740,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 3056,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "x": {
+     "ok": false,
+     "ms": 3620,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "cloudflare": {
+     "ok": false,
+     "ms": 3071,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 3064,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "r4p5sfzfe.ngwy-node.552213.xyz:20000",
+   "host": "r4p5sfzfe.ngwy-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 569,
+   "latency": {
+    "clash": 2798
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2798,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 2635,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2375,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2171,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1880,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "us6cy7j0e.idwy-node.552213.xyz:20000",
+   "host": "us6cy7j0e.idwy-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 542,
+   "latency": {
+    "clash": 2955
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2955,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 2716,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2810,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2445,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 2594,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "fr.vip-get.ru:8443",
+   "host": "fr.vip-get.ru",
+   "port": 8443,
+   "proto": "vless",
+   "cores": [
+    "v2ray"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 312,
+   "latency": {
+    "v2ray": 2985
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 2985,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 3083,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "x": {
+     "ok": true,
+     "ms": 3528,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2093,
+     "code": 200
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 3071,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    }
+   },
+   "bw_mbps": 0.34,
+   "in_pool": false
+  },
+  {
+   "key": "217.60.57.76:8443",
+   "host": "217.60.57.76",
+   "port": 8443,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "zhuhaiuk/free-nodes"
+   ],
+   "tcp_latency": 441,
+   "latency": {
+    "clash": 3025
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 3025,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 2957,
+     "code": 403,
+     "err": "httperror 403"
+    },
+    "x": {
+     "ok": true,
+     "ms": 2020,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": false,
+     "ms": 3051,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 3056,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     }
    },
    "bw_mbps": null,
@@ -2589,34 +3357,79 @@
    "repos": [
     "jichangx/free-nodes"
    ],
-   "tcp_latency": 395,
+   "tcp_latency": 362,
    "latency": {
-    "xray": 2845
+    "xray": 3060
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2845,
+     "ms": 3060,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 1095,
+     "ms": 1886,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1130,
+     "ms": 1503,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1230,
+     "ms": 1253,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1034,
+     "ms": 1909,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "172.233.139.98:443",
+   "host": "172.233.139.98",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "singbox"
+   ],
+   "repos": [
+    "sakha1370/OpenRay"
+   ],
+   "tcp_latency": 232,
+   "latency": {
+    "singbox": 3107
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 3107,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1463,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1452,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1125,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 2229,
      "code": 200
     }
    },
@@ -2634,35 +3447,36 @@
    "repos": [
     "DukeMehdi/FreeList-V2ray-Configs"
    ],
-   "tcp_latency": 297,
+   "tcp_latency": 292,
    "latency": {
-    "xray": 2921
+    "xray": 3115
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2921,
+     "ms": 3115,
      "code": 204
     },
     "github": {
-     "ok": true,
-     "ms": 1855,
-     "code": 200
-    },
-    "x": {
      "ok": false,
-     "ms": 3059,
+     "ms": 3070,
      "code": 0,
      "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     },
-    "cloudflare": {
+    "x": {
      "ok": true,
-     "ms": 2488,
+     "ms": 3684,
      "code": 200
+    },
+    "cloudflare": {
+     "ok": false,
+     "ms": 3064,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     },
     "youtube": {
      "ok": false,
-     "ms": 3095,
+     "ms": 3072,
      "code": 0,
      "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
     }
@@ -2671,44 +3485,44 @@
    "in_pool": false
   },
   {
-   "key": "186.246.8.13:443",
-   "host": "186.246.8.13",
-   "port": 443,
+   "key": "yf8mhy8ee.usp-node.552213.xyz:20000",
+   "host": "yf8mhy8ee.usp-node.552213.xyz",
+   "port": 20000,
    "proto": "vless",
    "cores": [
-    "xray"
+    "clash"
    ],
    "repos": [
-    "0xRadikal/Free-v2ray-Configs"
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
    ],
-   "tcp_latency": 283,
+   "tcp_latency": 523,
    "latency": {
-    "xray": 2937
+    "clash": 3154
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 2937,
+     "ms": 3154,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 1200,
+     "ms": 1746,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1542,
+     "ms": 1915,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1005,
+     "ms": 1630,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 757,
+     "ms": 1585,
      "code": 200
     }
    },
@@ -2716,143 +3530,44 @@
    "in_pool": false
   },
   {
-   "key": "85.189.89.168:20087",
-   "host": "85.189.89.168",
-   "port": 20087,
-   "proto": "vless",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "MaxFreudDrethe/VCC"
-   ],
-   "tcp_latency": 58,
-   "latency": {
-    "xray": 3055
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 3055,
-     "code": 204
-    },
-    "github": {
-     "ok": true,
-     "ms": 1743,
-     "code": 200
-    },
-    "x": {
-     "ok": true,
-     "ms": 2171,
-     "code": 200
-    },
-    "cloudflare": {
-     "ok": true,
-     "ms": 1311,
-     "code": 200
-    },
-    "youtube": {
-     "ok": true,
-     "ms": 1807,
-     "code": 200
-    }
-   },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "de-tg.fastlanehosting.ru:443",
-   "host": "de-tg.fastlanehosting.ru",
+   "key": "31.77.142.22:443",
+   "host": "31.77.142.22",
    "port": 443,
    "proto": "hysteria2",
    "cores": [
-    "v2ray",
-    "xray",
-    "singbox"
+    "clash"
    ],
    "repos": [
-    "Adan03ac/ADAN-V2Ray-Free-Pack"
-   ],
-   "tcp_latency": 742,
-   "latency": {
-    "v2ray": 3126,
-    "xray": 1945,
-    "singbox": 2319
-   },
-   "targets": {
-    "primary": {
-     "ok": true,
-     "ms": 3126,
-     "code": 204
-    },
-    "github": {
-     "ok": false,
-     "ms": 646,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-    },
-    "x": {
-     "ok": false,
-     "ms": 521,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-    },
-    "cloudflare": {
-     "ok": false,
-     "ms": 486,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-    },
-    "youtube": {
-     "ok": false,
-     "ms": 368,
-     "code": 0,
-     "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-    }
-   },
-   "bw_mbps": null,
-   "in_pool": false
-  },
-  {
-   "key": "47.254.149.216:443",
-   "host": "47.254.149.216",
-   "port": 443,
-   "proto": "ss",
-   "cores": [
-    "xray"
-   ],
-   "repos": [
-    "st0rer/proxy-sub"
+    "asgharkapk/Sub-Config-Extractor"
    ],
    "tcp_latency": 310,
    "latency": {
-    "xray": 3345
+    "clash": 3250
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 3345,
+     "ms": 3250,
      "code": 204
     },
     "github": {
-     "ok": false,
-     "ms": 1431,
-     "code": 403,
-     "err": "httperror 403"
+     "ok": true,
+     "ms": 1738,
+     "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 1023,
+     "ms": 1569,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 1565,
+     "ms": 2049,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 3818,
+     "ms": 2719,
      "code": 200
     }
    },
@@ -2860,44 +3575,273 @@
    "in_pool": false
   },
   {
-   "key": "n4.fernstatic.com:443",
-   "host": "n4.fernstatic.com",
-   "port": 443,
-   "proto": "vless",
+   "key": "dlc.deltapc.digital:12947",
+   "host": "dlc.deltapc.digital",
+   "port": 12947,
+   "proto": "ss",
    "cores": [
-    "xray"
+    "clash"
    ],
    "repos": [
     "rekt0ro/ProxyRift"
    ],
-   "tcp_latency": 404,
+   "tcp_latency": 1403,
    "latency": {
-    "xray": 3493
+    "clash": 3405
    },
    "targets": {
     "primary": {
      "ok": true,
-     "ms": 3493,
+     "ms": 3405,
      "code": 204
     },
     "github": {
      "ok": true,
-     "ms": 1819,
+     "ms": 2378,
      "code": 200
     },
     "x": {
      "ok": true,
-     "ms": 2217,
+     "ms": 1941,
      "code": 200
     },
     "cloudflare": {
      "ok": true,
-     "ms": 4389,
+     "ms": 2023,
      "code": 200
     },
     "youtube": {
      "ok": true,
-     "ms": 1855,
+     "ms": 2074,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "trtn.fusetea.ir:4050",
+   "host": "trtn.fusetea.ir",
+   "port": 4050,
+   "proto": "ss",
+   "cores": [
+    "v2ray"
+   ],
+   "repos": [
+    "rekt0ro/ProxyRift"
+   ],
+   "tcp_latency": 389,
+   "latency": {
+    "v2ray": 3453
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 3453,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1644,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1864,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1457,
+     "code": 200
+    },
+    "youtube": {
+     "ok": false,
+     "ms": 3063,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    }
+   },
+   "bw_mbps": 0.52,
+   "in_pool": false
+  },
+  {
+   "key": "ixe7z4qqe.nlwy-node.552213.xyz:20000",
+   "host": "ixe7z4qqe.nlwy-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 797,
+   "latency": {
+    "clash": 3546
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 3546,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 1320,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1298,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1334,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1327,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "8iv30mzre.iqwy-node.552213.xyz:20000",
+   "host": "8iv30mzre.iqwy-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 523,
+   "latency": {
+    "clash": 3648
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 3648,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 2455,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 2621,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 2810,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 2548,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "185.134.203.106:443",
+   "host": "185.134.203.106",
+   "port": 443,
+   "proto": "vless",
+   "cores": [
+    "xray",
+    "clash"
+   ],
+   "repos": [
+    "zhuhaiuk/free-nodes"
+   ],
+   "tcp_latency": 1275,
+   "latency": {
+    "xray": 3672,
+    "clash": 1452
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 3672,
+     "code": 204
+    },
+    "github": {
+     "ok": false,
+     "ms": 3179,
+     "code": 0,
+     "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+    },
+    "x": {
+     "ok": true,
+     "ms": 3388,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1658,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1975,
+     "code": 200
+    }
+   },
+   "bw_mbps": null,
+   "in_pool": false
+  },
+  {
+   "key": "rdehdc0me.fr-node.552213.xyz:20000",
+   "host": "rdehdc0me.fr-node.552213.xyz",
+   "port": 20000,
+   "proto": "vless",
+   "cores": [
+    "clash"
+   ],
+   "repos": [
+    "Jump-Internet/FreeSSClashV2rayTrojanSSRShare"
+   ],
+   "tcp_latency": 569,
+   "latency": {
+    "clash": 3873
+   },
+   "targets": {
+    "primary": {
+     "ok": true,
+     "ms": 3873,
+     "code": 204
+    },
+    "github": {
+     "ok": true,
+     "ms": 2563,
+     "code": 200
+    },
+    "x": {
+     "ok": true,
+     "ms": 1824,
+     "code": 200
+    },
+    "cloudflare": {
+     "ok": true,
+     "ms": 1664,
+     "code": 200
+    },
+    "youtube": {
+     "ok": true,
+     "ms": 1252,
      "code": 200
     }
    },

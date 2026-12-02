@@ -2,6 +2,264 @@
 
 > 按日期倒序累积；同一天重跑会替换当天小节
 
+## 2026-12-02 23:01
+
+- 预筛：TCP 连通 23340/23575 个节点
+- 测试地址：`https://gstatic.com/generate_204`，并发 24，超时 3.0s（超时即判失败，不再等）
+- 测试策略：全量——候选 ≤ 2500 个全部测试；超过则只测排序前 2500 个
+- 弹性测试量（按目标可用数反推）：v2ray 上次 14/2513 = 0.6%（2026-12-01）→ 目标 30 个约需 5385，取 2500；xray 上次 36/1020 = 3.5%（2026-12-01）→ 目标 30 个约需 850，取 1000；clash 上次 11/1016 = 1.1%（2026-12-01）→ 目标 30 个约需 2771，取 2500；singbox 上次 27/1015 = 2.7%（2026-12-01）→ 目标 30 个约需 1128，取 1128
+- 判定口径：可用 = 通过 HTTP CONNECT 真的取到 2xx；不复测（实测复测收益 1.7%）；「内核不支持」「配置被内核拒绝」不计入不可达（见 protocol.md 的失败分类）
+- 总耗时：40.0 分钟
+
+| 代理内核 | 测试数量 | 可用数量 | 可用率 | 不支持 | 配置错误 | 不可达 | 轮次 | 可用文件 |
+|---|---|---|---|---|---|---|---|---|
+| v2ray | 2511 | 10 | 0.4% | 49 | 15 | 2437 | 截断（上限 2500） | `nodes/available_v2ray.txt` |
+| xray | 1016 | 24 | 2.4% | 1 | 2 | 989 | 截断（上限 1000） | `nodes/available_xray.txt` |
+| clash | 2513 | 41 | 1.7% | 0 | 109 | 2363 | 截断（上限 2500） | `nodes/available_clash.yaml` |
+| singbox | 1159 | 30 | 2.8% | 0 | 75 | 1054 | 截断（上限 1128） | `nodes/available_singbox.json` |
+
+### 多目标可达性
+
+主目标（`primary`，默认 gstatic/generate_204）通过才算可用；其余目标只在主目标通过后于同一内核会话内补测，各自独立记录延迟。
+
+| 内核 | 目标 | 通过 | 测试 | 通过率 |
+|---|---|---|---|---|
+| v2ray | primary | 10 | 2445 | 0% |
+| v2ray | github | 3 | 10 | 30% |
+| v2ray | x | 5 | 10 | 50% |
+| v2ray | cloudflare | 7 | 10 | 70% |
+| v2ray | youtube | 4 | 10 | 40% |
+| xray | primary | 24 | 1006 | 2% |
+| xray | github | 15 | 24 | 62% |
+| xray | x | 16 | 24 | 67% |
+| xray | cloudflare | 22 | 24 | 92% |
+| xray | youtube | 17 | 24 | 71% |
+| clash | primary | 41 | 2404 | 2% |
+| clash | github | 25 | 41 | 61% |
+| clash | x | 29 | 41 | 71% |
+| clash | cloudflare | 35 | 41 | 85% |
+| clash | youtube | 30 | 41 | 73% |
+| singbox | primary | 30 | 1084 | 3% |
+| singbox | github | 25 | 30 | 83% |
+| singbox | x | 27 | 30 | 90% |
+| singbox | cloudflare | 29 | 30 | 97% |
+| singbox | youtube | 27 | 30 | 90% |
+
+
+### 带宽测试（2MB 串行下载，每内核按延迟升序取样）
+
+| 内核 | 测了 | 有数据 | 中位 Mbps | 最高 Mbps |
+|---|---|---|---|---|
+| v2ray | 10 | 7 | 3.12 | 14.09 |
+| xray | 20 | 15 | 1.85 | 5.29 |
+| clash | 20 | 7 | 2.4 | 3.24 |
+| singbox | 20 | 20 | 11.69 | 12.58 |
+
+
+### 失败原因分布
+
+「不支持 / 配置被拒绝」属于本机内核能力或参数问题，不是节点问题；只有 tls / auth / refused / reset / timeout 才是节点侧的失败证据。
+
+| 代理内核 | 原因 | 数量 |
+|---|---|---|
+| v2ray | 连接超时 | 1396 |
+| v2ray | TLS 握手失败（证书/协议不匹配） | 1032 |
+| v2ray | 该内核不支持（协议/传输/加密/插件） | 49 |
+| v2ray | 配置被内核拒绝（参数不符） | 15 |
+| v2ray | 网络层失败 | 7 |
+| v2ray | 内核启动失败或超时 | 2 |
+| xray | 连接超时 | 461 |
+| xray | TLS 握手失败（证书/协议不匹配） | 368 |
+| xray | 网络层失败 | 148 |
+| xray | 内核启动失败或超时 | 8 |
+| xray | 连接被重置 | 4 |
+| xray | 配置被内核拒绝（参数不符） | 2 |
+| xray | 该内核不支持（协议/传输/加密/插件） | 1 |
+| clash | 连接超时 | 1737 |
+| clash | TLS 握手失败（证书/协议不匹配） | 573 |
+| clash | 配置被内核拒绝（参数不符） | 109 |
+| clash | 网络层失败 | 53 |
+| singbox | 连接被重置 | 771 |
+| singbox | TLS 握手失败（证书/协议不匹配） | 282 |
+| singbox | 配置被内核拒绝（参数不符） | 75 |
+| singbox | 连接被拒绝 | 1 |
+
+
+### 可用节点池（跨天累积）
+
+每个内核一份池文件：实测通过的节点自动入池，池内节点次日继续复测，连续多天未通过则淘汰。
+
+| 内核 | 池内节点 | 今日新增 | 今日复测通过 | 池文件 |
+|---|---|---|---|---|
+| v2ray | 173 | 7 | 3 | `pool/pool_v2ray.txt` |
+| xray | 526 | 13 | 11 | `pool/pool_xray.txt` |
+| clash | 337 | 30 | 11 | `pool/pool_clash.yaml` |
+| singbox | 339 | 1 | 29 | `pool/pool_singbox.json` |
+
+池目录：`nodes/pool`（`pool_<core>.<ext>` 可直接导入客户端；`pool_state.json` 存首见/最近通过/通过次数/最佳延迟）
+
+
+### 仓库节点可用率（本次实测）
+
+可用率是仓库质量的硬指标：连续偏低会降低采集优先级，长期 0 可用会被跳过。
+
+| 仓库 | 实测 | 可用 | 可用率 | 平均延迟 | 质量分 |
+|---|---|---|---|---|---|
+| jichangx/free-nodes | 3 | 3 | 100% | 1818ms | 89.1 |
+| ZendanTeam/SS44-sub | 2 | 2 | 100% | 1210ms | 92.7 |
+| DukeMehdi/FreeList-V2ray-Configs | 8 | 4 | 50% | 2478ms | 50.1 |
+| Mehinator/Derafsh | 2 | 1 | 50% | 1844ms | 53.9 |
+| zhuhaiuk/free-nodes | 17 | 7 | 41% | 1705ms | 48.6 |
+| st0rer/proxy-sub | 5 | 2 | 40% | 1246ms | 50.5 |
+| sakha1370/OpenRay | 46 | 18 | 39% | 1263ms | 49.8 |
+| Jump-Internet/FreeSSClashV2rayTrojanSSRShare | 36 | 13 | 36% | 2550ms | 40.0 |
+| lucas8864/freesub | 6 | 2 | 33% | 1698ms | 43.1 |
+| rekt0ro/ProxyRift | 96 | 22 | 23% | 1658ms | 36.1 |
+| hello-world-1989/cn-news | 6 | 1 | 17% | 1715ms | 31.4 |
+| JHC000abc/ProxyParseForSing-box | 10 | 1 | 10% | 1189ms | 29.9 |
+| NiREvil/vless | 694 | 16 | 2% | 1951ms | 19.9 |
+| asgharkapk/Sub-Config-Extractor | 1069 | 8 | 1% | 1751ms | 20.0 |
+| Adan03ac/ADAN-V2Ray-Free-Pack | 158 | 1 | 1% | 1583ms | 20.9 |
+| KillerKingSolo/RealityHop | 1069 | 4 | 0% | 764ms | 25.7 |
+| MatinGhanbari/v2ray-configs | 203 | 0 | 0% | -ms | 0.0 |
+| MustafaBaqer/VestraNet-Nodes | 692 | 0 | 0% | -ms | 0.0 |
+| MahanKenway/Pusheen-V2Ray | 4 | 0 | 0% | -ms | 0.0 |
+| TG-NAV/clashnode | 19 | 0 | 0% | -ms | 0.0 |
+| R3ZARAHIMI/tg-v2ray-configs-every2h | 73 | 0 | 0% | -ms | 0.0 |
+| ShatakVPN/ConfigForge-V2Ray | 126 | 0 | 0% | -ms | 0.0 |
+| rtwo2/FastNodes | 812 | 0 | 0% | -ms | 0.0 |
+| whoahaow/rjsxrd | 19 | 0 | 0% | -ms | 0.0 |
+| MaxFreudDrethe/VCC | 1074 | 0 | 0% | -ms | 0.0 |
+| … | 共 41 个仓库 | | | | |
+
+
+### 各内核可用节点详情
+
+#### v2ray（10 个可用）
+
+| 节点 | 协议 | 延迟 | 来源仓库 |
+|---|---|---|---|
+| `173.234.15.84:48994` | trojan | 687ms | KillerKingSolo/RealityHop |
+| `angel.wowwow851.ir:20873` | vless | 989ms | st0rer/proxy-sub |
+| `176.114.83.135:443` | vless | 1249ms | NiREvil/vless |
+| `176.114.83.137:443` | vless | 1528ms | NiREvil/vless |
+| `194.26.229.207:4100` | vless | 1583ms | Adan03ac/ADAN-V2Ray-Free-Pack |
+| `194.26.229.207:2200` | vless | 1795ms | sakha1370/OpenRay |
+| `176.114.83.136:443` | vless | 1888ms | NiREvil/vless |
+| `176.114.83.144:443` | vless | 2726ms | NiREvil/vless |
+| `fr.vip-get.ru:8443` | vless | 2985ms | rekt0ro/ProxyRift |
+| `trtn.fusetea.ir:4050` | ss | 3453ms | rekt0ro/ProxyRift |
+
+#### xray（24 个可用）
+
+| 节点 | 协议 | 延迟 | 来源仓库 |
+|---|---|---|---|
+| `103.115.17.193:8388` | ss | 752ms | rekt0ro/ProxyRift |
+| `187.54.52.254:30115` | ss | 788ms | rekt0ro/ProxyRift |
+| `18.171.57.116:443` | ss | 859ms | asgharkapk/Sub-Config-Extractor |
+| `18.170.213.90:443` | ss | 887ms | rekt0ro/ProxyRift |
+| `8.211.50.195:443` | ss | 909ms | rekt0ro/ProxyRift |
+| `13.40.69.237:443` | ss | 967ms | rekt0ro/ProxyRift |
+| `3.67.13.158:443` | ss | 1012ms | rekt0ro/ProxyRift |
+| `3.68.231.169:443` | ss | 1040ms | rekt0ro/ProxyRift |
+| `85.10.147.85:443` | vless | 1200ms | rekt0ro/ProxyRift |
+| `edge.bookmai.com:443` | vless | 1504ms | st0rer/proxy-sub |
+| `176.114.83.144:443` | vless | 1505ms | NiREvil/vless |
+| `201.34.142.108:443` | vless | 1627ms | NiREvil/vless |
+| `13.209.18.187:443` | vless | 1715ms | hello-world-1989/cn-news |
+| `176.114.83.137:443` | vless | 1836ms | NiREvil/vless |
+| `109.176.202.177:443` | vless | 1844ms | Mehinator/Derafsh |
+| `47.254.149.88:443` | ss | 1930ms | asgharkapk/Sub-Config-Extractor |
+| `103.238.227.211:21003` | vless | 1996ms | DukeMehdi/FreeList-V2ray-Configs |
+| `n4.fernstatic.com:443` | vless | 2282ms | rekt0ro/ProxyRift |
+| `217.60.55.103:443` | vless | 2336ms | rekt0ro/ProxyRift |
+| `18.130.195.106:443` | ss | 2525ms | rekt0ro/ProxyRift |
+| `176.114.83.136:443` | vless | 2831ms | NiREvil/vless |
+| `153.56.230.6:443` | vless | 3060ms | jichangx/free-nodes |
+| `31.97.199.38:8443` | vless | 3115ms | DukeMehdi/FreeList-V2ray-Configs |
+| `185.134.203.106:443` | vless | 3672ms | zhuhaiuk/free-nodes |
+
+#### clash（41 个可用）
+
+| 节点 | 协议 | 延迟 | 来源仓库 |
+|---|---|---|---|
+| `173.234.15.84:48994` | trojan | 607ms | KillerKingSolo/RealityHop |
+| `sd61lqhke.jp-node.552213.xyz:20000` | vless | 846ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `3.68.231.169:443` | ss | 938ms | rekt0ro/ProxyRift |
+| `18.170.213.90:443` | ss | 950ms | rekt0ro/ProxyRift |
+| `13.40.69.237:443` | ss | 975ms | rekt0ro/ProxyRift |
+| `47.254.143.169:443` | ss | 1053ms | asgharkapk/Sub-Config-Extractor |
+| `18.130.195.106:443` | ss | 1251ms | rekt0ro/ProxyRift |
+| `18.171.57.116:443` | ss | 1278ms | asgharkapk/Sub-Config-Extractor |
+| `free.fugui.lol:47396` | vless | 1337ms | asgharkapk/Sub-Config-Extractor |
+| `176.114.83.137:443` | vless | 1337ms | NiREvil/vless |
+| `185.134.203.106:443` | vless | 1452ms | zhuhaiuk/free-nodes |
+| `k3ctqfdse.de-node.552213.xyz:20000` | vless | 1597ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `vbfuo90ye.uawy-node.552213.xyz:20000` | vless | 1633ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `178.17.58.55:443` | hysteria2 | 1656ms | NiREvil/vless |
+| `194.26.229.207:2200` | vless | 1764ms | ZendanTeam/SS44-sub |
+| `free.fugui.lol:54075` | vless | 1822ms | asgharkapk/Sub-Config-Extractor |
+| `83.141.73.90:443` | vless | 1823ms | zhuhaiuk/free-nodes |
+| `188.225.44.208:443` | vless | 1868ms | rekt0ro/ProxyRift |
+| `103.238.227.211:21003` | vless | 1890ms | DukeMehdi/FreeList-V2ray-Configs |
+| `176.114.83.136:443` | vless | 1938ms | NiREvil/vless |
+| `q7crs4afe.plwy-node.552213.xyz:20000` | vless | 1970ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `176.114.83.144:443` | vless | 2039ms | NiREvil/vless |
+| `lhjr3snje.thwy-node.552213.xyz:20000` | vless | 2059ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `103.115.17.193:8388` | ss | 2064ms | rekt0ro/ProxyRift |
+| `de-tg.fastlanehosting.ru:443` | hysteria2 | 2144ms | NiREvil/vless |
+| `201.34.142.108:443` | vless | 2239ms | NiREvil/vless |
+| `47.254.149.216:443` | ss | 2321ms | NiREvil/vless |
+| `6kgslkwye.uk-node.552213.xyz:20000` | vless | 2329ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `176.114.83.135:443` | vless | 2350ms | NiREvil/vless |
+| `13.141.36.136:443` | vless | 2372ms | rekt0ro/ProxyRift |
+| `47.254.149.88:443` | ss | 2476ms | asgharkapk/Sub-Config-Extractor |
+| `jsj6x0y1e.frwy-node.552213.xyz:20000` | vless | 2740ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `r4p5sfzfe.ngwy-node.552213.xyz:20000` | vless | 2798ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `us6cy7j0e.idwy-node.552213.xyz:20000` | vless | 2955ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `217.60.57.76:8443` | vless | 3025ms | zhuhaiuk/free-nodes |
+| `yf8mhy8ee.usp-node.552213.xyz:20000` | vless | 3154ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `31.77.142.22:443` | hysteria2 | 3250ms | asgharkapk/Sub-Config-Extractor |
+| `dlc.deltapc.digital:12947` | ss | 3405ms | rekt0ro/ProxyRift |
+| `ixe7z4qqe.nlwy-node.552213.xyz:20000` | vless | 3546ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| `8iv30mzre.iqwy-node.552213.xyz:20000` | vless | 3648ms | Jump-Internet/FreeSSClashV2rayTrojanSSRShare |
+| … | 共 41 个 | | |
+
+#### singbox（30 个可用）
+
+| 节点 | 协议 | 延迟 | 来源仓库 |
+|---|---|---|---|
+| `139.162.101.74:443` | vless | 511ms | sakha1370/OpenRay |
+| `139.162.91.200:443` | vless | 519ms | sakha1370/OpenRay |
+| `139.162.91.224:443` | vless | 588ms | zhuhaiuk/free-nodes |
+| `139.162.91.182:443` | vless | 655ms | sakha1370/OpenRay |
+| `172.105.197.24:443` | vless | 656ms | ZendanTeam/SS44-sub |
+| `139.162.91.247:443` | vless | 667ms | zhuhaiuk/free-nodes |
+| `139.162.91.232:443` | vless | 671ms | sakha1370/OpenRay |
+| `172.104.186.205:443` | vless | 696ms | KillerKingSolo/RealityHop |
+| `139.162.20.241:443` | vless | 706ms | zhuhaiuk/free-nodes |
+| `172.105.203.15:443` | vless | 714ms | sakha1370/OpenRay |
+| `172.105.212.91:443` | vless | 743ms | sakha1370/OpenRay |
+| `172.237.27.143:443` | vless | 994ms | jichangx/free-nodes |
+| `139.162.91.137:443` | vless | 997ms | sakha1370/OpenRay |
+| `172.238.18.103:443` | vless | 1003ms | sakha1370/OpenRay |
+| `173.234.15.84:48994` | trojan | 1066ms | KillerKingSolo/RealityHop |
+| `172.104.105.212:443` | vless | 1086ms | sakha1370/OpenRay |
+| `172.105.216.21:443` | vless | 1149ms | sakha1370/OpenRay |
+| `192.220.47.85:44441` | vmess | 1189ms | JHC000abc/ProxyParseForSing-box |
+| `172.237.14.205:443` | vless | 1230ms | sakha1370/OpenRay |
+| `172.236.239.126:443` | vless | 1252ms | sakha1370/OpenRay |
+| `172.233.142.149:443` | vless | 1399ms | jichangx/free-nodes |
+| `194.26.229.207:4100` | vless | 1507ms | rekt0ro/ProxyRift |
+| `172.235.50.209:443` | vless | 1536ms | sakha1370/OpenRay |
+| `172.236.241.130:443` | vless | 1545ms | lucas8864/freesub |
+| `172.235.32.253:443` | vless | 1604ms | sakha1370/OpenRay |
+| `172.235.51.71:443` | vless | 1823ms | sakha1370/OpenRay |
+| `172.235.53.103:443` | vless | 1851ms | lucas8864/freesub |
+| `172.235.36.11:443` | vless | 2340ms | sakha1370/OpenRay |
+| `103.238.227.211:21003` | vless | 2911ms | DukeMehdi/FreeList-V2ray-Configs |
+| `172.233.139.98:443` | vless | 3107ms | sakha1370/OpenRay |
+
 ## 2026-12-01 22:55
 
 - 预筛：TCP 连通 22754/23272 个节点
@@ -7496,259 +7754,3 @@
 | `202.50.253.18:19999` | ss | 2323ms | F0rc3Run/F0rc3Run |
 | `200.165.231.209:443` | vless | 2403ms | whoahaow/rjsxrd |
 | … | 共 55 个 | | |
-
-## 2026-10-30 23:00
-
-- 预筛：TCP 连通 3405/3439 个节点
-- 测试地址：`https://gstatic.com/generate_204`，并发 24，超时 3.0s（超时即判失败，不再等）
-- 测试策略：全量——候选 ≤ 2500 个全部测试；超过则只测排序前 2500 个
-- 判定口径：可用 = 通过 HTTP CONNECT 真的取到 2xx；不复测（实测复测收益 1.7%）；「内核不支持」「配置被内核拒绝」不计入不可达（见 protocol.md 的失败分类）
-- 总耗时：32.1 分钟
-
-| 代理内核 | 测试数量 | 可用数量 | 可用率 | 不支持 | 配置错误 | 不可达 | 轮次 | 可用文件 |
-|---|---|---|---|---|---|---|---|---|
-| v2ray | 2502 | 35 | 1.4% | 4 | 36 | 2427 | 截断（上限 2500） | `nodes/available_v2ray.txt` |
-| xray | 2505 | 95 | 3.8% | 1 | 0 | 2409 | 截断（上限 2500） | `nodes/available_xray.txt` |
-| clash | 2507 | 49 | 2.0% | 0 | 0 | 2458 | 截断（上限 2500） | `nodes/available_clash.yaml` |
-| singbox | 2506 | 35 | 1.4% | 0 | 1 | 2470 | 截断（上限 2500） | `nodes/available_singbox.json` |
-
-### 失败原因分布
-
-「不支持 / 配置被拒绝」属于本机内核能力或参数问题，不是节点问题；只有 tls / auth / refused / reset / timeout 才是节点侧的失败证据。
-
-| 代理内核 | 原因 | 数量 |
-|---|---|---|
-| v2ray | 连接超时 | 1718 |
-| v2ray | TLS 握手失败（证书/协议不匹配） | 702 |
-| v2ray | 配置被内核拒绝（参数不符） | 36 |
-| v2ray | 内核启动失败或超时 | 5 |
-| v2ray | 该内核不支持（协议/传输/加密/插件） | 4 |
-| v2ray | 连接被重置 | 2 |
-| xray | 连接超时 | 1355 |
-| xray | TLS 握手失败（证书/协议不匹配） | 784 |
-| xray | 网络层失败 | 259 |
-| xray | 连接被重置 | 11 |
-| xray | 该内核不支持（协议/传输/加密/插件） | 1 |
-| clash | 连接超时 | 1701 |
-| clash | TLS 握手失败（证书/协议不匹配） | 397 |
-| clash | 网络层失败 | 360 |
-| singbox | 连接被重置 | 1952 |
-| singbox | TLS 握手失败（证书/协议不匹配） | 517 |
-| singbox | 认证失败（口令/UUID 不符） | 1 |
-| singbox | 配置被内核拒绝（参数不符） | 1 |
-
-
-### 可用节点池（跨天累积）
-
-每个内核一份池文件：实测通过的节点自动入池，池内节点次日继续复测，连续多天未通过则淘汰。
-
-| 内核 | 池内节点 | 今日新增 | 今日复测通过 | 池文件 |
-|---|---|---|---|---|
-| v2ray | 147 | 20 | 15 | `pool/pool_v2ray.txt` |
-| xray | 367 | 63 | 32 | `pool/pool_xray.txt` |
-| clash | 307 | 31 | 18 | `pool/pool_clash.yaml` |
-| singbox | 251 | 21 | 14 | `pool/pool_singbox.json` |
-
-池目录：`nodes/pool`（`pool_<core>.<ext>` 可直接导入客户端；`pool_state.json` 存首见/最近通过/通过次数/最佳延迟）
-
-
-### 仓库节点可用率（本次实测）
-
-可用率是仓库质量的硬指标：连续偏低会降低采集优先级，长期 0 可用会被跳过。
-
-| 仓库 | 实测 | 可用 | 可用率 | 平均延迟 | 质量分 |
-|---|---|---|---|---|---|
-| F0rc3Run/F0rc3Run | 119 | 37 | 31% | 1949ms | 40.1 |
-| hello-world-1989/cn-news | 6 | 1 | 17% | 4141ms | 16.8 |
-| Pawdroid/Free-servers | 23 | 3 | 13% | 1676ms | 29.1 |
-| kooker/FreeSubsCheck | 41 | 3 | 7% | 2048ms | 22.8 |
-| snakem982/proxypool | 202 | 12 | 6% | 2020ms | 22.0 |
-| peasoft/NoMoreWalls | 111 | 6 | 5% | 2163ms | 20.8 |
-| whoahaow/rjsxrd | 480 | 17 | 4% | 1628ms | 22.7 |
-| NiREvil/vless | 7153 | 135 | 2% | 1866ms | 20.1 |
-| cbusifabcap/daily_free_vpn | 61 | 0 | 0% | -ms | 0.0 |
-| barry-far/V2ray-Config | 281 | 0 | 0% | -ms | 0.0 |
-| iboxz/free-v2ray-collector | 20 | 0 | 0% | -ms | 0.0 |
-| 0xRadikal/Free-v2ray-Configs | 32 | 0 | 0% | -ms | 0.0 |
-| VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy | 1465 | 0 | 0% | -ms | 0.0 |
-| igareck/vpn-configs-for-russia | 4 | 0 | 0% | -ms | 0.0 |
-| nyeinkokoaung404/V2ray-Configs | 5 | 0 | 0% | -ms | 0.0 |
-| Barabama/FreeNodes | 12 | 0 | 0% | -ms | 0.0 |
-| sakha1370/OpenRay | 2 | 0 | 0% | -ms | 0.0 |
-| WLget/V2Ray_configs_64 | 2 | 0 | 0% | -ms | 0.0 |
-| Danialsamadi/v2go | 1 | 0 | 0% | -ms | 0.0 |
-
-
-### 各内核可用节点详情
-
-#### v2ray（35 个可用）
-
-| 节点 | 协议 | 延迟 | 来源仓库 |
-|---|---|---|---|
-| `80.243.228.61:2085` | vless | 916ms | NiREvil/vless |
-| `jp-1.bnc-gt.co.uk:443` | vless | 957ms | NiREvil/vless |
-| `179.253.179.109:50083` | vless | 988ms | whoahaow/rjsxrd |
-| `202.50.253.45:19999` | ss | 1073ms | Pawdroid/Free-servers |
-| `185.22.155.121:18443` | ss | 1110ms | F0rc3Run/F0rc3Run |
-| `130.78.190.21:443` | vless | 1271ms | NiREvil/vless |
-| `189.74.114.93:443` | vless | 1289ms | NiREvil/vless |
-| `dns22.m3hrzd.ir:1346` | ss | 1303ms | NiREvil/vless |
-| `176.114.95.242:443` | trojan | 1305ms | whoahaow/rjsxrd |
-| `179.253.179.109:54443` | vless | 1313ms | whoahaow/rjsxrd |
-| `202.50.253.27:19999` | ss | 1336ms | F0rc3Run/F0rc3Run |
-| `13.143.176.83:443` | vless | 1338ms | NiREvil/vless |
-| `59.125.69.22:443` | vless | 1367ms | NiREvil/vless |
-| `46.17.46.27:18443` | ss | 1432ms | kooker/FreeSubsCheck |
-| `179.253.179.109:62083` | vless | 1438ms | whoahaow/rjsxrd |
-| `194.87.143.165:8443` | vless | 1472ms | snakem982/proxypool |
-| `200.165.231.209:443` | vless | 1599ms | NiREvil/vless |
-| `104.16.34.14:443` | trojan | 1611ms | NiREvil/vless |
-| `wstg.datasynctrue.online:443` | vless | 1682ms | NiREvil/vless |
-| `146.75.59.186:443` | vless | 1782ms | NiREvil/vless |
-| `132.243.66.98:443` | vless | 1812ms | whoahaow/rjsxrd |
-| `199.232.78.160:443` | vless | 1829ms | snakem982/proxypool |
-| `202.50.253.36:19999` | ss | 1893ms | peasoft/NoMoreWalls |
-| `api.mediaklenov.cc:443` | vless | 1900ms | NiREvil/vless |
-| `104.21.102.36:443` | trojan | 1918ms | NiREvil/vless |
-| `104.17.70.206:8443` | vless | 1974ms | NiREvil/vless |
-| `146.75.57.238:443` | vless | 2009ms | snakem982/proxypool |
-| `202.50.253.90:19999` | ss | 2028ms | F0rc3Run/F0rc3Run |
-| `202.50.253.18:19999` | ss | 2029ms | F0rc3Run/F0rc3Run |
-| `179.253.179.109:57443` | vless | 2059ms | whoahaow/rjsxrd |
-| `202.50.253.63:19999` | ss | 2195ms | F0rc3Run/F0rc3Run |
-| `turk.bettercallakbar.ir:443` | vless | 2274ms | NiREvil/vless |
-| `201.24.121.243:443` | vless | 2466ms | NiREvil/vless |
-| `202.50.253.72:19999` | ss | 2656ms | F0rc3Run/F0rc3Run |
-| `202.50.253.54:19999` | ss | 2762ms | F0rc3Run/F0rc3Run |
-
-#### xray（95 个可用）
-
-| 节点 | 协议 | 延迟 | 来源仓库 |
-|---|---|---|---|
-| `31.76.91.238:443` | vless | 363ms | NiREvil/vless |
-| `9.247.23.209:443` | vless | 923ms | NiREvil/vless |
-| `202.50.253.27:19999` | ss | 955ms | F0rc3Run/F0rc3Run |
-| `163.245.42.132:443` | vless | 961ms | NiREvil/vless |
-| `163.245.42.157:443` | vless | 1041ms | NiREvil/vless |
-| `85.31.148.74:443` | vless | 1054ms | whoahaow/rjsxrd |
-| `144.31.62.224:443` | vless | 1063ms | NiREvil/vless |
-| `212.34.128.120:443` | vless | 1076ms | NiREvil/vless |
-| `sw.neuroniko.com:2083` | vless | 1080ms | NiREvil/vless |
-| `179.253.179.109:57443` | vless | 1098ms | whoahaow/rjsxrd |
-| `179.253.179.109:63080` | vless | 1104ms | whoahaow/rjsxrd |
-| `202.50.253.72:19999` | ss | 1108ms | F0rc3Run/F0rc3Run |
-| `201.58.181.132:2027` | vless | 1113ms | NiREvil/vless |
-| `edge.bookmai.com:443` | vless | 1127ms | F0rc3Run/F0rc3Run |
-| `89.125.11.50:443` | vless | 1185ms | NiREvil/vless |
-| `89.125.11.57:443` | vless | 1216ms | NiREvil/vless |
-| `79.182.39.37:27591` | vless | 1277ms | NiREvil/vless |
-| `150.251.143.86:443` | vless | 1283ms | NiREvil/vless |
-| `netherlands.biznes.lol:443` | vless | 1284ms | NiREvil/vless |
-| `radio.blog-forme.ru:443` | vless | 1299ms | NiREvil/vless |
-| `202.50.253.81:19999` | ss | 1316ms | F0rc3Run/F0rc3Run |
-| `5.129.249.65:443` | vless | 1325ms | NiREvil/vless |
-| `150.251.143.86:8443` | vless | 1332ms | NiREvil/vless |
-| `62.233.33.51:443` | vless | 1333ms | NiREvil/vless |
-| `185.22.155.121:18443` | ss | 1334ms | F0rc3Run/F0rc3Run |
-| `147.45.164.160:443` | vless | 1340ms | NiREvil/vless |
-| `201.24.121.243:443` | vless | 1360ms | NiREvil/vless |
-| `179.253.179.109:57043` | vless | 1390ms | whoahaow/rjsxrd |
-| `177.1.192.67:443` | vless | 1402ms | NiREvil/vless |
-| `212.34.128.120:2083` | vless | 1406ms | NiREvil/vless |
-| `130.78.190.21:443` | vless | 1422ms | NiREvil/vless |
-| `5.129.222.175:443` | vless | 1425ms | NiREvil/vless |
-| `179.253.179.109:54443` | vless | 1428ms | whoahaow/rjsxrd |
-| `201.24.49.49:2027` | vless | 1445ms | NiREvil/vless |
-| `5.129.202.74:443` | vless | 1446ms | NiREvil/vless |
-| `s12.bsh-net.ru:443` | vless | 1452ms | NiREvil/vless |
-| `148.113.5.22:443` | vless | 1464ms | NiREvil/vless |
-| `202.50.253.90:19999` | ss | 1476ms | F0rc3Run/F0rc3Run |
-| `84.32.184.218:443` | vless | 1482ms | NiREvil/vless |
-| `179.253.179.109:62083` | vless | 1529ms | whoahaow/rjsxrd |
-| … | 共 95 个 | | |
-
-#### clash（49 个可用）
-
-| 节点 | 协议 | 延迟 | 来源仓库 |
-|---|---|---|---|
-| `31.76.91.238:443` | vless | 506ms | NiREvil/vless |
-| `80.243.228.61:2085` | vless | 833ms | NiREvil/vless |
-| `130.78.190.21:443` | vless | 959ms | NiREvil/vless |
-| `202.50.253.72:19999` | ss | 1009ms | F0rc3Run/F0rc3Run |
-| `163.245.42.157:443` | vless | 1039ms | NiREvil/vless |
-| `163.245.42.132:443` | vless | 1078ms | NiREvil/vless |
-| `202.50.253.27:19999` | ss | 1088ms | F0rc3Run/F0rc3Run |
-| `185.22.155.121:18443` | ss | 1101ms | F0rc3Run/F0rc3Run |
-| `202.50.253.18:19999` | ss | 1115ms | F0rc3Run/F0rc3Run |
-| `171.22.119.74:8446` | trojan | 1219ms | peasoft/NoMoreWalls |
-| `185.232.205.13:2027` | vless | 1271ms | NiREvil/vless |
-| `177.1.192.38:8443` | vless | 1292ms | NiREvil/vless |
-| `202.50.253.54:19999` | ss | 1326ms | F0rc3Run/F0rc3Run |
-| `130.17.18.204:8443` | vless | 1383ms | NiREvil/vless |
-| `201.24.49.49:2027` | vless | 1396ms | NiREvil/vless |
-| `189.74.114.93:443` | vless | 1404ms | NiREvil/vless |
-| `72.56.241.230:443` | vless | 1467ms | NiREvil/vless |
-| `194.87.143.165:8443` | vless | 1508ms | snakem982/proxypool |
-| `72.56.4.84:443` | vless | 1651ms | snakem982/proxypool |
-| `84.32.184.218:443` | vless | 1658ms | NiREvil/vless |
-| `edge.bookmai.com:443` | vless | 1664ms | F0rc3Run/F0rc3Run |
-| `172.66.0.162:443` | vless | 1671ms | NiREvil/vless |
-| `177.1.192.90:443` | vless | 1697ms | NiREvil/vless |
-| `140.248.185.253:443` | vless | 1743ms | NiREvil/vless |
-| `146.75.59.186:443` | vless | 1773ms | NiREvil/vless |
-| `202.50.253.81:19999` | ss | 1848ms | F0rc3Run/F0rc3Run |
-| `xnod13x.artemida.live:8443` | vless | 1856ms | NiREvil/vless |
-| `200.165.231.209:443` | vless | 1868ms | NiREvil/vless |
-| `hydra.yokkastars.com:2443` | vless | 2011ms | NiREvil/vless |
-| `72.56.38.83:443` | vless | 2110ms | NiREvil/vless |
-| `www.windowsmsidownloads.com:443` | vmess | 2126ms | F0rc3Run/F0rc3Run |
-| `turk.bettercallakbar.ir:443` | vless | 2453ms | NiREvil/vless |
-| `171.25.158.163:443` | vless | 2462ms | NiREvil/vless |
-| `177.3.214.133:443` | vless | 2600ms | NiREvil/vless |
-| `tunell2027.crackerbinam.org:48312` | vless | 2654ms | snakem982/proxypool |
-| `starlink-ft.251313.xyz:443` | hysteria2 | 2864ms | kooker/FreeSubsCheck |
-| `177.1.192.117:443` | vless | 2902ms | NiREvil/vless |
-| `en001.zestapp778.com:29813` | trojan | 2931ms | NiREvil/vless |
-| `13.143.176.83:443` | vless | 3013ms | NiREvil/vless |
-| `172.64.231.133:443` | trojan | 3115ms | whoahaow/rjsxrd |
-| … | 共 49 个 | | |
-
-#### singbox（35 个可用）
-
-| 节点 | 协议 | 延迟 | 来源仓库 |
-|---|---|---|---|
-| `202.50.253.72:19999` | ss | 1093ms | F0rc3Run/F0rc3Run |
-| `202.50.253.99:19999` | ss | 1102ms | snakem982/proxypool |
-| `202.50.253.45:19999` | ss | 1117ms | Pawdroid/Free-servers |
-| `api.mediaklenov.cc:443` | vless | 1117ms | NiREvil/vless |
-| `jp-1.bnc-gt.co.uk:443` | vless | 1127ms | NiREvil/vless |
-| `80.243.228.61:2085` | vless | 1153ms | NiREvil/vless |
-| `13.143.176.83:443` | vless | 1161ms | NiREvil/vless |
-| `150.251.143.86:8443` | vless | 1162ms | NiREvil/vless |
-| `150.251.143.86:443` | vless | 1203ms | NiREvil/vless |
-| `171.22.119.74:8446` | trojan | 1271ms | peasoft/NoMoreWalls |
-| `177.1.192.117:443` | vless | 1287ms | NiREvil/vless |
-| `177.1.192.38:8443` | vless | 1361ms | NiREvil/vless |
-| `202.50.253.63:19999` | ss | 1371ms | F0rc3Run/F0rc3Run |
-| `s12.bsh-net.ru:443` | vless | 1437ms | NiREvil/vless |
-| `202.50.253.27:19999` | ss | 1459ms | F0rc3Run/F0rc3Run |
-| `194.87.143.165:8443` | vless | 1521ms | snakem982/proxypool |
-| `130.17.18.204:8443` | vless | 1535ms | NiREvil/vless |
-| `202.50.253.18:19999` | ss | 1562ms | F0rc3Run/F0rc3Run |
-| `201.24.49.49:2027` | vless | 1569ms | NiREvil/vless |
-| `104.16.34.14:443` | trojan | 1604ms | NiREvil/vless |
-| `185.22.155.121:18443` | ss | 1619ms | F0rc3Run/F0rc3Run |
-| `hydra.yokkastars.com:2443` | vless | 1792ms | NiREvil/vless |
-| `202.50.253.54:19999` | ss | 1829ms | F0rc3Run/F0rc3Run |
-| `46.17.46.27:18443` | ss | 1849ms | kooker/FreeSubsCheck |
-| `wstg.datasynctrue.online:443` | vless | 1882ms | NiREvil/vless |
-| `190.93.245.148:443` | trojan | 1887ms | whoahaow/rjsxrd |
-| `104.17.70.206:8443` | vless | 1897ms | NiREvil/vless |
-| `177.1.192.67:443` | vless | 1965ms | NiREvil/vless |
-| `202.50.253.90:19999` | ss | 2261ms | F0rc3Run/F0rc3Run |
-| `202.50.253.36:19999` | ss | 2390ms | peasoft/NoMoreWalls |
-| `79.182.39.37:27591` | vless | 2618ms | NiREvil/vless |
-| `172.66.0.1:443` | vmess | 2853ms | F0rc3Run/F0rc3Run |
-| `104.21.0.87:443` | vless | 3538ms | NiREvil/vless |
-| `202.50.253.81:19999` | ss | 3797ms | F0rc3Run/F0rc3Run |
-| `92.42.203.240:2052` | vmess | 5198ms | F0rc3Run/F0rc3Run |

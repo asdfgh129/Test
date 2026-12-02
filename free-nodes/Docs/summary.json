@@ -1,56 +1,56 @@
 {
- "date": "2026-12-01",
- "generated_at": "2026-12-01 22:55:48",
- "elapsed_min": 35.2,
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02 23:01:45",
+ "elapsed_min": 40.0,
  "cores": {
   "v2ray": {
-   "tested": 2513,
-   "ok": 14,
-   "unsupported": 61,
-   "config_error": 19,
+   "tested": 2511,
+   "ok": 10,
+   "unsupported": 49,
+   "config_error": 15,
    "reasons": {
-    "unsupported": 61,
-    "tls": 755,
-    "config": 19,
-    "timeout": 1661,
-    "reset": 1,
-    "network": 2
+    "tls": 1032,
+    "startup": 2,
+    "unsupported": 49,
+    "timeout": 1396,
+    "config": 15,
+    "network": 7
    },
    "rounds": 1,
    "min_available": 10,
-   "cand": 19268,
+   "cand": 18199,
    "exhausted": false,
    "cap": 2500,
-   "sampled": 2513,
+   "sampled": 2511,
    "partial": false,
    "policy": "full",
-   "elastic": "上次 28/2375 = 1.2%（2026-11-30）→ 目标 30 个约需 2545，取 2500",
+   "elastic": "上次 14/2513 = 0.6%（2026-12-01）→ 目标 30 个约需 5385，取 2500",
    "bw": {
-    "tested": 14,
-    "ok": 6,
-    "median": 0.42,
-    "max": 12.35
+    "tested": 10,
+    "ok": 7,
+    "median": 3.12,
+    "max": 14.09
    },
    "targets": {
     "primary": {
-     "passed": 14,
-     "total": 2433
+     "passed": 10,
+     "total": 2445
     },
     "github": {
-     "passed": 7,
-     "total": 14
+     "passed": 3,
+     "total": 10
     },
     "x": {
-     "passed": 7,
-     "total": 14
+     "passed": 5,
+     "total": 10
     },
     "cloudflare": {
-     "passed": 9,
-     "total": 14
+     "passed": 7,
+     "total": 10
     },
     "youtube": {
-     "passed": 10,
-     "total": 14
+     "passed": 4,
+     "total": 10
     }
    },
    "file": "available_v2ray.txt",
@@ -59,121 +59,699 @@
      "host": "173.234.15.84",
      "port": 48994,
      "proto": "trojan",
-     "latency": 554,
-     "repo": "igareck/vpn-configs-for-russia",
+     "latency": 687,
+     "repo": "KillerKingSolo/RealityHop",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 554,
+       "ms": 687,
        "code": 204
       },
       "github": {
        "ok": true,
-       "ms": 664,
+       "ms": 466,
        "code": 200
       },
       "x": {
        "ok": true,
-       "ms": 613,
+       "ms": 675,
        "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 992,
+       "ms": 1284,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 404,
+       "ms": 731,
        "code": 200
       }
      },
-     "bw_mbps": 12.35
+     "bw_mbps": 14.09
     },
     {
-     "host": "m.cnmjin.net",
-     "port": 16622,
-     "proto": "vmess",
-     "latency": 569,
-     "repo": "MaxFreudDrethe/VCC",
+     "host": "angel.wowwow851.ir",
+     "port": 20873,
+     "proto": "vless",
+     "latency": 989,
+     "repo": "st0rer/proxy-sub",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 569,
+       "ms": 989,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1146,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 967,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 856,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 823,
+       "code": 200
+      }
+     },
+     "bw_mbps": 4.73
+    },
+    {
+     "host": "176.114.83.135",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1249,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1249,
        "code": 204
       },
       "github": {
        "ok": false,
-       "ms": 432,
-       "code": 403,
-       "err": "httperror 403"
+       "ms": 1922,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
       },
       "x": {
+       "ok": false,
+       "ms": 2789,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 3058,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3060,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "176.114.83.137",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1528,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
        "ok": true,
-       "ms": 604,
-       "code": 200
+       "ms": 1528,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 1927,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 2879,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
       },
       "cloudflare": {
        "ok": true,
-       "ms": 257,
+       "ms": 1281,
        "code": 200
       },
       "youtube": {
+       "ok": false,
+       "ms": 1911,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "194.26.229.207",
+     "port": 4100,
+     "proto": "vless",
+     "latency": 1583,
+     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
+     "repos": [],
+     "targets": {
+      "primary": {
        "ok": true,
-       "ms": 282,
+       "ms": 1583,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3078,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": true,
+       "ms": 2484,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 3062,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1360,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.74
+    },
+    {
+     "host": "194.26.229.207",
+     "port": 2200,
+     "proto": "vless",
+     "latency": 1795,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1795,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3064,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3066,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 3056,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1430,
        "code": 200
       }
      },
      "bw_mbps": 0
     },
     {
-     "host": "vt50k-g01.jp05-6786-vm0.entry.fr0307a.art",
-     "port": 46482,
-     "proto": "vmess",
-     "latency": 769,
-     "repo": "MaxFreudDrethe/VCC",
+     "host": "176.114.83.136",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1888,
+     "repo": "NiREvil/vless",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 769,
+       "ms": 1888,
        "code": 204
       },
       "github": {
        "ok": false,
-       "ms": 411,
-       "code": 403,
-       "err": "httperror 403"
+       "ms": 2062,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
       },
       "x": {
        "ok": false,
-       "ms": 257,
+       "ms": 1999,
        "code": 0,
        "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
       },
       "cloudflare": {
-       "ok": false,
-       "ms": 268,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+       "ok": true,
+       "ms": 1523,
+       "code": 200
       },
       "youtube": {
        "ok": false,
-       "ms": 1277,
+       "ms": 1834,
        "code": 0,
        "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": 3.12
+    },
+    {
+     "host": "176.114.83.144",
+     "port": 443,
+     "proto": "vless",
+     "latency": 2726,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2726,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 1857,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 1780,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1191,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 1924,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": 4.53
+    },
+    {
+     "host": "fr.vip-get.ru",
+     "port": 8443,
+     "proto": "vless",
+     "latency": 2985,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2985,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3083,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": true,
+       "ms": 3528,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2093,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3071,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": 0.34
+    },
+    {
+     "host": "trtn.fusetea.ir",
+     "port": 4050,
+     "proto": "ss",
+     "latency": 3453,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3453,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1644,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1864,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1457,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3063,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": 0.52
+    }
+   ]
+  },
+  "xray": {
+   "tested": 1016,
+   "ok": 24,
+   "unsupported": 1,
+   "config_error": 2,
+   "reasons": {
+    "tls": 368,
+    "timeout": 461,
+    "network": 148,
+    "unsupported": 1,
+    "startup": 8,
+    "reset": 4,
+    "config": 2
+   },
+   "rounds": 1,
+   "min_available": 10,
+   "cand": 19227,
+   "exhausted": false,
+   "cap": 1000,
+   "sampled": 1016,
+   "partial": false,
+   "policy": "full",
+   "elastic": "上次 36/1020 = 3.5%（2026-12-01）→ 目标 30 个约需 850，取 1000",
+   "bw": {
+    "tested": 20,
+    "ok": 15,
+    "median": 1.85,
+    "max": 5.29
+   },
+   "targets": {
+    "primary": {
+     "passed": 24,
+     "total": 1006
+    },
+    "github": {
+     "passed": 15,
+     "total": 24
+    },
+    "x": {
+     "passed": 16,
+     "total": 24
+    },
+    "cloudflare": {
+     "passed": 22,
+     "total": 24
+    },
+    "youtube": {
+     "passed": 17,
+     "total": 24
+    }
+   },
+   "file": "available_xray.txt",
+   "nodes": [
+    {
+     "host": "103.115.17.193",
+     "port": 8388,
+     "proto": "ss",
+     "latency": 752,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 752,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3058,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3059,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 881,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 734,
+       "code": 200
       }
      },
      "bw_mbps": 0
     },
     {
-     "host": "hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art",
-     "port": 21584,
-     "proto": "vmess",
+     "host": "187.54.52.254",
+     "port": 30115,
+     "proto": "ss",
+     "latency": 788,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 788,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 683,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 701,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 490,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 587,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "18.171.57.116",
+     "port": 443,
+     "proto": "ss",
+     "latency": 859,
+     "repo": "asgharkapk/Sub-Config-Extractor",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 859,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 976,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1359,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2689,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 948,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.41
+    },
+    {
+     "host": "18.170.213.90",
+     "port": 443,
+     "proto": "ss",
+     "latency": 887,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 887,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 862,
+       "code": 403,
+       "err": "httperror 403"
+      },
+      "x": {
+       "ok": true,
+       "ms": 965,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 842,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2585,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.12
+    },
+    {
+     "host": "8.211.50.195",
+     "port": 443,
+     "proto": "ss",
+     "latency": 909,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 909,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 3120,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2332,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1269,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2153,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.09
+    },
+    {
+     "host": "13.40.69.237",
+     "port": 443,
+     "proto": "ss",
+     "latency": 967,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 967,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 838,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 996,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 896,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 808,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.13
+    },
+    {
+     "host": "3.67.13.158",
+     "port": 443,
+     "proto": "ss",
+     "latency": 1012,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1012,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 882,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1051,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1206,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 844,
+       "code": 200
+      }
+     },
+     "bw_mbps": 5.29
+    },
+    {
+     "host": "3.68.231.169",
+     "port": 443,
+     "proto": "ss",
      "latency": 1040,
-     "repo": "SoliSpirit/v2ray-configs",
+     "repo": "rekt0ro/ProxyRift",
      "repos": [],
      "targets": {
       "primary": {
@@ -183,39 +761,1541 @@
       },
       "github": {
        "ok": true,
-       "ms": 487,
+       "ms": 766,
        "code": 200
       },
       "x": {
-       "ok": false,
-       "ms": 377,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+       "ok": true,
+       "ms": 1060,
+       "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 568,
+       "ms": 901,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 589,
+       "ms": 839,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.14
+    },
+    {
+     "host": "85.10.147.85",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1200,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1200,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1979,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1204,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1099,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1262,
        "code": 200
       }
      },
      "bw_mbps": 0
     },
     {
-     "host": "69.8.129.43",
+     "host": "edge.bookmai.com",
      "port": 443,
      "proto": "vless",
-     "latency": 1353,
-     "repo": "Mai-kun/vless-sub-hub",
+     "latency": 1504,
+     "repo": "st0rer/proxy-sub",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 1353,
+       "ms": 1504,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 852,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 872,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1035,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 1054,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": 3.28
+    },
+    {
+     "host": "176.114.83.144",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1505,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1505,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 1816,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 1883,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2907,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3082,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": 3.03
+    },
+    {
+     "host": "201.34.142.108",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1627,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1627,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1403,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1370,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 707,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 769,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.52
+    },
+    {
+     "host": "13.209.18.187",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1715,
+     "repo": "hello-world-1989/cn-news",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1715,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 773,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1152,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 862,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 865,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "176.114.83.137",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1836,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1836,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 2927,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 2275,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1289,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 1748,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": 3.54
+    },
+    {
+     "host": "109.176.202.177",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1844,
+     "repo": "Mehinator/Derafsh",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1844,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1273,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1257,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1138,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1296,
+       "code": 200
+      }
+     },
+     "bw_mbps": 1.85
+    },
+    {
+     "host": "47.254.149.88",
+     "port": 443,
+     "proto": "ss",
+     "latency": 1930,
+     "repo": "asgharkapk/Sub-Config-Extractor",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1930,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 2232,
+       "code": 200
+      },
+      "x": {
+       "ok": false,
+       "ms": 3122,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 3051,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3056,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "103.238.227.211",
+     "port": 21003,
+     "proto": "vless",
+     "latency": 1996,
+     "repo": "DukeMehdi/FreeList-V2ray-Configs",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1996,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3058,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3056,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1681,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1702,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.37
+    },
+    {
+     "host": "n4.fernstatic.com",
+     "port": 443,
+     "proto": "vless",
+     "latency": 2282,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2282,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1991,
+       "code": 200
+      },
+      "x": {
+       "ok": false,
+       "ms": 3050,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 4744,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 5466,
+       "code": 0,
+       "err": "TimeoutError: The read operation timed out"
+      }
+     },
+     "bw_mbps": 2.0
+    },
+    {
+     "host": "217.60.55.103",
+     "port": 443,
+     "proto": "vless",
+     "latency": 2336,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2336,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1709,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2112,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1567,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 3024,
+       "code": 200
+      }
+     },
+     "bw_mbps": 3.04
+    },
+    {
+     "host": "18.130.195.106",
+     "port": 443,
+     "proto": "ss",
+     "latency": 2525,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2525,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 895,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 907,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 842,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 851,
+       "code": 200
+      }
+     },
+     "bw_mbps": 4.43
+    },
+    {
+     "host": "176.114.83.136",
+     "port": 443,
+     "proto": "vless",
+     "latency": 2831,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2831,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 2041,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 2036,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1090,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 1793,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "153.56.230.6",
+     "port": 443,
+     "proto": "vless",
+     "latency": 3060,
+     "repo": "jichangx/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3060,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1886,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1503,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1253,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1909,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "31.97.199.38",
+     "port": 8443,
+     "proto": "vless",
+     "latency": 3115,
+     "repo": "DukeMehdi/FreeList-V2ray-Configs",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3115,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3070,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": true,
+       "ms": 3684,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 3064,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3072,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "185.134.203.106",
+     "port": 443,
+     "proto": "vless",
+     "latency": 3672,
+     "repo": "zhuhaiuk/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3672,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3179,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": true,
+       "ms": 3388,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1658,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1975,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    }
+   ]
+  },
+  "clash": {
+   "tested": 2513,
+   "ok": 41,
+   "unsupported": 0,
+   "config_error": 109,
+   "reasons": {
+    "network": 53,
+    "tls": 573,
+    "timeout": 1737,
+    "config": 109
+   },
+   "rounds": 1,
+   "min_available": 10,
+   "cand": 22855,
+   "exhausted": false,
+   "cap": 2500,
+   "sampled": 2513,
+   "partial": false,
+   "policy": "full",
+   "elastic": "上次 11/1016 = 1.1%（2026-12-01）→ 目标 30 个约需 2771，取 2500",
+   "bw": {
+    "tested": 20,
+    "ok": 7,
+    "median": 2.4,
+    "max": 3.24
+   },
+   "targets": {
+    "primary": {
+     "passed": 41,
+     "total": 2404
+    },
+    "github": {
+     "passed": 25,
+     "total": 41
+    },
+    "x": {
+     "passed": 29,
+     "total": 41
+    },
+    "cloudflare": {
+     "passed": 35,
+     "total": 41
+    },
+    "youtube": {
+     "passed": 30,
+     "total": 41
+    }
+   },
+   "file": "available_clash.yaml",
+   "nodes": [
+    {
+     "host": "173.234.15.84",
+     "port": 48994,
+     "proto": "trojan",
+     "latency": 607,
+     "repo": "KillerKingSolo/RealityHop",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 607,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 421,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 720,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 416,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 444,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "sd61lqhke.jp-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 846,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 846,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 577,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 619,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 465,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 661,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "3.68.231.169",
+     "port": 443,
+     "proto": "ss",
+     "latency": 938,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 938,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1027,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1086,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 940,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 948,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "18.170.213.90",
+     "port": 443,
+     "proto": "ss",
+     "latency": 950,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 950,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 770,
+       "code": 403,
+       "err": "httperror 403"
+      },
+      "x": {
+       "ok": true,
+       "ms": 965,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 858,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 896,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "13.40.69.237",
+     "port": 443,
+     "proto": "ss",
+     "latency": 975,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 975,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 916,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1037,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1110,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2699,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "47.254.143.169",
+     "port": 443,
+     "proto": "ss",
+     "latency": 1053,
+     "repo": "asgharkapk/Sub-Config-Extractor",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1053,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 829,
+       "code": 403,
+       "err": "httperror 403"
+      },
+      "x": {
+       "ok": true,
+       "ms": 969,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 887,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1095,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "18.130.195.106",
+     "port": 443,
+     "proto": "ss",
+     "latency": 1251,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1251,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 828,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1174,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1153,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 862,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "18.171.57.116",
+     "port": 443,
+     "proto": "ss",
+     "latency": 1278,
+     "repo": "asgharkapk/Sub-Config-Extractor",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1278,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1185,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1095,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1124,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 965,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "free.fugui.lol",
+     "port": 47396,
+     "proto": "vless",
+     "latency": 1337,
+     "repo": "asgharkapk/Sub-Config-Extractor",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1337,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 719,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1382,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 890,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 883,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.95
+    },
+    {
+     "host": "176.114.83.137",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1337,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1337,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 910,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 900,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1231,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 853,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": 3.24
+    },
+    {
+     "host": "185.134.203.106",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1452,
+     "repo": "zhuhaiuk/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1452,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 2189,
+       "code": 403,
+       "err": "httperror 403"
+      },
+      "x": {
+       "ok": true,
+       "ms": 1695,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 3059,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 3203,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "k3ctqfdse.de-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 1597,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1597,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1195,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 970,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1200,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1168,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "vbfuo90ye.uawy-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 1633,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1633,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1934,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1596,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1487,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1197,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "178.17.58.55",
+     "port": 443,
+     "proto": "hysteria2",
+     "latency": 1656,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1656,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 325,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 321,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 781,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 342,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "194.26.229.207",
+     "port": 2200,
+     "proto": "vless",
+     "latency": 1764,
+     "repo": "ZendanTeam/SS44-sub",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1764,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3079,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3056,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1377,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2617,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.74
+    },
+    {
+     "host": "free.fugui.lol",
+     "port": 54075,
+     "proto": "vless",
+     "latency": 1822,
+     "repo": "asgharkapk/Sub-Config-Extractor",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1822,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1511,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2775,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2328,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1599,
+       "code": 200
+      }
+     },
+     "bw_mbps": 1.49
+    },
+    {
+     "host": "83.141.73.90",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1823,
+     "repo": "zhuhaiuk/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1823,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3076,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3105,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1965,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3063,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": 3.04
+    },
+    {
+     "host": "188.225.44.208",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1868,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1868,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 729,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1163,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 717,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 735,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0
+    },
+    {
+     "host": "103.238.227.211",
+     "port": 21003,
+     "proto": "vless",
+     "latency": 1890,
+     "repo": "DukeMehdi/FreeList-V2ray-Configs",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1890,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3070,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3064,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1636,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1687,
+       "code": 200
+      }
+     },
+     "bw_mbps": 2.4
+    },
+    {
+     "host": "176.114.83.136",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1938,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1938,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 886,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3045,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 3060,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 865,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": 3.08
+    },
+    {
+     "host": "q7crs4afe.plwy-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 1970,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1970,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 2341,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1359,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1321,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1233,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "176.114.83.144",
+     "port": 443,
+     "proto": "vless",
+     "latency": 2039,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2039,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 769,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3140,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1200,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 793,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "lhjr3snje.thwy-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 2059,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2059,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 2198,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2275,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 3405,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2355,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "103.115.17.193",
+     "port": 8388,
+     "proto": "ss",
+     "latency": 2064,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2064,
        "code": 204
       },
       "github": {
@@ -226,1214 +2306,53 @@
       },
       "x": {
        "ok": false,
-       "ms": 3063,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1995,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1333,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.42
-    },
-    {
-     "host": "54.169.214.77",
-     "port": 8443,
-     "proto": "ss",
-     "latency": 1364,
-     "repo": "hello-world-1989/cn-news",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1364,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1931,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1472,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1842,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1023,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.14
-    },
-    {
-     "host": "194.26.229.207",
-     "port": 4100,
-     "proto": "vless",
-     "latency": 1484,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1484,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3120,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3172,
+       "ms": 3060,
        "code": 0,
        "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
       },
       "cloudflare": {
        "ok": false,
-       "ms": 3063,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1490,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "178.17.58.55",
-     "port": 443,
-     "proto": "hysteria2",
-     "latency": 1508,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1508,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 459,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "x": {
-       "ok": false,
-       "ms": 438,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 537,
+       "ms": 637,
        "code": 0,
        "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
       },
       "youtube": {
        "ok": false,
-       "ms": 516,
+       "ms": 1824,
        "code": 0,
        "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "43.202.37.145",
-     "port": 8443,
-     "proto": "ss",
-     "latency": 1668,
-     "repo": "hello-world-1989/cn-news",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1668,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1421,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1092,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1056,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1090,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.27
-    },
-    {
-     "host": "194.26.229.207",
-     "port": 2200,
-     "proto": "vless",
-     "latency": 2059,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2059,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3058,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3051,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 3050,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1441,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "201.24.124.136",
-     "port": 443,
-     "proto": "vless",
-     "latency": 2110,
-     "repo": "rekt0ro/ProxyRift",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2110,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1122,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1954,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 855,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1291,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "141.133.207.67",
-     "port": 443,
-     "proto": "hysteria2",
-     "latency": 2436,
-     "repo": "st0rer/proxy-sub",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2436,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1589,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1065,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 953,
-       "code": 200
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 3055,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      }
-     },
-     "bw_mbps": 0.24
-    },
-    {
-     "host": "wryly-messiest.video-streams.org",
-     "port": 443,
-     "proto": "vless",
-     "latency": 2564,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2564,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1760,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1715,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1698,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1858,
-       "code": 200
-      }
-     },
-     "bw_mbps": 4.21
-    },
-    {
-     "host": "de-tg.fastlanehosting.ru",
-     "port": 443,
-     "proto": "hysteria2",
-     "latency": 3126,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 3126,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 646,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "x": {
-       "ok": false,
-       "ms": 521,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 486,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 368,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      }
-     },
-     "bw_mbps": 0
-    }
-   ]
-  },
-  "xray": {
-   "tested": 1020,
-   "ok": 36,
-   "unsupported": 0,
-   "config_error": 2,
-   "reasons": {
-    "tls": 322,
-    "network": 186,
-    "timeout": 464,
-    "reset": 9,
-    "config": 2,
-    "startup": 1
-   },
-   "rounds": 1,
-   "min_available": 10,
-   "cand": 18482,
-   "exhausted": false,
-   "cap": 1000,
-   "sampled": 1020,
-   "partial": false,
-   "policy": "full",
-   "elastic": "上次 64/1028 = 6.2%（2026-11-30）→ 目标 30 个约需 482，取 1000",
-   "bw": {
-    "tested": 20,
-    "ok": 16,
-    "median": 1.21,
-    "max": 19.2
-   },
-   "targets": {
-    "primary": {
-     "passed": 36,
-     "total": 1018
-    },
-    "github": {
-     "passed": 22,
-     "total": 36
-    },
-    "x": {
-     "passed": 28,
-     "total": 36
-    },
-    "cloudflare": {
-     "passed": 30,
-     "total": 36
-    },
-    "youtube": {
-     "passed": 28,
-     "total": 36
-    }
-   },
-   "file": "available_xray.txt",
-   "nodes": [
-    {
-     "host": "m.cnmjin.net",
-     "port": 16622,
-     "proto": "vmess",
-     "latency": 640,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 640,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 485,
-       "code": 403,
-       "err": "httperror 403"
-      },
-      "x": {
-       "ok": true,
-       "ms": 479,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 262,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 324,
-       "code": 200
-      }
-     },
-     "bw_mbps": 19.2
-    },
-    {
-     "host": "103.106.229.177",
-     "port": 21001,
-     "proto": "vless",
-     "latency": 910,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 910,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3223,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3048,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 728,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1263,
-       "code": 200
-      }
-     },
-     "bw_mbps": 4.88
-    },
-    {
-     "host": "85.189.89.191",
-     "port": 20087,
-     "proto": "vless",
-     "latency": 932,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 932,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 436,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 627,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 426,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 804,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.23
-    },
-    {
-     "host": "45.136.14.186",
-     "port": 20087,
-     "proto": "vless",
-     "latency": 942,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 942,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 515,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 886,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 469,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 491,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.02
-    },
-    {
-     "host": "38.147.173.119",
-     "port": 20087,
-     "proto": "vless",
-     "latency": 1244,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1244,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 947,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 703,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 435,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 491,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.58
-    },
-    {
-     "host": "edge.bookmai.com",
-     "port": 443,
-     "proto": "vless",
-     "latency": 1262,
-     "repo": "st0rer/proxy-sub",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1262,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 1931,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "x": {
-       "ok": false,
-       "ms": 702,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1052,
-       "code": 200
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 2716,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      }
-     },
-     "bw_mbps": 5.01
-    },
-    {
-     "host": "38.207.177.206",
-     "port": 20087,
-     "proto": "vless",
-     "latency": 1291,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1291,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 996,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1037,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 767,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 848,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.66
-    },
-    {
-     "host": "103.106.229.177",
-     "port": 21004,
-     "proto": "vless",
-     "latency": 1373,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1373,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3317,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3102,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1253,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 642,
-       "code": 200
-      }
-     },
-     "bw_mbps": 10.38
-    },
-    {
-     "host": "112.119.146.104",
-     "port": 443,
-     "proto": "vless",
-     "latency": 1433,
-     "repo": "DukeMehdi/FreeList-V2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1433,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 1343,
-       "code": 403,
-       "err": "httperror 403"
-      },
-      "x": {
-       "ok": true,
-       "ms": 2346,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1929,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1971,
-       "code": 200
-      }
-     },
-     "bw_mbps": 1.64
-    },
-    {
-     "host": "free.fugui.lol",
-     "port": 19482,
-     "proto": "vless",
-     "latency": 1472,
-     "repo": "SoliSpirit/v2ray-configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1472,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1841,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1353,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1619,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 2681,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "free.fugui.lol",
-     "port": 51283,
-     "proto": "vless",
-     "latency": 1503,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1503,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 945,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1081,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 868,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1868,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "54.169.214.77",
-     "port": 8443,
-     "proto": "ss",
-     "latency": 1511,
-     "repo": "hello-world-1989/cn-news",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1511,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 975,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1104,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 796,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 654,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.08
-    },
-    {
-     "host": "13.143.167.51",
-     "port": 443,
-     "proto": "vless",
-     "latency": 1620,
-     "repo": "rekt0ro/ProxyRift",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1620,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1098,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1421,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 750,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 725,
-       "code": 200
-      }
-     },
-     "bw_mbps": 3.96
-    },
-    {
-     "host": "85.10.147.85",
-     "port": 443,
-     "proto": "vless",
-     "latency": 1679,
-     "repo": "rekt0ro/ProxyRift",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1679,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1230,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1118,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1187,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1151,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.44
-    },
-    {
-     "host": "103.238.227.211",
-     "port": 21003,
-     "proto": "vless",
-     "latency": 1718,
-     "repo": "DukeMehdi/FreeList-V2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1718,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3058,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3062,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 3058,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 3074,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      }
-     },
-     "bw_mbps": 1.21
-    },
-    {
-     "host": "153.52.87.7",
-     "port": 8443,
-     "proto": "vless",
-     "latency": 1727,
-     "repo": "rekt0ro/ProxyRift",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1727,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1438,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1447,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1139,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1267,
-       "code": 200
-      }
-     },
-     "bw_mbps": 4.35
-    },
-    {
-     "host": "85.189.89.161",
-     "port": 20087,
-     "proto": "vless",
-     "latency": 1750,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1750,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1227,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 2363,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 3063,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 2693,
-       "code": 200
-      }
-     },
-     "bw_mbps": 1.12
-    },
-    {
-     "host": "45.152.64.77",
-     "port": 20087,
-     "proto": "vless",
-     "latency": 1752,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1752,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 982,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 767,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 581,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1038,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.74
-    },
-    {
-     "host": "141.133.207.67",
-     "port": 443,
-     "proto": "hysteria2",
-     "latency": 1753,
-     "repo": "st0rer/proxy-sub",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1753,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 999,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1354,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1153,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1121,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "43.202.37.145",
-     "port": 8443,
-     "proto": "ss",
-     "latency": 1777,
-     "repo": "hello-world-1989/cn-news",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1777,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 817,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1318,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 966,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1107,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.08
-    },
-    {
-     "host": "45.152.64.55",
-     "port": 20087,
-     "proto": "vless",
-     "latency": 1803,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1803,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1237,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 2147,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1237,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1247,
-       "code": 200
       }
      },
      "bw_mbps": null
     },
     {
-     "host": "178.17.58.55",
+     "host": "de-tg.fastlanehosting.ru",
      "port": 443,
      "proto": "hysteria2",
-     "latency": 1806,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
+     "latency": 2144,
+     "repo": "NiREvil/vless",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 1806,
+       "ms": 2144,
        "code": 204
       },
       "github": {
        "ok": false,
-       "ms": 971,
+       "ms": 279,
        "code": 0,
        "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
       },
       "x": {
        "ok": false,
-       "ms": 272,
+       "ms": 280,
        "code": 0,
        "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
       },
       "cloudflare": {
        "ok": false,
-       "ms": 339,
+       "ms": 361,
        "code": 0,
        "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
       },
@@ -1447,449 +2366,36 @@
      "bw_mbps": null
     },
     {
-     "host": "122.9.123.248",
-     "port": 44306,
-     "proto": "vless",
-     "latency": 1843,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1843,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1983,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1958,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1998,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 2028,
-       "code": 200
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "de-tg.fastlanehosting.ru",
-     "port": 443,
-     "proto": "hysteria2",
-     "latency": 1945,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1945,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 318,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "x": {
-       "ok": false,
-       "ms": 324,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 334,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 352,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "194.48.250.194",
-     "port": 2053,
-     "proto": "vless",
-     "latency": 2056,
-     "repo": "DukeMehdi/FreeList-V2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2056,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3281,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": true,
-       "ms": 1914,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1630,
-       "code": 200
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 3046,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "109.176.202.177",
+     "host": "201.34.142.108",
      "port": 443,
      "proto": "vless",
-     "latency": 2082,
-     "repo": "Mehinator/Derafsh",
+     "latency": 2239,
+     "repo": "NiREvil/vless",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 2082,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 2981,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "x": {
-       "ok": true,
-       "ms": 1467,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1564,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1051,
-       "code": 200
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "185.134.203.106",
-     "port": 443,
-     "proto": "vless",
-     "latency": 2112,
-     "repo": "st0rer/proxy-sub",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2112,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3165,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": true,
-       "ms": 2082,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 3125,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 3058,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "85.192.48.20",
-     "port": 443,
-     "proto": "vless",
-     "latency": 2316,
-     "repo": "DukeMehdi/FreeList-V2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2316,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3168,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": true,
-       "ms": 2987,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 3069,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 3052,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "95.163.153.141",
-     "port": 8443,
-     "proto": "vless",
-     "latency": 2644,
-     "repo": "rekt0ro/ProxyRift",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2644,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3094,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3049,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1284,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 2752,
-       "code": 200
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "fdd919g.de40.h1clayd.shop",
-     "port": 443,
-     "proto": "vless",
-     "latency": 2676,
-     "repo": "DukeMehdi/FreeList-V2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2676,
+       "ms": 2239,
        "code": 204
       },
       "github": {
        "ok": true,
-       "ms": 794,
+       "ms": 1409,
        "code": 200
       },
       "x": {
        "ok": true,
-       "ms": 863,
+       "ms": 1526,
        "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 689,
+       "ms": 2915,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 712,
-       "code": 200
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "153.56.230.6",
-     "port": 443,
-     "proto": "vless",
-     "latency": 2845,
-     "repo": "jichangx/free-nodes",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2845,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1095,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1130,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1230,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1034,
-       "code": 200
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "31.97.199.38",
-     "port": 8443,
-     "proto": "vless",
-     "latency": 2921,
-     "repo": "DukeMehdi/FreeList-V2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2921,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1855,
-       "code": 200
-      },
-      "x": {
-       "ok": false,
-       "ms": 3059,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 2488,
-       "code": 200
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 3095,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "186.246.8.13",
-     "port": 443,
-     "proto": "vless",
-     "latency": 2937,
-     "repo": "0xRadikal/Free-v2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2937,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1200,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1542,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1005,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 757,
-       "code": 200
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "85.189.89.168",
-     "port": 20087,
-     "proto": "vless",
-     "latency": 3055,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 3055,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1743,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 2171,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1311,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1807,
+       "ms": 1558,
        "code": 200
       }
      },
@@ -1899,1213 +2405,160 @@
      "host": "47.254.149.216",
      "port": 443,
      "proto": "ss",
-     "latency": 3345,
-     "repo": "st0rer/proxy-sub",
+     "latency": 2321,
+     "repo": "NiREvil/vless",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 3345,
+       "ms": 2321,
        "code": 204
       },
       "github": {
-       "ok": false,
-       "ms": 1431,
-       "code": 403,
-       "err": "httperror 403"
+       "ok": true,
+       "ms": 2997,
+       "code": 200
       },
       "x": {
        "ok": true,
-       "ms": 1023,
+       "ms": 2805,
        "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 1565,
+       "ms": 2630,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 3818,
+       "ms": 2107,
        "code": 200
       }
      },
      "bw_mbps": null
     },
     {
-     "host": "n4.fernstatic.com",
-     "port": 443,
+     "host": "6kgslkwye.uk-node.552213.xyz",
+     "port": 20000,
      "proto": "vless",
-     "latency": 3493,
-     "repo": "rekt0ro/ProxyRift",
+     "latency": 2329,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 3493,
+       "ms": 2329,
        "code": 204
       },
       "github": {
        "ok": true,
-       "ms": 1819,
+       "ms": 1524,
        "code": 200
       },
       "x": {
        "ok": true,
-       "ms": 2217,
+       "ms": 1962,
        "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 4389,
+       "ms": 1451,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 1855,
+       "ms": 1190,
        "code": 200
       }
      },
      "bw_mbps": null
-    }
-   ]
-  },
-  "clash": {
-   "tested": 1016,
-   "ok": 11,
-   "unsupported": 0,
-   "config_error": 0,
-   "reasons": {
-    "network": 230,
-    "tls": 160,
-    "timeout": 444,
-    "startup": 171
-   },
-   "rounds": 1,
-   "min_available": 10,
-   "cand": 22273,
-   "exhausted": false,
-   "cap": 1000,
-   "sampled": 1016,
-   "partial": false,
-   "policy": "full",
-   "elastic": "上次 59/1024 = 5.8%（2026-11-30）→ 目标 30 个约需 521，取 1000",
-   "bw": {
-    "tested": 11,
-    "ok": 5,
-    "median": 0.75,
-    "max": 6.48
-   },
-   "targets": {
-    "primary": {
-     "passed": 11,
-     "total": 845
-    },
-    "github": {
-     "passed": 5,
-     "total": 11
-    },
-    "x": {
-     "passed": 6,
-     "total": 11
-    },
-    "cloudflare": {
-     "passed": 9,
-     "total": 11
-    },
-    "youtube": {
-     "passed": 9,
-     "total": 11
-    }
-   },
-   "file": "available_clash.yaml",
-   "nodes": [
-    {
-     "host": "173.234.15.84",
-     "port": 48994,
-     "proto": "trojan",
-     "latency": 894,
-     "repo": "igareck/vpn-configs-for-russia",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 894,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 652,
-       "code": 403,
-       "err": "httperror 403"
-      },
-      "x": {
-       "ok": true,
-       "ms": 1045,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 494,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 438,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
     },
     {
-     "host": "hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art",
-     "port": 21584,
-     "proto": "vmess",
-     "latency": 1215,
-     "repo": "SoliSpirit/v2ray-configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1215,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 693,
-       "code": 403,
-       "err": "httperror 403"
-      },
-      "x": {
-       "ok": false,
-       "ms": 453,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 415,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 552,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "free.fugui.lol",
-     "port": 51283,
-     "proto": "vless",
-     "latency": 1265,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1265,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1930,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 909,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 593,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 734,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "103.106.229.177",
-     "port": 21001,
-     "proto": "vless",
-     "latency": 1392,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1392,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3088,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3067,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1275,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 705,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "194.26.229.207",
-     "port": 2200,
-     "proto": "vless",
-     "latency": 1570,
-     "repo": "ZendanTeam/SS44-sub",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1570,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1617,
-       "code": 200
-      },
-      "x": {
-       "ok": false,
-       "ms": 3072,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 3061,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1707,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.75
-    },
-    {
-     "host": "13.143.167.51",
+     "host": "176.114.83.135",
      "port": 443,
      "proto": "vless",
-     "latency": 1594,
+     "latency": 2350,
+     "repo": "NiREvil/vless",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2350,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 782,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3050,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2753,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 1871,
+       "code": 0,
+       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "13.141.36.136",
+     "port": 443,
+     "proto": "vless",
+     "latency": 2372,
      "repo": "rekt0ro/ProxyRift",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 1594,
+       "ms": 2372,
        "code": 204
       },
       "github": {
        "ok": true,
-       "ms": 1941,
+       "ms": 2090,
        "code": 200
       },
       "x": {
        "ok": true,
-       "ms": 1505,
+       "ms": 2776,
        "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 1294,
+       "ms": 2414,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 2202,
+       "ms": 3110,
        "code": 200
       }
      },
-     "bw_mbps": 3.81
+     "bw_mbps": null
     },
     {
-     "host": "159.194.197.39",
-     "port": 8443,
-     "proto": "vless",
-     "latency": 1876,
-     "repo": "rekt0ro/ProxyRift",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1876,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3058,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3066,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 829,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 832,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "vl-x2.qz10086.top",
-     "port": 37998,
-     "proto": "vless",
-     "latency": 2495,
-     "repo": "AmazingCoderA/PypsCFG",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 2495,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 1350,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1424,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1442,
-       "code": 200
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 3056,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      }
-     },
-     "bw_mbps": 6.48
-    },
-    {
-     "host": "54.169.214.77",
-     "port": 8443,
+     "host": "47.254.149.88",
+     "port": 443,
      "proto": "ss",
-     "latency": 3128,
-     "repo": "hello-world-1989/cn-news",
+     "latency": 2476,
+     "repo": "asgharkapk/Sub-Config-Extractor",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 3128,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 3507,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 2251,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 2573,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1773,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.12
-    },
-    {
-     "host": "103.238.227.211",
-     "port": 21003,
-     "proto": "vless",
-     "latency": 3274,
-     "repo": "DukeMehdi/FreeList-V2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 3274,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3140,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3073,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 3280,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1979,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.24
-    },
-    {
-     "host": "185.134.203.106",
-     "port": 443,
-     "proto": "vless",
-     "latency": 3552,
-     "repo": "st0rer/proxy-sub",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 3552,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 1453,
-       "code": 403,
-       "err": "httperror 403"
-      },
-      "x": {
-       "ok": true,
-       "ms": 1429,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 2056,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1704,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0
-    }
-   ]
-  },
-  "singbox": {
-   "tested": 1015,
-   "ok": 27,
-   "unsupported": 0,
-   "config_error": 0,
-   "reasons": {
-    "startup": 59,
-    "reset": 617,
-    "tls": 296,
-    "auth": 16
-   },
-   "rounds": 1,
-   "min_available": 10,
-   "cand": 21744,
-   "exhausted": false,
-   "cap": 1000,
-   "sampled": 1015,
-   "partial": false,
-   "policy": "full",
-   "elastic": "上次 77/1030 = 7.5%（2026-11-30）→ 目标 30 个约需 401，取 1000",
-   "bw": {
-    "tested": 20,
-    "ok": 18,
-    "median": 11.5,
-    "max": 13.02
-   },
-   "targets": {
-    "primary": {
-     "passed": 27,
-     "total": 956
-    },
-    "github": {
-     "passed": 18,
-     "total": 27
-    },
-    "x": {
-     "passed": 20,
-     "total": 27
-    },
-    "cloudflare": {
-     "passed": 23,
-     "total": 27
-    },
-    "youtube": {
-     "passed": 24,
-     "total": 27
-    }
-   },
-   "file": "available_singbox.json",
-   "nodes": [
-    {
-     "host": "139.162.91.137",
-     "port": 443,
-     "proto": "vless",
-     "latency": 583,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 583,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 598,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 722,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 468,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 544,
-       "code": 200
-      }
-     },
-     "bw_mbps": 12.69
-    },
-    {
-     "host": "172.105.203.15",
-     "port": 443,
-     "proto": "vless",
-     "latency": 654,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 654,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 764,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 1054,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 519,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 474,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.12
-    },
-    {
-     "host": "139.162.91.224",
-     "port": 443,
-     "proto": "vless",
-     "latency": 669,
-     "repo": "zhuhaiuk/free-nodes",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 669,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 698,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 767,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 540,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 616,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.29
-    },
-    {
-     "host": "139.162.91.200",
-     "port": 443,
-     "proto": "vless",
-     "latency": 670,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 670,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 598,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 821,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 517,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 584,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.84
-    },
-    {
-     "host": "172.105.216.21",
-     "port": 443,
-     "proto": "vless",
-     "latency": 725,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 725,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 780,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 663,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 557,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 684,
-       "code": 200
-      }
-     },
-     "bw_mbps": 10.09
-    },
-    {
-     "host": "172.105.212.91",
-     "port": 443,
-     "proto": "vless",
-     "latency": 733,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 733,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 673,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 823,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 661,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 554,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.5
-    },
-    {
-     "host": "139.162.20.241",
-     "port": 443,
-     "proto": "vless",
-     "latency": 734,
-     "repo": "zhuhaiuk/free-nodes",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 734,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 615,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 678,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 429,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 547,
-       "code": 200
-      }
-     },
-     "bw_mbps": 12.47
-    },
-    {
-     "host": "172.104.186.205",
-     "port": 443,
-     "proto": "vless",
-     "latency": 734,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 734,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 659,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 868,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 566,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 510,
-       "code": 200
-      }
-     },
-     "bw_mbps": 13.02
-    },
-    {
-     "host": "172.104.86.181",
-     "port": 443,
-     "proto": "vless",
-     "latency": 734,
-     "repo": "10Dream/sub-mod",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 734,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 713,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 765,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 617,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 559,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.3
-    },
-    {
-     "host": "139.162.101.74",
-     "port": 443,
-     "proto": "vless",
-     "latency": 775,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 775,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 628,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 819,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 568,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 567,
-       "code": 200
-      }
-     },
-     "bw_mbps": 10.66
-    },
-    {
-     "host": "139.162.91.232",
-     "port": 443,
-     "proto": "vless",
-     "latency": 781,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 781,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 698,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 770,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 590,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 523,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.74
-    },
-    {
-     "host": "172.105.197.24",
-     "port": 443,
-     "proto": "vless",
-     "latency": 830,
-     "repo": "ZendanTeam/SS44-sub",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 830,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 594,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 643,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 574,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 481,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.31
-    },
-    {
-     "host": "139.162.91.182",
-     "port": 443,
-     "proto": "vless",
-     "latency": 924,
-     "repo": "sakha1370/OpenRay",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 924,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 572,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 678,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 613,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 642,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.59
-    },
-    {
-     "host": "54.169.214.77",
-     "port": 8443,
-     "proto": "ss",
-     "latency": 987,
-     "repo": "hello-world-1989/cn-news",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 987,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 2100,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 2256,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1007,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 920,
-       "code": 200
-      }
-     },
-     "bw_mbps": 0.11
-    },
-    {
-     "host": "139.162.91.247",
-     "port": 443,
-     "proto": "vless",
-     "latency": 1073,
-     "repo": "zhuhaiuk/free-nodes",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1073,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 692,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 774,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 641,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 554,
-       "code": 200
-      }
-     },
-     "bw_mbps": 10.63
-    },
-    {
-     "host": "172.104.48.194",
-     "port": 443,
-     "proto": "vless",
-     "latency": 1173,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1173,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 588,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 948,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 718,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 744,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.92
-    },
-    {
-     "host": "173.234.15.84",
-     "port": 48994,
-     "proto": "trojan",
-     "latency": 1243,
-     "repo": "igareck/vpn-configs-for-russia",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1243,
-       "code": 204
-      },
-      "github": {
-       "ok": true,
-       "ms": 719,
-       "code": 200
-      },
-      "x": {
-       "ok": true,
-       "ms": 838,
-       "code": 200
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1053,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 990,
-       "code": 200
-      }
-     },
-     "bw_mbps": 11.74
-    },
-    {
-     "host": "194.26.229.207",
-     "port": 4100,
-     "proto": "vless",
-     "latency": 1449,
-     "repo": "rekt0ro/ProxyRift",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1449,
+       "ms": 2476,
        "code": 204
       },
       "github": {
@@ -3116,205 +2569,938 @@
       },
       "x": {
        "ok": false,
-       "ms": 3077,
+       "ms": 3059,
        "code": 0,
        "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
       },
       "cloudflare": {
+       "ok": true,
+       "ms": 1002,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3058,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "jsj6x0y1e.frwy-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 2740,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2740,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3056,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3620,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 3071,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "youtube": {
        "ok": false,
        "ms": 3064,
        "code": 0,
        "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1335,
-       "code": 200
       }
      },
-     "bw_mbps": 0
+     "bw_mbps": null
     },
     {
-     "host": "103.106.229.177",
-     "port": 21004,
+     "host": "r4p5sfzfe.ngwy-node.552213.xyz",
+     "port": 20000,
      "proto": "vless",
-     "latency": 1522,
-     "repo": "MaxFreudDrethe/VCC",
+     "latency": 2798,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 1522,
+       "ms": 2798,
        "code": 204
       },
       "github": {
-       "ok": false,
-       "ms": 3074,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+       "ok": true,
+       "ms": 2635,
+       "code": 200
       },
       "x": {
-       "ok": false,
-       "ms": 3072,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+       "ok": true,
+       "ms": 2375,
+       "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 737,
+       "ms": 2171,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 776,
-       "code": 200
-      }
-     },
-     "bw_mbps": 3.96
-    },
-    {
-     "host": "178.17.58.55",
-     "port": 443,
-     "proto": "hysteria2",
-     "latency": 1611,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1611,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 512,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "x": {
-       "ok": false,
-       "ms": 353,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 336,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 299,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      }
-     },
-     "bw_mbps": 0
-    },
-    {
-     "host": "103.238.227.211",
-     "port": 21003,
-     "proto": "vless",
-     "latency": 1810,
-     "repo": "DukeMehdi/FreeList-V2ray-Configs",
-     "repos": [],
-     "targets": {
-      "primary": {
-       "ok": true,
-       "ms": 1810,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 3175,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "x": {
-       "ok": false,
-       "ms": 3060,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
-      },
-      "cloudflare": {
-       "ok": true,
-       "ms": 1751,
-       "code": 200
-      },
-      "youtube": {
-       "ok": true,
-       "ms": 1555,
+       "ms": 1880,
        "code": 200
       }
      },
      "bw_mbps": null
     },
     {
-     "host": "m.cnmjin.net",
-     "port": 16622,
-     "proto": "vmess",
-     "latency": 1889,
-     "repo": "MaxFreudDrethe/VCC",
+     "host": "us6cy7j0e.idwy-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 2955,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 1889,
+       "ms": 2955,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 2716,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2810,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2445,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2594,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "217.60.57.76",
+     "port": 8443,
+     "proto": "vless",
+     "latency": 3025,
+     "repo": "zhuhaiuk/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3025,
        "code": 204
       },
       "github": {
        "ok": false,
-       "ms": 341,
+       "ms": 2957,
        "code": 403,
        "err": "httperror 403"
       },
       "x": {
        "ok": true,
-       "ms": 458,
+       "ms": 2020,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": false,
+       "ms": 3051,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3056,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "yf8mhy8ee.usp-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 3154,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3154,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1746,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1915,
        "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 361,
+       "ms": 1630,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 319,
+       "ms": 1585,
        "code": 200
       }
      },
      "bw_mbps": null
     },
     {
-     "host": "103.106.229.177",
-     "port": 21001,
-     "proto": "vless",
-     "latency": 1897,
-     "repo": "MaxFreudDrethe/VCC",
+     "host": "31.77.142.22",
+     "port": 443,
+     "proto": "hysteria2",
+     "latency": 3250,
+     "repo": "asgharkapk/Sub-Config-Extractor",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 1897,
+       "ms": 3250,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1738,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1569,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2049,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2719,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "dlc.deltapc.digital",
+     "port": 12947,
+     "proto": "ss",
+     "latency": 3405,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3405,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 2378,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1941,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2023,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2074,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "ixe7z4qqe.nlwy-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 3546,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3546,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1320,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1298,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1334,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1327,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "8iv30mzre.iqwy-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 3648,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3648,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 2455,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2621,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2810,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2548,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "rdehdc0me.fr-node.552213.xyz",
+     "port": 20000,
+     "proto": "vless",
+     "latency": 3873,
+     "repo": "Jump-Internet/FreeSSClashV2rayTrojanSSRShare",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 3873,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 2563,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1824,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1664,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1252,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    }
+   ]
+  },
+  "singbox": {
+   "tested": 1159,
+   "ok": 30,
+   "unsupported": 0,
+   "config_error": 75,
+   "reasons": {
+    "tls": 282,
+    "reset": 771,
+    "refused": 1,
+    "config": 75
+   },
+   "rounds": 1,
+   "min_available": 10,
+   "cand": 22103,
+   "exhausted": false,
+   "cap": 1128,
+   "sampled": 1159,
+   "partial": false,
+   "policy": "full",
+   "elastic": "上次 27/1015 = 2.7%（2026-12-01）→ 目标 30 个约需 1128，取 1128",
+   "bw": {
+    "tested": 20,
+    "ok": 20,
+    "median": 11.69,
+    "max": 12.58
+   },
+   "targets": {
+    "primary": {
+     "passed": 30,
+     "total": 1084
+    },
+    "github": {
+     "passed": 25,
+     "total": 30
+    },
+    "x": {
+     "passed": 27,
+     "total": 30
+    },
+    "cloudflare": {
+     "passed": 29,
+     "total": 30
+    },
+    "youtube": {
+     "passed": 27,
+     "total": 30
+    }
+   },
+   "file": "available_singbox.json",
+   "nodes": [
+    {
+     "host": "139.162.101.74",
+     "port": 443,
+     "proto": "vless",
+     "latency": 511,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 511,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 719,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 936,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 825,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1060,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.02
+    },
+    {
+     "host": "139.162.91.200",
+     "port": 443,
+     "proto": "vless",
+     "latency": 519,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 519,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 654,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 719,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 784,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 900,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.61
+    },
+    {
+     "host": "139.162.91.224",
+     "port": 443,
+     "proto": "vless",
+     "latency": 588,
+     "repo": "zhuhaiuk/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 588,
        "code": 204
       },
       "github": {
        "ok": false,
-       "ms": 3076,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+       "ms": 950,
+       "code": 403,
+       "err": "httperror 403"
       },
       "x": {
-       "ok": false,
-       "ms": 3179,
-       "code": 0,
-       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+       "ok": true,
+       "ms": 1081,
+       "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 793,
+       "ms": 794,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 626,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.7
+    },
+    {
+     "host": "139.162.91.182",
+     "port": 443,
+     "proto": "vless",
+     "latency": 655,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 655,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1102,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1162,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 943,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 724,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.41
+    },
+    {
+     "host": "172.105.197.24",
+     "port": 443,
+     "proto": "vless",
+     "latency": 656,
+     "repo": "ZendanTeam/SS44-sub",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 656,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 667,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 835,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 857,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 886,
+       "code": 200
+      }
+     },
+     "bw_mbps": 7.43
+    },
+    {
+     "host": "139.162.91.247",
+     "port": 443,
+     "proto": "vless",
+     "latency": 667,
+     "repo": "zhuhaiuk/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 667,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 763,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1064,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 893,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1035,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.69
+    },
+    {
+     "host": "139.162.91.232",
+     "port": 443,
+     "proto": "vless",
+     "latency": 671,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 671,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 774,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1067,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 712,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1149,
+       "code": 200
+      }
+     },
+     "bw_mbps": 12.58
+    },
+    {
+     "host": "172.104.186.205",
+     "port": 443,
+     "proto": "vless",
+     "latency": 696,
+     "repo": "KillerKingSolo/RealityHop",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 696,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 787,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 671,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 485,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 470,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.84
+    },
+    {
+     "host": "139.162.20.241",
+     "port": 443,
+     "proto": "vless",
+     "latency": 706,
+     "repo": "zhuhaiuk/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 706,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 564,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1146,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 606,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1017,
+       "code": 200
+      }
+     },
+     "bw_mbps": 10.79
+    },
+    {
+     "host": "172.105.203.15",
+     "port": 443,
+     "proto": "vless",
+     "latency": 714,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 714,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 837,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1015,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 964,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 625,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.93
+    },
+    {
+     "host": "172.105.212.91",
+     "port": 443,
+     "proto": "vless",
+     "latency": 743,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 743,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 955,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1585,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 720,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 666,
+       "code": 200
+      }
+     },
+     "bw_mbps": 10.54
+    },
+    {
+     "host": "172.237.27.143",
+     "port": 443,
+     "proto": "vless",
+     "latency": 994,
+     "repo": "jichangx/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 994,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 989,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1573,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 609,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 486,
+       "code": 200
+      }
+     },
+     "bw_mbps": 10.09
+    },
+    {
+     "host": "139.162.91.137",
+     "port": 443,
+     "proto": "vless",
+     "latency": 997,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 997,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 625,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 842,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 485,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 597,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.92
+    },
+    {
+     "host": "172.238.18.103",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1003,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1003,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 955,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1254,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 625,
        "code": 200
       },
       "youtube": {
@@ -3323,156 +3509,590 @@
        "code": 200
       }
      },
-     "bw_mbps": null
+     "bw_mbps": 11.85
     },
     {
-     "host": "de-tg.fastlanehosting.ru",
-     "port": 443,
-     "proto": "hysteria2",
-     "latency": 2319,
-     "repo": "Adan03ac/ADAN-V2Ray-Free-Pack",
+     "host": "173.234.15.84",
+     "port": 48994,
+     "proto": "trojan",
+     "latency": 1066,
+     "repo": "KillerKingSolo/RealityHop",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 2319,
+       "ms": 1066,
        "code": 204
       },
       "github": {
        "ok": false,
-       "ms": 313,
+       "ms": 3159,
        "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
       },
       "x": {
-       "ok": false,
-       "ms": 522,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "cloudflare": {
-       "ok": false,
-       "ms": 437,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "youtube": {
-       "ok": false,
-       "ms": 268,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      }
-     },
-     "bw_mbps": null
-    },
-    {
-     "host": "select-sg.ddnskunlun.com",
-     "port": 9039,
-     "proto": "vmess",
-     "latency": 2797,
-     "repo": "MaxFreudDrethe/VCC",
-     "repos": [],
-     "targets": {
-      "primary": {
        "ok": true,
-       "ms": 2797,
-       "code": 204
-      },
-      "github": {
-       "ok": false,
-       "ms": 308,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
-      },
-      "x": {
-       "ok": false,
-       "ms": 345,
-       "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+       "ms": 558,
+       "code": 200
       },
       "cloudflare": {
        "ok": false,
-       "ms": 313,
+       "ms": 3055,
        "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
       },
       "youtube": {
        "ok": false,
-       "ms": 334,
+       "ms": 3074,
        "code": 0,
-       "err": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]"
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
       }
      },
-     "bw_mbps": null
+     "bw_mbps": 12.17
     },
     {
-     "host": "112.119.146.104",
+     "host": "172.104.105.212",
      "port": 443,
      "proto": "vless",
-     "latency": 3013,
+     "latency": 1086,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1086,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 932,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 814,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 628,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 648,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.85
+    },
+    {
+     "host": "172.105.216.21",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1149,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1149,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 578,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 740,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 541,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 594,
+       "code": 200
+      }
+     },
+     "bw_mbps": 11.75
+    },
+    {
+     "host": "192.220.47.85",
+     "port": 44441,
+     "proto": "vmess",
+     "latency": 1189,
+     "repo": "JHC000abc/ProxyParseForSing-box",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1189,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 804,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1241,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2518,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 831,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.16
+    },
+    {
+     "host": "172.237.14.205",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1230,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1230,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 683,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 719,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 581,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 552,
+       "code": 200
+      }
+     },
+     "bw_mbps": 7.65
+    },
+    {
+     "host": "172.236.239.126",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1252,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1252,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 2760,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1176,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2370,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 2129,
+       "code": 200
+      }
+     },
+     "bw_mbps": 0.12
+    },
+    {
+     "host": "172.233.142.149",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1399,
+     "repo": "jichangx/free-nodes",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1399,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1443,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2228,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1431,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1450,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "194.26.229.207",
+     "port": 4100,
+     "proto": "vless",
+     "latency": 1507,
+     "repo": "rekt0ro/ProxyRift",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1507,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3102,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": false,
+       "ms": 3069,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1485,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1329,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "172.235.50.209",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1536,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1536,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1923,
+       "code": 200
+      },
+      "x": {
+       "ok": false,
+       "ms": 3082,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1094,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1103,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "172.236.241.130",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1545,
+     "repo": "lucas8864/freesub",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1545,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 3618,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2820,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2322,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3062,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "172.235.32.253",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1604,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1604,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1965,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1423,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2215,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1396,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "172.235.51.71",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1823,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1823,
+       "code": 204
+      },
+      "github": {
+       "ok": false,
+       "ms": 3049,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      },
+      "x": {
+       "ok": true,
+       "ms": 2003,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1188,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1762,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "172.235.53.103",
+     "port": 443,
+     "proto": "vless",
+     "latency": 1851,
+     "repo": "lucas8864/freesub",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 1851,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1487,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 1423,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 2275,
+       "code": 200
+      },
+      "youtube": {
+       "ok": true,
+       "ms": 1192,
+       "code": 200
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "172.235.36.11",
+     "port": 443,
+     "proto": "vless",
+     "latency": 2340,
+     "repo": "sakha1370/OpenRay",
+     "repos": [],
+     "targets": {
+      "primary": {
+       "ok": true,
+       "ms": 2340,
+       "code": 204
+      },
+      "github": {
+       "ok": true,
+       "ms": 1795,
+       "code": 200
+      },
+      "x": {
+       "ok": true,
+       "ms": 2274,
+       "code": 200
+      },
+      "cloudflare": {
+       "ok": true,
+       "ms": 1416,
+       "code": 200
+      },
+      "youtube": {
+       "ok": false,
+       "ms": 3075,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
+      }
+     },
+     "bw_mbps": null
+    },
+    {
+     "host": "103.238.227.211",
+     "port": 21003,
+     "proto": "vless",
+     "latency": 2911,
      "repo": "DukeMehdi/FreeList-V2ray-Configs",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 3013,
+       "ms": 2911,
        "code": 204
       },
       "github": {
        "ok": false,
-       "ms": 1463,
-       "code": 403,
-       "err": "httperror 403"
+       "ms": 3144,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
       },
       "x": {
-       "ok": true,
-       "ms": 1321,
-       "code": 200
+       "ok": false,
+       "ms": 3044,
+       "code": 0,
+       "err": "URLError: <urlopen error _ssl.c:989: The handshake operation"
       },
       "cloudflare": {
        "ok": true,
-       "ms": 2365,
+       "ms": 1672,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 2220,
+       "ms": 1692,
        "code": 200
       }
      },
      "bw_mbps": null
     },
     {
-     "host": "122.9.123.248",
-     "port": 44306,
+     "host": "172.233.139.98",
+     "port": 443,
      "proto": "vless",
-     "latency": 3344,
-     "repo": "MaxFreudDrethe/VCC",
+     "latency": 3107,
+     "repo": "sakha1370/OpenRay",
      "repos": [],
      "targets": {
       "primary": {
        "ok": true,
-       "ms": 3344,
+       "ms": 3107,
        "code": 204
       },
       "github": {
        "ok": true,
-       "ms": 2786,
+       "ms": 1463,
        "code": 200
       },
       "x": {
        "ok": true,
-       "ms": 1937,
+       "ms": 1452,
        "code": 200
       },
       "cloudflare": {
        "ok": true,
-       "ms": 2105,
+       "ms": 1125,
        "code": 200
       },
       "youtube": {
        "ok": true,
-       "ms": 1856,
+       "ms": 2229,
        "code": 200
       }
      },
