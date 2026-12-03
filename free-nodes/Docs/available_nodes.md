@@ -2,6 +2,258 @@
 
 > 按日期倒序累积；同一天重跑会替换当天小节
 
+## 2026-12-03 22:51
+
+- 可用节点 **132** 个（按主目标延迟升序；同一服务器在多个内核可用时合并成一行）
+- 延迟测试目标：primary、github、x、cloudflare、youtube（主判据 `primary`）
+- 带宽：2MB 串行下载，每内核最多 20 个
+
+| 节点 | 内核 | 协议 | 主目标 | github | x | cloudflare | youtube | 带宽 |
+|---|---|---|---|---|---|---|---|---|
+| `172.105.197.24:443` | singbox | vless | 708ms | 532ms | 568ms | 504ms | 502ms | 12.65Mbps |
+| `139.162.91.137:443` | singbox | vless | 735ms | 549ms | 864ms | 659ms | 664ms | 10.63Mbps |
+| `vrqf1vh-g03.jp02-e3-vm0.entry.fr0528.art:11775` | clash | vmess | 834ms | ✗ | ✗ | ✗ | ✗ | - |
+| `139.162.91.182:443` | singbox | vless | 845ms | ✗ | 996ms | 600ms | 622ms | 10.68Mbps |
+| `139.162.91.247:443` | singbox | vless | 864ms | 932ms | 1223ms | 687ms | 640ms | 10.45Mbps |
+| `sd61lqhke.jp-node.552213.xyz:20000` | clash | vless | 889ms | 678ms | 560ms | 557ms | 492ms | - |
+| `8.220.90.125:443` | clash/singbox/xray | ss | 900ms | 1110ms | 1369ms | 1002ms | 842ms | 1.56Mbps |
+| `free.fugui.lol:51283` | clash | vless | 954ms | 690ms | 803ms | 602ms | 1596ms | 2.77Mbps |
+| `154.36.152.216:443` | xray | vless | 1035ms | 904ms | 911ms | ✗ | 2096ms | 0.49Mbps |
+| `jl2z1vh-g03.jp07-sh-vm0.entry.fr0528.art:28785` | v2ray | vmess | 1075ms | ✗ | ✗ | ✗ | ✗ | 0.17Mbps |
+| `222.167.248.96:443` | xray | vless | 1101ms | 1406ms | 1204ms | 1105ms | 1179ms | 5.95Mbps |
+| `de-tg.fastlanehosting.ru:443` | singbox/v2ray/xray | hysteria2 | 1122ms | ✗ | ✗ | ✗ | ✗ | - |
+| `173.234.15.84:48994` | clash/v2ray | trojan | 1183ms | 859ms | 2510ms | 2619ms | 433ms | 2.14Mbps |
+| `209.33.171.73:443` | singbox/v2ray/xray | hysteria2 | 1234ms | 355ms | 624ms | 340ms | 966ms | 0.19Mbps |
+| `dp9ft7wne.hk-node.552213.xyz:20000` | clash/singbox/xray | vless | 1252ms | 999ms | 850ms | 986ms | 710ms | - |
+| `85.10.147.85:443` | xray | vless | 1265ms | 1106ms | 1248ms | 1053ms | 1118ms | 4.89Mbps |
+| `172.235.50.209:443` | singbox | vless | 1270ms | 2635ms | 2188ms | ✗ | 1729ms | 0.1Mbps |
+| `assets.mediahubcorp.uk:443` | clash/singbox | vless | 1288ms | 1473ms | 1976ms | 977ms | 675ms | 4.45Mbps |
+| `159.195.207.238:49313` | clash/singbox/v2ray | vless | 1351ms | 1750ms | 1800ms | 769ms | 791ms | 5.88Mbps |
+| `nl.alpheratzz.org:8443` | singbox | vless | 1357ms | 2506ms | 1418ms | 1639ms | 1635ms | 0.67Mbps |
+| `94.159.98.82:2053` | clash/singbox | vless | 1358ms | 1133ms | 1255ms | 1177ms | 1073ms | 5.18Mbps |
+| `172.236.241.130:443` | singbox | vless | 1372ms | 1131ms | 1715ms | 1108ms | 1148ms | 0.13Mbps |
+| `78.108.56.87:443` | xray | vless | 1385ms | 1232ms | 1790ms | ✗ | 3090ms | 3.94Mbps |
+| `194.26.229.207:4100` | clash/singbox/v2ray | vless | 1421ms | ✗ | 1576ms | ✗ | 1345ms | 0.53Mbps |
+| `bvh28moae.de-node.552213.xyz:20000` | singbox/xray | vless | 1450ms | 1192ms | 1045ms | 923ms | 1136ms | - |
+| `168.113.143.31:443` | clash/singbox | vless | 1455ms | 1558ms | 1918ms | 1478ms | 1482ms | 2.32Mbps |
+| `85.93.2.235:443` | xray | vless | 1460ms | 1259ms | 1565ms | 1121ms | 2300ms | 3.74Mbps |
+| `177.3.250.36:443` | xray | vless | 1481ms | 1583ms | 1564ms | 834ms | 972ms | 4.22Mbps |
+| `8.211.50.195:443` | xray | ss | 1486ms | ✗ | 2165ms | 2922ms | 1031ms | 3.61Mbps |
+| `nl42.x8lab.org:9443` | singbox/xray | trojan | 1496ms | 1206ms | 1367ms | 1129ms | 1326ms | 2.72Mbps |
+| `77.239.124.122:8443` | xray | vless | 1519ms | 1479ms | 1352ms | 1197ms | 1265ms | 4.19Mbps |
+| `k3ctqfdse.de-node.552213.xyz:20000` | clash | vless | 1526ms | 1041ms | 1279ms | 1249ms | 1308ms | - |
+| `176.114.83.136:443` | singbox/xray | vless | 1564ms | ✗ | ✗ | 1188ms | ✗ | 2.05Mbps |
+| `185.62.58.37:8443` | xray | vless | 1577ms | 1054ms | 1375ms | 1021ms | 1240ms | 4.11Mbps |
+| `germ17.umarketvpn.pro:443` | xray | vless | 1593ms | 1153ms | 1204ms | 1055ms | 1227ms | 4.52Mbps |
+| `edge.bookmai.com:443` | clash/singbox/xray | vless | 1599ms | ✗ | ✗ | 1575ms | ✗ | 4.77Mbps |
+| `47.254.171.1:443` | singbox | ss | 1614ms | ✗ | ✗ | 1704ms | 2554ms | 3.31Mbps |
+| `212.17.225.3:443` | xray | vless | 1668ms | 976ms | 1053ms | 938ms | 1115ms | 3.82Mbps |
+| `95.169.9.188:42127` | singbox/xray | vless | 1669ms | 1016ms | 1048ms | 799ms | 958ms | 5.65Mbps |
+| `37.46.199.138:443` | singbox | vless | 1679ms | 1283ms | ✗ | 1275ms | 1816ms | - |
+| `71b840t.de7.h1clayd.click:443` | clash | vless | 1699ms | 1335ms | 2489ms | 2497ms | ✗ | 0.8Mbps |
+| `172.235.32.253:443` | singbox | vless | 1704ms | 2198ms | 2032ms | 1185ms | 1927ms | - |
+| `45.15.186.177:23545` | clash/singbox/xray | vless | 1722ms | 1478ms | 1645ms | 1423ms | 1183ms | 0.23Mbps |
+| `ktdeyy34e.rowy-node.552213.xyz:20000` | clash/singbox/xray | vless | 1725ms | 1528ms | 1692ms | 1457ms | 1140ms | - |
+| `172.233.129.172:443` | singbox | vless | 1731ms | 1381ms | 2196ms | 2631ms | 1244ms | - |
+| `31.59.190.52:443` | clash/xray | vless | 1740ms | 1323ms | 1677ms | 747ms | 813ms | - |
+| `45.15.186.165:443` | clash/singbox | vless | 1747ms | 1600ms | 1687ms | 1669ms | 1454ms | 3.83Mbps |
+| `31.76.81.180:6443` | xray | vless | 1759ms | 2565ms | ✗ | 3598ms | 3601ms | - |
+| `201.34.142.108:443` | clash | vless | 1787ms | ✗ | 1399ms | 1213ms | 1724ms | 0.65Mbps |
+| `8d3887t.nl25.h1clayd.shop:443` | clash | vless | 1805ms | 1048ms | 1098ms | 1060ms | 1080ms | 5.19Mbps |
+| `13.143.67.245:443` | xray | vless | 1808ms | 1654ms | 1469ms | 1416ms | 1398ms | - |
+| `45.8.99.5:443` | xray | vless | 1850ms | ✗ | 3173ms | 1097ms | 1218ms | - |
+| `t8y291ble.usc-node.552213.xyz:20000` | xray | vless | 1856ms | 2428ms | 1301ms | 1979ms | ✗ | - |
+| `10caa00ye.uk-node.552213.xyz:20000` | clash/singbox/xray | vless | 1866ms | 1296ms | 1274ms | 1201ms | 1367ms | - |
+| `185.192.247.74:2096` | singbox/xray | vless | 1872ms | 1576ms | 3246ms | 1414ms | 1635ms | 3.89Mbps |
+| `47.254.149.216:443` | singbox/xray | ss | 1879ms | 1453ms | 1172ms | 2074ms | 1036ms | - |
+| `130.78.30.61:443` | xray | vless | 1901ms | 1290ms | 1369ms | 1268ms | 1454ms | - |
+| `piracy-android.video-streams.org:443` | clash | vless | 1910ms | 1795ms | 2142ms | 1559ms | 1682ms | - |
+| `j51ppd9je.nlwy-node.552213.xyz:20000` | singbox/xray | vless | 1922ms | 1326ms | 1411ms | 1437ms | 1206ms | - |
+| `ru-1.krugvpn.me:2053` | clash/singbox/v2ray/xray | trojan | 1940ms | 1673ms | 1668ms | 1476ms | 1550ms | 3.67Mbps |
+| `ayzjl1noe.jpwy-node.552213.xyz:20000` | xray | vless | 1960ms | 1724ms | 3075ms | 1813ms | 1611ms | - |
+| `194.26.229.207:2200` | clash/v2ray | vless | 1963ms | ✗ | ✗ | ✗ | 1340ms | 0.37Mbps |
+| `ixe7z4qqe.nlwy-node.552213.xyz:20000` | clash | vless | 1992ms | 1347ms | 1578ms | 1481ms | 1482ms | - |
+| `8.209.96.89:443` | clash/singbox/xray | ss | 2001ms | ✗ | 2496ms | 888ms | 1118ms | 4.42Mbps |
+| `176.114.83.137:443` | singbox/xray | vless | 2040ms | ✗ | ✗ | 1498ms | ✗ | - |
+| `196.240.5.21:443` | clash/xray | vless | 2055ms | ✗ | 1769ms | 816ms | 2121ms | - |
+| `212.233.90.78:443` | clash/xray | vless | 2059ms | ✗ | ✗ | 1466ms | ✗ | - |
+| `196.242.3.9:443` | clash/singbox | vless | 2119ms | 3516ms | 4016ms | 1728ms | ✗ | - |
+| `6xzngsl6e.ae-node.552213.xyz:20000` | xray | vless | 2126ms | 1481ms | 1662ms | 1262ms | 1202ms | - |
+| `oj2jbdbce.frwy-node.552213.xyz:20000` | singbox/xray | vless | 2143ms | ✗ | 1469ms | 1326ms | 1414ms | - |
+| `kwjl0glie.uawy-node.552213.xyz:20000` | clash/singbox | vless | 2154ms | 1986ms | 1612ms | 1339ms | 1402ms | - |
+| `m81h25aye.usp-node.552213.xyz:20000` | clash/singbox/xray | vless | 2164ms | 3147ms | 1559ms | 1953ms | 1549ms | - |
+| `153.56.230.6:443` | singbox | vless | 2190ms | 1224ms | 1186ms | 1061ms | 1043ms | - |
+| `2y75zy3ve.it-node.552213.xyz:20000` | xray | vless | 2194ms | 1913ms | ✗ | ✗ | ✗ | - |
+| `a6225ag.nl22.h1clayd.shop:443` | clash/singbox/xray | vless | 2218ms | 672ms | 990ms | 1004ms | 699ms | 5.28Mbps |
+| `mxdjz7hae.il-node.552213.xyz:20000` | clash/singbox/xray | vless | 2218ms | 1278ms | 1951ms | 1456ms | 1331ms | - |
+| `82.22.134.13:25001` | xray | vless | 2219ms | 2005ms | 1494ms | 1654ms | 1474ms | - |
+| `47.254.149.88:443` | singbox/xray | ss | 2225ms | 1534ms | 2971ms | ✗ | 2310ms | - |
+| `2ps23bkge.ngwy-node.552213.xyz:20000` | xray | vless | 2285ms | 2237ms | 2026ms | 2188ms | 2055ms | - |
+| `178.17.58.55:443` | singbox/v2ray/xray | hysteria2 | 2291ms | ✗ | ✗ | ✗ | ✗ | - |
+| `83.141.73.90:443` | singbox/xray | vless | 2309ms | 1832ms | ✗ | 2065ms | 1860ms | - |
+| `72.57.78.170:443` | clash | vless | 2315ms | 2729ms | 2000ms | 1706ms | 3118ms | - |
+| `150.251.143.228:443` | xray | vless | 2335ms | 2136ms | 1810ms | 1198ms | 1355ms | - |
+| `217.149.29.186:41443` | xray | vless | 2335ms | 1534ms | 1518ms | 1373ms | 1337ms | - |
+| `de2.fusetea.ir:4040` | xray | vless | 2342ms | ✗ | ✗ | 1864ms | ✗ | - |
+| `153.52.84.241:443` | clash/singbox/xray | vless | 2353ms | ✗ | ✗ | 1496ms | ✗ | 4.81Mbps |
+| `31.130.131.133:777` | xray | vless | 2377ms | 805ms | 1191ms | 827ms | 1653ms | - |
+| `77.239.124.122:443` | xray | vless | 2439ms | 1673ms | 1492ms | 1125ms | 1256ms | - |
+| `176.114.83.144:443` | clash/singbox | vless | 2476ms | ✗ | ✗ | 1151ms | ✗ | - |
+| `bdc5a0t.lt4.h1clayd.click:443` | clash | vless | 2500ms | ✗ | 1841ms | 1847ms | 2326ms | - |
+| `13.141.36.136:443` | clash | vless | 2533ms | 2160ms | 2332ms | 2018ms | 2413ms | - |
+| `r4p5sfzfe.ngwy-node.552213.xyz:20000` | clash | vless | 2549ms | 2426ms | 2374ms | 2011ms | 2057ms | - |
+| `90.156.210.113:443` | clash | vless | 2555ms | 1579ms | 1511ms | 1755ms | 1738ms | - |
+| `3vt57jd2e.sg-node.552213.xyz:20000` | clash/singbox/xray | vless | 2563ms | 1061ms | 1831ms | 1006ms | 983ms | - |
+| `3t0yh0cne.mkwy-node.552213.xyz:20000` | clash | vless | 2599ms | ✗ | 3080ms | 3132ms | ✗ | - |
+| `83.141.95.172:443` | clash/singbox | vless | 2600ms | 2011ms | 2167ms | 2074ms | 2227ms | - |
+| `bounded-crammed.video-streams.org:443` | xray | vless | 2670ms | 1801ms | 1849ms | ✗ | 1815ms | - |
+| `kad0795ye.fr-node.552213.xyz:20000` | singbox | vless | 2672ms | 3323ms | ✗ | 1617ms | 1418ms | - |
+| `31.59.216.196:2083` | xray | vless | 2676ms | 1081ms | 2184ms | 2423ms | 1886ms | - |
+| `in5n1y24e.sewy-node.552213.xyz:20000` | xray | vless | 2679ms | 1679ms | 1840ms | 1582ms | 2091ms | - |
+| `chunk.grg.digital:443` | clash | vless | 2708ms | 2051ms | 2029ms | 1821ms | 2101ms | - |
+| `185.86.147.77:10091` | xray | vless | 2736ms | 2966ms | ✗ | 1686ms | 3367ms | - |
+| `5.129.199.198:21005` | xray | vless | 2752ms | 2110ms | 3293ms | 823ms | 1300ms | - |
+| `23zxv5qke.plwy-node.552213.xyz:20000` | singbox | vless | 2807ms | 1332ms | 1720ms | 1274ms | 1506ms | - |
+| `157.22.192.226:8445` | singbox/xray | vless | 2841ms | 2639ms | ✗ | 2266ms | 3824ms | - |
+| `alderbloom.gerqix.online:443` | xray | vless | 2949ms | 1628ms | 1900ms | 959ms | 1967ms | - |
+| `176.114.83.135:443` | clash/singbox/xray | vless | 2993ms | ✗ | ✗ | 1851ms | ✗ | - |
+| `217.60.57.76:8443` | clash | vless | 2998ms | ✗ | 4786ms | ✗ | ✗ | - |
+| `yf8mhy8ee.usp-node.552213.xyz:20000` | clash | vless | 3001ms | 1837ms | 1651ms | 1707ms | 1816ms | - |
+| `188.130.154.155:443` | xray | vless | 3025ms | 2340ms | 1818ms | 1404ms | 1781ms | - |
+| `735kdz0je.iqwy-node.552213.xyz:20000` | clash | vless | 3046ms | 2507ms | 2725ms | 2479ms | 2704ms | - |
+| `196.196.149.18:443` | clash | vless | 3085ms | ✗ | ✗ | 3267ms | 3353ms | - |
+| `ru-1.krugvpn.me:2097` | clash/singbox/v2ray/xray | trojan | 3112ms | 1945ms | 1790ms | 1744ms | 1852ms | 3.31Mbps |
+| `179.254.92.134:443` | xray | vless | 3161ms | 1488ms | 1673ms | 1688ms | ✗ | - |
+| `vbfuo90ye.uawy-node.552213.xyz:20000` | clash | vless | 3207ms | 1915ms | 2425ms | 1702ms | 1603ms | - |
+| `yl28olppe.thwy-node.552213.xyz:20000` | xray | vless | 3297ms | 1746ms | 2303ms | 2101ms | 2181ms | - |
+| `172.235.51.71:443` | singbox | vless | 3319ms | 1448ms | 4680ms | 2233ms | 1959ms | - |
+| `trtn.fusetea.ir:4050` | v2ray | ss | 3323ms | 1804ms | ✗ | ✗ | 2383ms | 1.91Mbps |
+| `e10wl2f3e.azwy-node.552213.xyz:20000` | xray | vless | 3386ms | 2837ms | 2764ms | 2379ms | 2605ms | - |
+| `31.97.199.38:8443` | xray | vless | 3476ms | 1366ms | 2614ms | 2884ms | 2382ms | - |
+| … | 共 132 个 | | | | | |
+
+> 来源仓库（可多个，去重时按 1/N 分摊产量）：
+> - `172.105.197.24:443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `139.162.91.137:443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `vrqf1vh-g03.jp02-e3-vm0.entry.fr0528.art:11775`：rekt0ro/ProxyRift
+> - `139.162.91.182:443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `139.162.91.247:443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `sd61lqhke.jp-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `8.220.90.125:443`：rekt0ro/ProxyRift
+> - `free.fugui.lol:51283`：Adan03ac/ADAN-V2Ray-Free-Pack
+> - `154.36.152.216:443`：rekt0ro/ProxyRift
+> - `jl2z1vh-g03.jp07-sh-vm0.entry.fr0528.art:28785`：rekt0ro/ProxyRift
+> - `222.167.248.96:443`：rekt0ro/ProxyRift
+> - `de-tg.fastlanehosting.ru:443`：Adan03ac/ADAN-V2Ray-Free-Pack
+> - `173.234.15.84:48994`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `209.33.171.73:443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `dp9ft7wne.hk-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `85.10.147.85:443`：rekt0ro/ProxyRift
+> - `172.235.50.209:443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `assets.mediahubcorp.uk:443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `159.195.207.238:49313`：rekt0ro/ProxyRift
+> - `nl.alpheratzz.org:8443`：JHC000abc/ProxyParseForSing-box
+> - `94.159.98.82:2053`：JHC000abc/ProxyParseForSing-box
+> - `172.236.241.130:443`：lucas8864/freesub
+> - `78.108.56.87:443`：rekt0ro/ProxyRift
+> - `194.26.229.207:4100`：rekt0ro/ProxyRift
+> - `bvh28moae.de-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `168.113.143.31:443`：Maskkost93/kizyak-vpn-4.0
+> - `85.93.2.235:443`：rekt0ro/ProxyRift
+> - `177.3.250.36:443`：rekt0ro/ProxyRift
+> - `8.211.50.195:443`：JHC000abc/ProxyParseForSing-box
+> - `nl42.x8lab.org:9443`：whoahaow/rjsxrd
+> - `77.239.124.122:8443`：rekt0ro/ProxyRift
+> - `k3ctqfdse.de-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `176.114.83.136:443`：rekt0ro/ProxyRift
+> - `185.62.58.37:8443`：rekt0ro/ProxyRift
+> - `germ17.umarketvpn.pro:443`：rekt0ro/ProxyRift
+> - `edge.bookmai.com:443`：Maskkost93/kizyak-vpn-4.0
+> - `47.254.171.1:443`：rekt0ro/ProxyRift
+> - `212.17.225.3:443`：rekt0ro/ProxyRift
+> - `95.169.9.188:42127`：Komeiji6/Clash-config
+> - `37.46.199.138:443`：rekt0ro/ProxyRift
+> - `71b840t.de7.h1clayd.click:443`：Barabama/FreeNodes
+> - `172.235.32.253:443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `45.15.186.177:23545`：rekt0ro/ProxyRift
+> - `ktdeyy34e.rowy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `172.233.129.172:443`：Barabama/FreeNodes
+> - `31.59.190.52:443`：rekt0ro/ProxyRift
+> - `45.15.186.165:443`：BIN-Network/Free-VPN-Configs
+> - `31.76.81.180:6443`：rekt0ro/ProxyRift
+> - `201.34.142.108:443`：Komeiji6/Clash-config
+> - `8d3887t.nl25.h1clayd.shop:443`：whoahaow/rjsxrd
+> - `13.143.67.245:443`：Maskkost93/kizyak-vpn-4.0
+> - `45.8.99.5:443`：rekt0ro/ProxyRift
+> - `t8y291ble.usc-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `10caa00ye.uk-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `185.192.247.74:2096`：Komeiji6/Clash-config
+> - `47.254.149.216:443`：ZendanTeam/SS44-sub
+> - `130.78.30.61:443`：rekt0ro/ProxyRift
+> - `piracy-android.video-streams.org:443`：rekt0ro/ProxyRift
+> - `j51ppd9je.nlwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `ru-1.krugvpn.me:2053`：rekt0ro/ProxyRift
+> - `ayzjl1noe.jpwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `194.26.229.207:2200`：sakha1370/OpenRay
+> - `ixe7z4qqe.nlwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `8.209.96.89:443`：rekt0ro/ProxyRift
+> - `176.114.83.137:443`：rekt0ro/ProxyRift
+> - `196.240.5.21:443`：rekt0ro/ProxyRift
+> - `212.233.90.78:443`：rekt0ro/ProxyRift
+> - `196.242.3.9:443`：Leechuihui/FreeHarbor
+> - `6xzngsl6e.ae-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `oj2jbdbce.frwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `kwjl0glie.uawy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `m81h25aye.usp-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `153.56.230.6:443`：Barabama/FreeNodes
+> - `2y75zy3ve.it-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `a6225ag.nl22.h1clayd.shop:443`：Barabama/FreeNodes
+> - `mxdjz7hae.il-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `82.22.134.13:25001`：rekt0ro/ProxyRift
+> - `47.254.149.88:443`：rekt0ro/ProxyRift
+> - `2ps23bkge.ngwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `178.17.58.55:443`：Adan03ac/ADAN-V2Ray-Free-Pack
+> - `83.141.73.90:443`：Barabama/FreeNodes
+> - `72.57.78.170:443`：rekt0ro/ProxyRift
+> - `150.251.143.228:443`：rekt0ro/ProxyRift
+> - `217.149.29.186:41443`：Maskkost93/kizyak-vpn-4.0
+> - `de2.fusetea.ir:4040`：rekt0ro/ProxyRift
+> - `153.52.84.241:443`：rekt0ro/ProxyRift
+> - `31.130.131.133:777`：rekt0ro/ProxyRift
+> - `77.239.124.122:443`：rekt0ro/ProxyRift
+> - `176.114.83.144:443`：Komeiji6/Clash-config
+> - `bdc5a0t.lt4.h1clayd.click:443`：Maskkost93/kizyak-vpn-4.0
+> - `13.141.36.136:443`：sakha1370/OpenRay
+> - `r4p5sfzfe.ngwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `90.156.210.113:443`：Mehinator/Derafsh
+> - `3vt57jd2e.sg-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `3t0yh0cne.mkwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `83.141.95.172:443`：BIN-Network/Free-VPN-Configs
+> - `bounded-crammed.video-streams.org:443`：rekt0ro/ProxyRift
+> - `kad0795ye.fr-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `31.59.216.196:2083`：rekt0ro/ProxyRift
+> - `in5n1y24e.sewy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `chunk.grg.digital:443`：rekt0ro/ProxyRift
+> - `185.86.147.77:10091`：rekt0ro/ProxyRift
+> - `5.129.199.198:21005`：rekt0ro/ProxyRift
+> - `23zxv5qke.plwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `157.22.192.226:8445`：Maskkost93/kizyak-vpn-4.0
+> - `alderbloom.gerqix.online:443`：Maskkost93/kizyak-vpn-4.0
+> - `176.114.83.135:443`：rekt0ro/ProxyRift
+> - `217.60.57.76:8443`：LeilaoMi/AutoMergePublicNodes-Optimized
+> - `yf8mhy8ee.usp-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `188.130.154.155:443`：rekt0ro/ProxyRift
+> - `735kdz0je.iqwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `196.196.149.18:443`：Barabama/FreeNodes
+> - `ru-1.krugvpn.me:2097`：rekt0ro/ProxyRift
+> - `179.254.92.134:443`：rekt0ro/ProxyRift
+> - `vbfuo90ye.uawy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `yl28olppe.thwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `172.235.51.71:443`：sakha1370/OpenRay
+> - `trtn.fusetea.ir:4050`：SoliSpirit/v2ray-configs
+> - `e10wl2f3e.azwy-node.552213.xyz:20000`：Jump-Internet/FreeSSClashV2rayTrojanSSRShare
+> - `31.97.199.38:8443`：rekt0ro/ProxyRift
+
 ## 2026-12-02 23:01
 
 - 可用节点 **83** 个（按主目标延迟升序；同一服务器在多个内核可用时合并成一行）
