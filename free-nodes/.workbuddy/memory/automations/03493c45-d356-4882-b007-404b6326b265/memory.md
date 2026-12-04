@@ -21,6 +21,11 @@
 - 运行方式：`versions/3.13.12/python.exe` 仍不存在，继续用 Python311 系统解释器跑通（同 12-02）
 - 环境待办未变：python 运行时路径仍未修复
 
+## 2026-12-04 21:05
+- 结果：**触发成功**，run 47340443636，conclusion=success
+- 运行方式：`versions/3.13.12/python.exe` 仍不存在，继续用 Python311 系统解释器（同 12-02/03）
+- 环境待办未变：python 运行时路径仍未修复
+
 ## 已知背景（沿用既定结论，勿再排查）
 - 仓库 cron 被 GitHub 稳定延迟 5~9 小时，13:05Z/13:20Z 实际落在 18:20Z~22:19Z 启动，cron 路径不可依赖
 - 改为北京时间 21:05 用 workflow_dispatch 主动触发；api.github.com 直连可用，无需代理

@@ -2390,7 +2390,43 @@ V2RayA 的**分类页**和一篇**博客文章**——路径里的 `free-nodes` 
 - **教训**：宿主升级 Python 时会留下 `current` 指针却删掉版本目录，**`current` 文件有内容不代表解释器存在**；
   判断可用性只能靠 `python -c "import sys"` 真的跑一次。
 
+## 82. 仓库「0 条」的第四种成因：README 声明的文件被上游清成 **0 字节占位**，真数据搬到了未声明的新文件（2026-12-04 第一窗口）
+
+- **现象**：`HotDrify/drifyconfigs` 历史 206 条、前一日（12-03）还有 23 条，今日自检报
+  「高贡献仓库本次 0 条（下载失败）」，采集日志为 `下载失败（HTTP 404）`、明细是「声明 2 个 → 提取 0 条」。
+- **取证**（三步，都别再猜）：
+  1. `git/trees/master?recursive=1` 看清产物：`subscribes/subs.txt` **size=0**（blob sha `e69de29b` = 空文件），
+     同目录另有 `subscribes/nonsort.txt` 与 `nonsort-20k.txt` 各 **3549249 字节**；
+  2. `commits?path=subscribes/subs.txt`：最后一次改动是当日 05:30Z 的 `push logs`，正是它把文件清空
+     （此前 12-01 的 `new subs` 还在写内容）——上游自己的发布步骤把主文件写成了日志占位；
+  3. README 只有一条订阅链接（指向 `subs.txt`），另一条声明项是 `.github/workflows/mirrors.txt`（该路径在 master 上不存在 → 这就是日志里那个 404）。
+- **结论**：不是我们的 URL 拼错（第 43/77 条）、不是通道问题（第 48 条）、也不是「当日文件还没生成」（第 55 条）。
+  真数据在**未被 README 声明**的文件里，而 `--readme-only` 的既定策略就是「只跟随 README 声明的链接，不扫仓库目录」，
+  所以这次 0 条是**策略下的正确结果**，损失约 206 条（历史口径 0.5%）。
+- **不要做的事**：不要为单个仓库去扫目录、不要给它开白名单、不要放宽 `--readme-only`。让它按
+  `repo_quality` 自然降权即可（连续 0 条会被质量闸门与评分淘汰）。
+- **教训**：判「上游失效」前先看**文件大小**。`200 + 0 字节` 与 `404` 在日志里可能落到同一句「下载失败」，
+  但前者是「上游把内容搬走了」，后者才是「路径错了 / 分支错了」。
+
 ## 自检发现（health_check 自动维护，按日期倒序）
+
+### 2026-12-04 自检发现
+
+**结论：无严重问题，5 个告警可优化**
+
+| 级别 | 领域 | 问题 | 建议动作 |
+|---|---|---|---|
+| warn | 来源稳定性 | 1 个高贡献仓库本次 0 条：HotDrify/drifyconfigs(历史 206 条, 下载失败) | 按括号里的原因分别处理：下载失败查通道/大文件策略，解析不到查格式覆盖，无候选文件查命名/子目录规则；都不是则属上游停更，无需处理 |
+| warn | 验证 | v2ray 可用率异常低 0.5%（13/2513） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
+| warn | 验证 | clash 可用率异常低 2.2%（23/1028） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
+| warn | 验证 | singbox 可用率异常低 2.2%（22/1022） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
+| warn | 下载通道 | 镜像失效 11/13：https://gh.monlor.com/、https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/ | 失效项已从下载链剔除（不再逐个重试），本次不影响采集。若可用数降到 1 个，建议在 DEFAULT_MIRROR_PREFIXES 补新候选 |
+
+### 2026-12-04 内核检查发现
+
+- xray 有新版本 26.11.9（本地 26.10.21），可用 --update 自动升级
+- clash 有新版本 1.19.34（本地 1.19.33），可用 --update 自动升级
+- singbox 有新版本 1.14.7（本地 1.14.4），可用 --update 自动升级
 
 ### 2026-12-03 自检发现
 
@@ -2629,16 +2665,3 @@ V2RayA 的**分类页**和一篇**博客文章**——路径里的 `free-nodes` 
 |---|---|---|---|
 | warn | 验证 | v2ray 可用率异常低 2.3%（19/813） | 同上，先看单节点日志；若为协议不支持（如 v2fly 不支持 reality）属正常。注意探测地址是裸域 HTTPS（必须真出境），可用率天然低于旧版明文 HTTP 标准 |
 | warn | 下载通道 | 镜像失效 10/13：https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/、https://gh.monlor.com/ | 失效项已从下载链剔除（不再逐个重试），本次不影响采集。若可用数降到 1 个，建议在 DEFAULT_MIRROR_PREFIXES 补新候选 |
-
-### 2026-11-18 内核检查发现
-
-- xray 有新版本 26.11.9（本地 26.10.21），可用 --update 自动升级
-- clash 有新版本 1.19.34（本地 1.19.33），可用 --update 自动升级
-
-### 2026-11-17 自检发现
-
-**结论：无严重问题，1 个告警可优化**
-
-| 级别 | 领域 | 问题 | 建议动作 |
-|---|---|---|---|
-| warn | 下载通道 | 镜像失效 11/13：https://gh.monlor.com/、https://ghfast.top/、https://ghproxy.net/、https://gh-proxy.net/、https://hub.gitmirror.com/、https://gh.llkk.cc/、https://gitdl.cn/、https://ghproxy.cc/、https://ghp.ci/、https://ghps.cc/、https://raw.gitmirror.com/；可用：https://gh-proxy.com/、https://gh-proxy.org/ | 失效项已从下载链剔除（不再逐个重试），本次不影响采集。若可用数降到 1 个，建议在 DEFAULT_MIRROR_PREFIXES 补新候选 |
