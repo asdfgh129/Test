@@ -2,6 +2,56 @@
 
 > 按日期倒序累积；同一天重跑会替换当天小节。归属按 1/N 分摊，避免转载型聚合站占据产量榜。
 
+## 2026-12-04 21:12
+
+- 原始提取：284994 条 → 去重后 44842 条（归属按「同一节点 N 个仓库各记 1/N」分摊）
+- 独有率 = 该仓库给出的节点里「只有它给」的比例；高独有率的小仓库比全量转载的大仓库更有价值
+- 仓库池：active 400 / 出池 24，今日 push 341 个，已实测 70 个
+
+| 仓库 | 原始 | 去重归属 | 覆盖节点 | 独有节点 | 独有率 | 当前分数 |
+|---|---|---|---|---|---|---|
+| KillerKingSolo/RealityHop | 40000 | 13926.92 | 17313 | 12266 | 71% | 37.2 |
+| MaxFreudDrethe/VCC | 24677 | 10199.49 | 15125 | 8090 | 53% | 33.4 |
+| asgharkapk/Sub-Config-Extractor | 40000 | 8146.23 | 14445 | 5223 | 36% | 45.4 |
+| 10Dream/sub-mod | 40000 | 4900.39 | 9518 | 3188 | 33% | 45.3 |
+| SoliSpirit/v2ray-configs | 24701 | 1929.19 | 6607 | 125 | 2% | 47.3 |
+| AmazingCoderA/PypsCFG | 16720 | 1206.74 | 2813 | 503 | 18% | 41.1 |
+| aviamastersgh/vpn-free-russia | 15497 | 1097.14 | 5054 | 15 | 0% | 42.1 |
+| Adan03ac/ADAN-V2Ray-Free-Pack | 15769 | 812.08 | 4674 | 40 | 1% | 36.6 |
+| sakha1370/OpenRay | 12713 | 571.36 | 2424 | 143 | 6% | 49.5 |
+| rekt0ro/ProxyRift | 3076 | 347.5 | 1535 | 104 | 7% | 54.7 |
+| kasesm/Free-Config | 4298 | 326.61 | 1250 | 158 | 13% | 39.8 |
+| DukeMehdi/FreeList-V2ray-Configs | 14214 | 245.3 | 1960 | 1 | 0% | 37.4 |
+| NiREvil/vless | 14395 | 211.35 | 1799 | 0 | 0% | 45.0 |
+| Barabama/FreeNodes | 1814 | 136.05 | 477 | 48 | 10% | 40.7 |
+| whoahaow/rjsxrd | 1377 | 106.55 | 516 | 16 | 3% | 46.7 |
+| Firmfox/Proxify | 580 | 106.23 | 519 | 18 | 3% | 38.7 |
+| 0xRadikal/Free-v2ray-Configs | 4709 | 62.62 | 689 | 0 | 0% | 39.0 |
+| Jump-Internet/FreeSSClashV2rayTrojanSSRShare | 61 | 61.0 | 61 | 61 | 100% | 46.2 |
+| zueston/proxy-hub | 2564 | 54.25 | 598 | 2 | 0% | 36.4 |
+| Mehinator/Derafsh | 500 | 52.91 | 487 | 4 | 1% | 45.5 |
+| lucas8864/freesub | 1214 | 47.4 | 506 | 1 | 0% | 42.7 |
+| igareck/vpn-configs-for-russia | 1054 | 45.31 | 243 | 18 | 7% | 33.8 |
+| free-proxy-nodes/free-nodes | 264 | 40.75 | 44 | 39 | 89% | 33.8 |
+| F0rc3Run/F0rc3Run | 1081 | 24.05 | 327 | 0 | 0% | 36.0 |
+| LeilaoMi/AutoMergePublicNodes-Optimized | 855 | 20.47 | 269 | 0 | 0% | 48.8 |
+| FanchangWang/clash_config | 17 | 13.58 | 17 | 12 | 71% | 37.3 |
+| BIN-Network/Free-VPN-Configs | 52 | 13.21 | 44 | 2 | 5% | 44.6 |
+| Areral/ScarletDevil | 0 | 12.94 | 62 | 0 | 0% | 25.0 |
+| YawStar/Proxy-Hunter | 1636 | 12.88 | 174 | 1 | 1% | 34.7 |
+| hello-world-1989/cn-news | 6 | 10.67 | 18 | 4 | 22% | 46.1 |
+| JHC000abc/ProxyParseForSing-box | 48 | 10.66 | 75 | 0 | 0% | 37.6 |
+| OgdenThomas/freesub | 246 | 10.35 | 77 | 2 | 3% | 34.5 |
+| jichangx/free-nodes | 0 | 10.29 | 76 | 0 | 0% | 27.6 |
+| Maskkost93/kizyak-vpn-4.0 | 52 | 8.44 | 34 | 1 | 3% | 38.8 |
+| ZendanTeam/SS44-sub | 322 | 8.25 | 113 | 0 | 0% | 45.8 |
+| Andrejewild/vless-free-keys-russia | 20 | 7.55 | 18 | 4 | 22% | 33.1 |
+| HamoonSoleimani/Pr0xySh4rk | 153 | 7.25 | 100 | 0 | 0% | 35.2 |
+| snakem982/proxypool | 137 | 6.01 | 46 | 0 | 0% | 32.8 |
+| FLAT447/v2ray-lists | 0 | 4.75 | 18 | 0 | 0% | 25.6 |
+| zhuhaiuk/free-nodes | 7 | 4.4 | 35 | 0 | 0% | 42.9 |
+| … | 共 61 个仓库 | | | | | |
+
 ## 2026-12-03 21:13
 
 - 原始提取：322915 条 → 去重后 57013 条（归属按「同一节点 N 个仓库各记 1/N」分摊）
